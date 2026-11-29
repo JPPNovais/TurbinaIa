@@ -9117,4 +9117,38 @@ Por favor, comece a criar meu plano de mentoria adaptativa, considerando minha [
     template: 'Antes de responder à tarefa, avalie o prompt abaixo como se você fosse um especialista em prompt engineering revisando o pedido de um colega.\n\nPrompt original:\n[Cole o prompt que você pretende usar]\n\nFaça, nesta ordem:\n1. Aponte o que está ambíguo, vago ou que pode ser interpretado de mais de uma forma.\n2. Liste as informações de contexto que faltam e que mudariam a resposta (ex: público-alvo, tom, formato de saída, restrições de tamanho).\n3. Reescreva o prompt de forma mais específica, mantendo a intenção original — não mude o que eu quero, só deixe mais claro como eu quero.\n4. Só depois de mostrar o prompt revisado, pergunte se devo seguir com ele ou ajustar algo antes de gerar a resposta final.',
     tags: ['Prompt Engineering', 'Produtividade', 'LLM'],
   },
+
+  // NOVOS (2026-11-29)
+  {
+    id: 'produtividade-matriz-comparacao-documentos',
+    title: 'Matriz de Comparação entre Documentos Longos',
+    category: 'Produtividade',
+    description: 'Compare até três documentos longos (propostas, contratos, relatórios) lado a lado numa tabela única, por critérios que você define, em vez de ler um de cada vez e tentar guardar tudo na cabeça.',
+    template: 'Vou colar o conteúdo de até três documentos longos. Quero que você monte uma tabela comparativa única entre eles, usando estes critérios: [Liste os critérios que importam, ex: preço, prazo de entrega, cláusula de cancelamento, garantia].\n\nDocumento A ([nome/identificação]):\n[Cole o texto do documento A]\n\nDocumento B ([nome/identificação]):\n[Cole o texto do documento B]\n\nDocumento C ([nome/identificação], opcional):\n[Cole o texto do documento C, ou escreva "não há"]\n\nRegras:\n1. Monte uma tabela Markdown com uma linha por critério e uma coluna por documento.\n2. Se um documento não mencionar um critério, escreva "não especificado" na célula — nunca invente um valor.\n3. Depois da tabela, escreva em até 3 frases qual documento parece mais vantajoso e por quê, e qual ponto merece uma pergunta de esclarecimento antes de decidir.',
+    tags: ['Comparação', 'Documentos', 'Decisão', 'Produtividade'],
+  },
+  {
+    id: 'educacao-guia-leitura-ativa-artigo-cientifico',
+    title: 'Guia de Leitura Ativa para Artigo Científico Longo',
+    category: 'Educação',
+    description: 'Transforme um artigo científico ou paper longo em um roteiro de leitura ativa — pergunta de pesquisa, método, resultados e limitações — em vez de só pedir um resumo genérico que ignora o rigor do texto original.',
+    template: 'Você vai me ajudar a ler ativamente o artigo científico colado abaixo, sobre o tema [Área/assunto do artigo]. Meu nível de familiaridade com o tema é [iniciante / intermediário / avançado].\n\nArtigo:\n[Cole o texto do artigo ou de suas seções principais]\n\nMonte o guia de leitura nesta ordem:\n1. **Pergunta de pesquisa:** qual problema específico o artigo tenta responder, em uma frase.\n2. **Método resumido:** como os autores testaram a hipótese (amostra, desenho do experimento ou fonte dos dados), sem entrar em jargão estatístico que eu não pedi para explicar.\n3. **Principais resultados:** liste os 3 a 5 achados mais importantes, cada um com o número ou dado que sustenta a afirmação, citando a seção/página se o texto tiver essa marcação.\n4. **Limitações declaradas pelos próprios autores:** não invente limitação — extraia só o que o texto menciona.\n5. **Três perguntas para discussão:** que eu poderia levar para um grupo de estudo ou orientador sobre esse artigo.',
+    tags: ['Estudo', 'Pesquisa Acadêmica', 'Leitura Ativa', 'Artigo Científico'],
+  },
+  {
+    id: 'negocios-extrair-clausulas-renovacao-contrato',
+    title: 'Extrair Cláusulas de Renovação e Cancelamento de um Contrato de Fornecedor',
+    category: 'Negócios',
+    description: 'Escaneie um contrato de fornecedor ou assinatura longo em busca só das cláusulas que decidem se você consegue sair ou renegociar no prazo certo — renovação automática, multa, reajuste e aviso prévio.',
+    template: 'Vou colar o texto de um contrato de fornecedor ou assinatura. Quero que você extraia só as cláusulas relacionadas a continuidade e saída do contrato, ignorando o restante do texto.\n\nContrato:\n[Cole o texto completo do contrato]\n\nMe devolva, em tópicos:\n1. **Renovação automática:** existe? Com quantos dias de antecedência preciso avisar para não renovar?\n2. **Multa de cancelamento antecipado:** valor ou fórmula de cálculo, se houver.\n3. **Reajuste de preço:** índice usado (ex: IPCA, IGP-M) e periodicidade.\n4. **Aviso prévio para qualquer uma das partes rescindir sem multa:** prazo exigido.\n5. **Pontos ambíguos ou que exigem confirmação com a outra parte:** cite a cláusula exata entre aspas.\n\nSe alguma dessas informações não estiver no contrato, escreva "não encontrado no texto" em vez de supor um valor comum de mercado.',
+    tags: ['Contrato', 'Fornecedor', 'Jurídico', 'Negócios'],
+  },
+  {
+    id: 'carreira-perguntas-entrevista-relatorio-anual',
+    title: 'Preparar Perguntas de Entrevista a partir do Relatório Anual da Empresa',
+    category: 'Carreira',
+    description: 'Antes de uma entrevista, extraia de um relatório anual, release de resultados ou material de investidores os pontos que mostram que você pesquisou de verdade sobre a empresa — não só o nome do CEO.',
+    template: 'Tenho uma entrevista para a vaga de [Cargo] na empresa [Nome da empresa]. Vou colar trechos do relatório anual, release de resultados ou material para investidores mais recente da empresa.\n\nMaterial:\n[Cole o texto ou os trechos relevantes do documento]\n\nCom base só nesse material, me entregue:\n1. **3 números ou fatos concretos** (crescimento, novo produto, mudança de estratégia) que eu poderia mencionar para mostrar que pesquisei a empresa.\n2. **1 desafio ou risco que a própria empresa reconhece no documento** (não invente um problema que o texto não menciona).\n3. **3 perguntas inteligentes** que eu poderia fazer ao entrevistador, conectando a vaga de [Cargo] com algo específico citado no documento.\n4. Um aviso se o documento estiver desatualizado (mais de 12 meses) e eu devesse buscar uma fonte mais recente antes da entrevista.',
+    tags: ['Entrevista', 'Carreira', 'Pesquisa de Empresa', 'Preparação'],
+  },
 ];

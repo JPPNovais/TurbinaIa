@@ -1196,7 +1196,7 @@ export const AI_TOOLS: AITool[] = [
     emoji: '🎵',
     tagline: 'A melhor síntese de voz em português e inglês',
     description:
-      'ElevenLabs é a plataforma líder em síntese de voz com IA, capaz de clonar vozes com apenas alguns minutos de áudio. Oferece vozes extremamente naturais em mais de 29 idiomas, incluindo português brasileiro de alta qualidade. Em Abril de 2026, atingiu US$ 500 milhões de ARR e anunciou parceria com o Spotify em Maio de 2026. Em 1º de outubro de 2026, a ElevenLabs lançou o Eleven v4 (e a variante de baixa latência Eleven v4 Turbo), descritos pela empresa como seus modelos mais expressivos até hoje, com capacidade nativa de falar, ouvir e traduzir em mais de 90 idiomas; no mesmo dia, a empresa fechou um aporte de US$ 300 milhões que dobrou sua avaliação para US$ 22 bilhões e anunciou um acordo de licenciamento plurianual com a Universal Music Group para uma futura plataforma de remix de músicas com IA.',
+      'ElevenLabs é a plataforma líder em síntese de voz com IA, capaz de clonar vozes com apenas alguns minutos de áudio. Oferece vozes extremamente naturais em mais de 29 idiomas, incluindo português brasileiro de alta qualidade. Em Abril de 2026, atingiu US$ 500 milhões de ARR e anunciou parceria com o Spotify em Maio de 2026. Em 1º de outubro de 2026, a ElevenLabs lançou o Eleven v4 (e a variante de baixa latência Eleven v4 Turbo), descritos pela empresa como seus modelos mais expressivos até hoje, com capacidade nativa de falar, ouvir e traduzir em mais de 90 idiomas; no mesmo dia, a empresa fechou um aporte de US$ 300 milhões que dobrou sua avaliação para US$ 22 bilhões e anunciou um acordo de licenciamento plurianual com a Universal Music Group para uma futura plataforma de remix de músicas com IA. Em 10 de novembro de 2026, a ElevenLabs lançou o Scribe v3 e o Scribe v3 Live, sucessores do Scribe v2 para transcrição de fala: segundo a própria empresa, o v3 reduz a taxa de erro de palavras em 27% frente ao v2 em 102 idiomas, e os dois já são o padrão no app da ElevenLabs, com o Scribe v3 Live também disponível dentro do ElevenAgents para transcrição em tempo real.',
     useCases: [
       'Criar narrações para vídeos e podcasts',
       'Clonar sua voz para produção de conteúdo',
@@ -1209,7 +1209,7 @@ export const AI_TOOLS: AITool[] = [
     tags: ['voz', 'narração', 'clone de voz', 'podcast', 'dublagem', 'tts', 'português'],
     isFeatured: true,
     popularityRank: 9,
-    updatedAt: '2026-10',
+    updatedAt: '2026-11',
   },
   {
     id: 'suno-ai',

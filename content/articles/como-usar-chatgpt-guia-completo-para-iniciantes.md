@@ -1,6 +1,6 @@
 ---
 title: "Como Usar o ChatGPT: Guia Completo para Iniciantes (2026)"
-description: "Aprenda a usar o ChatGPT do zero: crie sua conta, escreva prompts eficazes e descubra 10 usos práticos para o dia a dia."
+description: "Como usar o ChatGPT do zero: criar a conta grátis, escrever o primeiro prompt, o que muda do Grátis para o Plus e 10 usos práticos no dia a dia."
 category: tutoriais
 tags:
   - ChatGPT
@@ -11,14 +11,13 @@ tags:
 author: Redação Turbina IA
 isFeatured: true
 date: "2026-06-01"
+updatedAt: "2026-11-30"
 coverImage: "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=80"
 ---
 
 Você ouviu falar do ChatGPT em todo lugar — no trabalho, nas redes sociais, no café com os amigos. Mas na hora de abrir o site e começar a usar, bate aquela dúvida: "por onde começo?" Se é a sua primeira vez, ou se já tentou mas ficou confuso, este guia foi escrito para você. Sem jargões desnecessários, sem enrolação.
 
-## Resposta Rápida (TL;DR)
-
-O ChatGPT é um assistente de inteligência artificial da OpenAI que responde perguntas, escreve textos, analisa dados e muito mais. Para começar, crie uma conta gratuita em [chat.openai.com](https://chat.openai.com), digite sua pergunta ou tarefa na caixa de texto e pressione Enter. Quanto mais detalhado for o seu pedido (o "prompt"), melhor será a resposta.
+> **Resposta Rápida (TL;DR):** O ChatGPT é o assistente de IA da OpenAI que responde perguntas, escreve textos, analisa arquivos e cria imagens. Para começar, crie uma conta gratuita em [chatgpt.com](https://chatgpt.com), digite sua pergunta ou tarefa na caixa de texto e pressione Enter. O plano Grátis já inclui busca na web, envio de arquivos e criação de imagens, com limites de uso. Quanto mais detalhado for o seu pedido (o "prompt"), melhor será a resposta.
 
 ---
 
@@ -30,7 +29,7 @@ Na prática, ele funciona como uma conversa por texto: você digita uma pergunta
 
 Para entender melhor o que está por trás dessa tecnologia, vale conhecer o conceito de [o que é inteligência artificial](/blog/o-que-e-inteligencia-artificial-guia-completo-para-iniciantes) — isso ajuda a ter expectativas realistas sobre o que a ferramenta consegue (e não consegue) fazer.
 
-Um detalhe importante: o ChatGPT não acessa a internet em tempo real por padrão na versão gratuita, e seu conhecimento tem uma data de corte. Ele também pode cometer erros — um fenômeno chamado "alucinação", em que o modelo gera informações incorretas com aparente confiança. Revisão humana é sempre necessária.
+Um detalhe importante: o conhecimento do modelo tem uma data de corte. Para assuntos recentes, o ChatGPT pode pesquisar na web (o recurso existe também no plano Grátis), e a resposta mostra as fontes — vale abrir e conferir. Ele também pode cometer erros — um fenômeno chamado "alucinação", em que o modelo gera informações incorretas com aparente confiança. Revisão humana é sempre necessária.
 
 ![Pessoa trabalhando com laptop e código na tela](https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80)
 
@@ -40,7 +39,7 @@ Um detalhe importante: o ChatGPT não acessa a internet em tempo real por padrã
 
 Criar uma conta é rápido e gratuito. Veja como fazer:
 
-1. **Acesse o site oficial** — Vá para [chat.openai.com](https://chat.openai.com). Evite sites de terceiros que copiam a interface; use sempre o original.
+1. **Acesse o site oficial** — Vá para [chatgpt.com](https://chatgpt.com) ou baixe o app oficial da OpenAI. Evite sites de terceiros que copiam a interface; use sempre o original.
 2. **Clique em "Sign up"** — O botão fica no canto superior direito da tela.
 3. **Escolha o método de cadastro** — Você pode usar e-mail e senha, ou fazer login com uma conta Google, Microsoft ou Apple.
 4. **Confirme seu e-mail** — Se optar por e-mail e senha, a OpenAI enviará um link de confirmação para a sua caixa de entrada.
@@ -54,18 +53,16 @@ O processo todo leva menos de dois minutos. Não é necessário inserir cartão 
 
 ## ChatGPT Grátis vs Plus: Qual a Diferença?
 
-Existem dois planos principais para usuários individuais. A tabela abaixo resume as diferenças mais relevantes:
+Para uso pessoal, a OpenAI vende hoje o Grátis e três faixas pagas. Preços em dólar conferidos em 30/11/2026 na [página de preços oficial](https://developers.openai.com/codex/pricing); o que entra no Grátis vem da [FAQ do plano gratuito](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq):
 
-| Recurso | ChatGPT Grátis | ChatGPT Plus |
+| Plano | Preço por mês | O que muda |
 |---|---|---|
-| Preço | R$ 0 | Cerca de US$ 20/mês |
-| Modelo disponível | GPT-4o mini (limitado) | GPT-4o completo + acesso antecipado a novos modelos |
-| Velocidade de resposta | Variável (mais lenta em horários de pico) | Prioridade de acesso |
-| Limites de uso | Sim (mensagens por hora) | Mais generoso |
-| Geração de imagens (DALL-E) | Não | Sim |
-| Análise de arquivos e dados | Limitado | Completo |
-| Memória persistente | Básica | Expandida |
-| Acesso à web | Sim (limitado) | Sim |
+| Grátis | US$ 0 | Chat, busca na web, envio de arquivos e imagens, criação de imagens, uso de GPTs existentes e Library de 512 MB, com limites de uso |
+| Go | US$ 8 | Plano de entrada, abaixo do Plus |
+| Plus | US$ 20 | Limites maiores que os do Grátis e acesso a modelos mais fortes |
+| Pro | US$ 100, 200 ou 500 | Uso bem mais alto; o de US$ 500 inclui o modo Ultrafast |
+
+Os modelos de cada plano mudam com frequência, por isso a tabela não cita versão. Os valores em reais, o que cada plano libera e a FAQ de preço estão em [Planos do ChatGPT em 2026](/blog/planos-do-chatgpt-em-2026-o-que-o-gratis-o-go-o-plus-e-o-pro-incluem-e-quanto-custam-em-reais). Se a dúvida é entre ChatGPT, Claude e Gemini pagos, veja [qual IA assinar](/blog/qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro).
 
 Para quem está começando, o plano gratuito é suficiente para explorar a ferramenta e entender como ela funciona. O Plus faz sentido se você planeja usar o ChatGPT de forma intensiva no trabalho ou em projetos criativos que demandam mais capacidade.
 
@@ -170,11 +167,11 @@ Para praticar o que você aprendeu aqui, use a nossa [lista de prompts para Chat
 
 ### O ChatGPT é gratuito?
 
-Sim, existe um plano gratuito com funcionalidades robustas suficientes para a maioria dos usos cotidianos. O plano Plus (pago, cerca de US$ 20/mês) oferece acesso ao modelo mais avançado, maior limite de mensagens e recursos extras como geração de imagens.
+Sim, existe um plano gratuito com funcionalidades robustas suficientes para a maioria dos usos cotidianos. O Grátis já inclui busca na web, envio de arquivos e criação de imagens, com limites. O Plus (US$ 20/mês) aumenta os limites e libera os modelos mais fortes; os preços em reais estão em [Planos do ChatGPT em 2026](/blog/planos-do-chatgpt-em-2026-o-que-o-gratis-o-go-o-plus-e-o-pro-incluem-e-quanto-custam-em-reais).
 
 ### O ChatGPT pode errar?
 
-Sim, e isso é importante saber antes de usar. O modelo pode gerar informações incorretas com linguagem confiante — um comportamento chamado de "alucinação". Isso acontece porque ele prediz texto estatisticamente, não busca fatos em tempo real. Sempre revise respostas que envolvam dados, datas, nomes ou qualquer informação que você precisará usar de forma oficial.
+Sim, e isso é importante saber antes de usar. O modelo pode gerar informações incorretas com linguagem confiante — um comportamento chamado de "alucinação". Isso acontece porque ele prediz texto estatisticamente; mesmo quando pesquisa na web, pode resumir mal a fonte. Sempre revise respostas que envolvam dados, datas, nomes ou qualquer informação que você precisará usar de forma oficial.
 
 ### O ChatGPT fala português do Brasil?
 
@@ -191,4 +188,5 @@ Por padrão, a OpenAI pode usar conversas para melhorar seus modelos. Você pode
 - [OpenAI — Página oficial do ChatGPT](https://openai.com/chatgpt)
 - [Central de Ajuda da OpenAI](https://help.openai.com)
 - [Políticas de uso da OpenAI](https://openai.com/policies/usage-policies)
-- [OpenAI — Planos e preços](https://openai.com/pricing)
+- [OpenAI — Preços dos planos do ChatGPT e do Codex](https://developers.openai.com/codex/pricing)
+- [OpenAI — FAQ do plano gratuito do ChatGPT](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)

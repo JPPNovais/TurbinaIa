@@ -48,6 +48,14 @@ const path = require('path');
  * gemini-gratis passa a pedir a mesma seção de preço, e entra logo depois um
  * guia de planos do ChatGPT no mesmo formato. Os dois passam à frente das
  * listas de prompts de Excel e de imagens.
+ *
+ * Revisão de 30/11/2026 (Search Console 22–28/11): a fila tinha só 2 itens.
+ * As buscas sobre o Claude (~90 impressões na semana, de "claude planos" a
+ * "claude é gratuito") e "como usar o chatgpt" (posição 38) mostram procura
+ * por guia de uso, não só por preço. Entram guias de uso do Claude e do
+ * Gemini, no formato de como-usar-chatgpt-guia-completo-para-iniciantes, sem
+ * repetir as tabelas de preço de claude-gratis-em-2026 e gemini-gratis-em-2026
+ * (que já recebem as buscas de preço): linkam para elas.
  */
 const BACKLOG = [
   {
@@ -191,6 +199,21 @@ const BACKLOG = [
     coveredBy: /reduzir-o-custo-da-api|economizar-na-api|baratear-a-api/i,
     note: 'Complementa quanto-custa-a-api-do-chatgpt-do-claude-e-do-gemini-em-reais (não repita a tabela de preços). Use só o que está em src/data/ai-models.ts e calculator-models.ts: Batch com 50% de desconto (OpenAI e Anthropic), Flex pela metade (OpenAI), leitura de cache do Claude, faixa de contexto longo que encarece o prompt acima do limite. Exemplos com src/lib/api-cost.ts e câmbio de src/data/exchange-rate.ts. Linkar a /calculadora em cada exemplo.',
   },
+  // --- Revisão de 30/11/2026 ---
+  {
+    id: 'como-usar-claude',
+    title: 'Como usar o Claude: guia para iniciantes do chat, Projects, arquivos e Artefatos',
+    seoHint: 'Como usar o Claude: guia completo para iniciantes',
+    coveredBy: /como-usar-(o-)?claude/i,
+    note: 'Guia de uso passo a passo (criar conta, primeiro prompt, enviar PDF, Projects, Artefatos, memória, app no celular), no formato de como-usar-chatgpt-guia-completo-para-iniciantes. Busca vista no Search Console 22–28/11/2026: ~90 impressões em consultas sobre o Claude ("claude planos", "o claude é gratuito", "claude pode ser usado de graça"). Recursos e limites só da central de ajuda (support.claude.com) e de claude.com/pricing, citando a data. NÃO repita a tabela de planos e preços: responda "o Claude é gratuito?" em duas frases e linke claude-gratis-em-2026-o-que-o-plano-sem-custo-da-anthropic-permite-fazer. Linkar também 35-prompts-para-o-claude-modelos-prontos-para-copiar-2026, claude-code-como-instalar-e-usar-a-ia-da-anthropic-para-programar-no-terminal e qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro.',
+  },
+  {
+    id: 'como-usar-gemini',
+    title: 'Como usar o Gemini: guia para iniciantes no celular, no navegador e no Google Workspace',
+    seoHint: 'Como usar o Gemini: guia completo para iniciantes',
+    coveredBy: /como-usar-(o-)?gemini/i,
+    note: 'Guia de uso passo a passo (conta Google, app no Android/iPhone, primeiro prompt, enviar arquivo, Gems, Deep Research, Gemini no Gmail/Docs), no formato de como-usar-chatgpt-guia-completo-para-iniciantes. Recursos só da central de ajuda do Google (support.google.com/gemini) e de gemini.google/us/subscriptions/?hl=en (a versão sem /us/ geolocaliza), citando a data. NÃO repita a tabela de planos: linke gemini-gratis-em-2026-o-que-o-plano-sem-custo-do-google-inclui-e-quando-vale-o-ai-plus para preço. Linkar prompts-para-gemini e melhores-ias-gratuitas-2026.',
+  },
   {
     id: 'prompts-professores',
     title: 'Prompts para professores: plano de aula, atividade, avaliação e correção com IA',
@@ -273,6 +296,10 @@ function suggestInternalPosts(articles, limit = 24) {
     'melhores-ias-2026-ranking',
     'melhores-ias-gratuitas-2026',
     'qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro',
+    'planos-do-chatgpt-em-2026-o-que-o-gratis-o-go-o-plus-e-o-pro-incluem-e-quanto-custam-em-reais',
+    'claude-gratis-em-2026-o-que-o-plano-sem-custo-da-anthropic-permite-fazer',
+    'gemini-gratis-em-2026-o-que-o-plano-sem-custo-do-google-inclui-e-quando-vale-o-ai-plus',
+    'melhor-ia-para-resumir-pdf-e-documentos-longos-chatgpt-claude-gemini-e-notebooklm',
     'melhor-ia-para-escrever-textos-chatgpt-claude-ou-gemini',
     'quanto-custa-a-api-do-chatgpt-do-claude-e-do-gemini-em-reais-exemplos-por-tarefa',
     'como-aparecer-nas-respostas-do-chatgpt',

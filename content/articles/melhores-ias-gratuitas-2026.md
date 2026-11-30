@@ -24,7 +24,7 @@ coverImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=f
 
 | Ferramenta | Melhor para | O que o grátis inclui, segundo a página oficial | O que não entra |
 |---|---|---|---|
-| [ChatGPT Free](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Texto, busca, arquivo e imagem com limite | GPT-5.6 Luna; chats de texto do dia a dia sem teto numérico publicado; busca na web; upload de arquivo e imagem; criação de imagem; Library com 500 MB | GPT-6 e GPT-5.6 Sol. Upload, imagem, voz e análise de dados têm limite próprio |
+| [ChatGPT Free](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Texto, busca, arquivo e imagem com limite | GPT-5.6 Luna; chats de texto do dia a dia sem teto numérico publicado; busca na web; upload de arquivo e imagem; criação de imagem; Library com 512 MB | GPT-6 e GPT-5.6 Sol. Upload, imagem, voz e análise de dados têm limite próprio |
 | [Gemini sem plano](https://gemini.google/subscriptions/) | Pesquisa, imagem e rotina Google | Flash-Lite; geração e edição de imagem; Deep Research; Gemini Live; Canvas; Gems; 15 GB no Google | A página de planos não coloca Flash, Pro nem Gemini 4 Argon no grátis |
 | [Claude Free](https://claude.com/pricing) | Texto longo, arquivo e artefato | Sonnet e Haiku; chat na web, desktop e celular; busca, arquivos, código, memória, conectores, Artefatos, Design, Slides e Docs; até 5 Projects | Opus, Fable, Claude Code e Research. Uso limitado a cada 5 horas e a cada semana |
 | [GitHub Copilot Free](https://docs.github.com/en/copilot/get-started/plans) | Código no editor | Plano gratuito para quem não recebe Copilot por uma organização; 2.000 completações por mês; chat no GitHub.com e no app; modelo só em seleção automática | Copilot na nuvem (é plano pago). Skills de chat na IDE não estão no Free |
@@ -39,15 +39,15 @@ A tabela não inclui Ideogram, Leonardo, Gamma nem Bing Image Creator. A versão
 
 A [FAQ do plano gratuito](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq), atualizada no começo de novembro de 2026, diz que o Free usa o GPT-5.6 Luna. O recurso Think, no app e em lançamento na web, também usa o Luna — não o GPT-5.6 Sol. A página de [modelos no ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) repete: Free e Go não têm GPT-5.6 Sol, e o GPT-6 que está chegando aos planos pagos não é o modelo deles.
 
-Chats de texto do dia a dia não têm um número máximo publicado. A OpenAI condiciona isso a salvaguardas contra abuso. Arquivo, imagem, voz e análise de dados contam em outro limite, e o produto avisa quando ele estoura. A mesma FAQ lista busca na web, leitura de arquivo e imagem, criação de imagem, GPTs e uma Library de 500 MB. Anúncios podem aparecer no Free em alguns países; o detalhe está na FAQ de anúncios, não neste resumo.
+Chats de texto do dia a dia não têm um número máximo publicado. A OpenAI condiciona isso a salvaguardas contra abuso. Arquivo, imagem, voz e análise de dados contam em outro limite, e o produto avisa quando ele estoura. A mesma FAQ lista busca na web, leitura de arquivo e imagem, criação de imagem, GPTs e uma Library de 512 MB. Anúncios podem aparecer no Free em alguns países; o detalhe está na FAQ de anúncios, não neste resumo.
 
-Quem está começando pelo chat, e não pelo plano, tem o [guia de como usar o ChatGPT](/blog/como-usar-chatgpt-guia-completo-para-iniciantes). Modelos prontos para colar estão na [lista de prompts para ChatGPT](/blog/prompts-prontos-para-chatgpt).
+Quem está começando pelo chat, e não pelo plano, tem o [guia de como usar o ChatGPT](/blog/como-usar-chatgpt-guia-completo-para-iniciantes). Modelos prontos para colar estão na [lista de prompts para ChatGPT](/blog/prompts-prontos-para-chatgpt). Quando o Free deixar de bastar, o que o Go, o Plus e os Pro liberam, com valores em reais, está em [Planos do ChatGPT em 2026](/blog/planos-do-chatgpt-em-2026-o-que-o-gratis-o-go-o-plus-e-o-pro-incluem-e-quanto-custam-em-reais).
 
 ### Gemini
 
 A [página de planos do Gemini](https://gemini.google/subscriptions/) descreve o Free como acesso ao modelo Flash-Lite, com geração e edição de imagem, Deep Research, Gemini Live, Canvas e Gems, além de 15 GB somando Gmail, Drive e Fotos. Flash, Pro e Gemini 4 Argon aparecem nos planos pagos dessa página, não no grátis.
 
-Isso é diferente do que este guia dizia em junho, quando o texto ainda falava em Gemini 1.5 Flash sem um limite claro. O nome do modelo grátis mudou. Se a tarefa é prompt para o app do Google, os [prompts para o Gemini](/blog/prompts-para-gemini) seguem o formato que o produto aceita hoje.
+Isso é diferente do que este guia dizia em junho, quando o texto ainda falava em Gemini 1.5 Flash sem um limite claro. O nome do modelo grátis mudou. Se a tarefa é prompt para o app do Google, os [prompts para o Gemini](/blog/prompts-para-gemini) seguem o formato que o produto aceita hoje. O plano grátis em detalhe, e quando vale o AI Plus, está no guia do [Gemini grátis em 2026](/blog/gemini-gratis-em-2026-o-que-o-plano-sem-custo-do-google-inclui-e-quando-vale-o-ai-plus).
 
 ### Claude
 
@@ -84,7 +84,7 @@ Para o passo a passo de prompt de imagem, o texto [como criar imagens com IA gr�
 
 **Pesquisa ligada à conta Google.** Gemini no Flash-Lite, com Deep Research e Gems no grátis. Não conte com o Gemini 4 Argon: a página de planos o coloca na assinatura.
 
-**Documento longo e arquivo.** Claude Free, com Sonnet e o limite de 5 horas e de semana. Opus não está nesse plano.
+**Documento longo e arquivo.** Claude Free, com Sonnet e o limite de 5 horas e de semana. Opus não está nesse plano. Para PDF e relatório extenso, o comparativo de [melhor IA para resumir PDF](/blog/melhor-ia-para-resumir-pdf-e-documentos-longos-chatgpt-claude-gemini-e-notebooklm) compara ChatGPT, Claude, Gemini e NotebookLM nessa tarefa.
 
 **Código no editor.** GitHub Copilot Free, se você não estiver numa organização que já fornece Copilot. Duas mil completações por mês e modelo automático.
 

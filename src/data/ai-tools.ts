@@ -311,7 +311,6 @@ export const AI_TOOLS: AITool[] = [
     pricingDetails: 'Plano Grátis: Acesso limitado a Chat; Plano Chat: US$ 29/mês (faturamento mensal) ou US$ 24/mês (faturamento anual) para 5 assentos, palavras ilimitadas em Chat, acesso a todos os LLMs (GPT-4o, Claude, Gemini), projetos de chat ilimitados; Plano Enterprise: preço customizado (SSO, acesso à API, suporte dedicado). A Copy.ai reestruturou os planos pagos: os antigos tiers de quatro dígitos (Growth, Expansion, Scale) saíram da página oficial de preços e deram lugar ao Plano Agents, a US$ 249/mês (cerca de US$ 211/mês no faturamento anual) para até 10 assentos e 10.000 créditos de workflow/mês, com acesso ao Content Agent Studio.',
     url: 'https://www.copy.ai',
     tags: ['copywriting', 'marketing', 'conteúdo', 'geração de texto', 'anúncios', 'vendas'],
-    popularityRank: 32,
     updatedAt: '2026-10',
   },
 
@@ -337,7 +336,7 @@ export const AI_TOOLS: AITool[] = [
     tags: ['código', 'programação', 'vscode', 'autocompletar', 'developer', 'github'],
     isFeatured: true,
     popularityRank: 6,
-    updatedAt: '2026-11',
+    updatedAt: '2026-12',
   },
   {
     id: 'cursor',
@@ -1055,7 +1054,6 @@ export const AI_TOOLS: AITool[] = [
     pricingDetails: 'Plano Grátis: 80 créditos mensais, 480p, marca d\'água, sem direitos comerciais; Plano Standard: US$ 10/mês (US$ 8/mês anual) para 700 créditos/mês, todas as resoluções, sem marca d\'água, direitos comerciais; Plano Pro: US$ 35/mês (US$ 28/mês anual) para 2.300 créditos/mês, velocidades de geração mais rápidas; Plano Fancy: US$ 95/mês (US$ 76/mês anual) para 6.000 créditos/mês, geração mais rápida.',
     url: 'https://www.pika.art/',
     tags: ['vídeo', 'geração', 'animação', 'edição', 'discord'],
-    popularityRank: 31,
     updatedAt: '2026-08',
   },
   {

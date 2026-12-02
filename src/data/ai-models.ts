@@ -27,14 +27,14 @@ export const aiModels: AIModel[] = [
     name: 'ChatGPT (GPT-6 Astra, GPT-6.1 Sol, GPT-6 Sol, GPT-6 Luna e GPT-5.6)',
     developer: 'OpenAI',
     category: 'Texto & Código',
-    pricing: 'Plano gratuito disponível; Go US$ 8/mês; Plus US$ 20/mês; Pro US$ 100, US$ 200 ou US$ 500/mês. Business: US$ 20 por usuário/mês no plano anual ou US$ 25 no mensal, a partir de 2 usuários; a OpenAI está implantando também um assento Premium, com mais uso que o Standard e sem limite de 5 horas — preço do assento Premium: consultar site oficial. Enterprise e Edu: preço sob consulta — consultar site oficial. No ChatGPT, os planos gratuito e Go dão acesso ao GPT-6 Luna; Plus e Pro dão acesso ao GPT-6 Astra, ao GPT-6.1 Sol e ao GPT-6 Sol, com limites ampliados no Pro. No Codex, os planos Pro não têm limite de 5 horas e o Pro de US$ 500 inclui o modo Ultrafast. API, por milhão de tokens de entrada/saída, para prompts de até 272 mil tokens: GPT-6.2 Astra US$ 8/US$ 40; GPT-6.2 Sol US$ 2/US$ 10; GPT-6 Astra US$ 10/US$ 50; GPT-6.1 Sol US$ 2/US$ 10; GPT-6.1 Terra US$ 1/US$ 5; GPT-6 Sol US$ 2/US$ 10; GPT-6 Luna US$ 0,10/US$ 0,50; GPT-5.6 Sol US$ 4/US$ 20, preço promocional até 30 de novembro de 2026. Acima de 272 mil tokens de entrada vale a faixa de contexto longo, por exemplo US$ 20/US$ 75 no GPT-6 Astra. Batch e Flex custam metade. Janela de contexto de 1,05M de tokens e saída de até 128 mil tokens nos modelos GPT-6 e GPT-6.1.',
+    pricing: 'Plano gratuito disponível; Go US$ 8/mês; Plus US$ 20/mês; Pro US$ 100, US$ 200 ou US$ 500/mês. Business: US$ 20 por usuário/mês no plano anual ou US$ 25 no mensal, a partir de 2 usuários; a OpenAI está implantando também um assento Premium, com mais uso que o Standard e sem limite de 5 horas — preço do assento Premium: consultar site oficial. Enterprise e Edu: preço sob consulta — consultar site oficial. No ChatGPT, os planos gratuito e Go dão acesso ao GPT-6 Luna; Plus e Pro dão acesso ao GPT-6 Astra, ao GPT-6.1 Sol e ao GPT-6 Sol, com limites ampliados no Pro. No Codex, os planos Pro não têm limite de 5 horas e o Pro de US$ 500 inclui o modo Ultrafast. API, por milhão de tokens de entrada/saída, para prompts de até 272 mil tokens: GPT-6.2 Astra US$ 8/US$ 40; GPT-6.2 Sol US$ 2/US$ 10; GPT-6 Astra US$ 10/US$ 50; GPT-6.1 Sol US$ 2/US$ 10; GPT-6.1 Terra US$ 1/US$ 5; GPT-6 Sol US$ 2/US$ 10; GPT-6 Luna US$ 0,10/US$ 0,50; GPT-5.6 Sol US$ 5/US$ 30 (o preço promocional de US$ 4/US$ 20 terminou em 30 de novembro de 2026). Acima de 272 mil tokens de entrada vale a faixa de contexto longo, por exemplo US$ 20/US$ 75 no GPT-6 Astra. Batch e Flex custam metade. Janela de contexto de 1,05M de tokens e saída de até 128 mil tokens nos modelos GPT-6 e GPT-6.1.',
     pros: [
       'GPT-5.6 Sol (versão de agosto de 2026, lançado em 6 de agosto de 2026) é o modelo principal atualizado da OpenAI para usuários Plus e Pro no chat padrão, oferecendo fatos mais confiáveis, respostas mais focadas, maior consistência e um novo slider para escolher o esforço de raciocínio (Instant a High).',
       'GPT-5.6 Luna (versão de agosto de 2026, lançado em 6 de agosto de 2026) é o novo modelo padrão para usuários dos planos Free e Go no chat padrão, com acesso a chats de texto ilimitados (sujeito a limites de uso indevido) e um novo "Think button" para raciocínio mais profundo em perguntas difíceis (disponível a partir da semana de 10 de agosto de 2026).',
       'GPT-5.6 Sol (lançado em 9 de julho de 2026) e GPT-5.6 Luna (lançado em 9 de julho de 2026) continuam acessíveis em ChatGPT Work e Codex para todos os planos, incluindo gratuito e Go, e são distintos das versões de agosto para o chat padrão.',
       'As versões de agosto de GPT-5.6 Sol e Luna demonstram forte desempenho nas avaliações U18 (para usuários com menos de 18 anos) em categorias de segurança e melhoraram o desempenho em saúde.',
       'Grandes pastas de texto (acima de 10 mil caracteres) agora são tratadas como anexos para usuários Enterprise e Education, mantendo o editor mais limpo e protegendo o contexto (a partir de 4 de agosto de 2026).',
-      'A OpenAI reduziu o preço de API do GPT-5.6 Sol em mais de 20% em 21-22 de agosto de 2026 (de US$ 5.00/US$ 30.00 para US$ 4.00/US$ 20.00 por milhão de tokens de entrada/saída em contexto curto), promoção válida até 30 de novembro de 2026, em meio à pressão competitiva de concorrentes como Anthropic e DeepSeek.',
+      'A OpenAI reduziu o preço de API do GPT-5.6 Sol em mais de 20% em 21-22 de agosto de 2026 (de US$ 5.00/US$ 30.00 para US$ 4.00/US$ 20.00 por milhão de tokens de entrada/saída em contexto curto), em meio à pressão competitiva de concorrentes como Anthropic e DeepSeek. A promoção terminou em 30 de novembro de 2026 e o preço voltou a US$ 5.00/US$ 30.00.',
       'GPT-5.6 Sol ganhou um modo "Ultrafast" em preview (lançado em 13-14 de agosto de 2026), que roda até 14x mais rápido que o modo padrão (até 750 tokens de saída/segundo), com inferência acelerada via parceria com a Cerebras. Por enquanto disponível apenas via API, em acesso limitado a clientes selecionados.',
       'O modo de voz avançado (ativado em setembro de 2024 para Plus, mais amplo em meses seguintes) oferece interações humanizadas em tempo real, com menor latência, melhor personalidade e menos interrupções. Novos modelos de voz em tempo real na API (7 de maio de 2026) podem raciocinar, traduzir e transcrever fala. O modo de voz foi expandido para ChatGPT Work e Codex no aplicativo de desktop (23 de julho de 2026).',
       'ChatGPT Voice agora suporta uploads de arquivos e uso em Projetos para análise e referência de chats, fontes e instruções do projeto (a partir de 7 de agosto de 2026).',
@@ -104,7 +104,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://chatgpt.com',
-    pricesCheckedAt: '2026-11-25',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://chatgpt.com/pricing',
       'https://developers.openai.com/codex/pricing',
@@ -179,7 +179,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://claude.ai',
-    pricesCheckedAt: '2026-11-25',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://claude.com/pricing',
       'https://platform.claude.com/docs/en/about-claude/pricing',
@@ -192,7 +192,7 @@ export const aiModels: AIModel[] = [
     name: 'Gemini 3.x Models (Gemini 3.1 Pro, Gemini 3.5 Flash, Gemini 3.5 Flash-Lite, Gemini 3.6 Flash, Gemini 3.7 Flash, Gemini 3.8 Flash, Gemini AI Pro, Gemini AI Ultra)',
     developer: 'Google',
     category: 'Texto & Código',
-    pricing: 'Plano gratuito disponível; Google AI Plus US$ 4,99/mês; Google AI Pro US$ 19,99/mês; Google AI Ultra US$ 99,99 ou US$ 199,99/mês. No Brasil: AI Plus R$ 24,99/mês, AI Pro R$ 96,99/mês e AI Ultra R$ 779,90 ou R$ 999,90/mês. O gratuito tem seleção automática de modelo e 15 GB de armazenamento. Plus: Gemini 4 Hydrogen, o dobro dos limites do gratuito e 400 GB. Pro: Gemini 4 Neon e Gemini 4 Hydrogen, 4x os limites do gratuito e 5 TB. Ultra: acesso máximo ao Gemini 4 Carbon, ao Gemini 4 Neon e ao Gemini 4 Hydrogen, 5x os limites do AI Pro no plano de US$ 99,99 ou 20x no de US$ 199,99, e a partir de 20 TB. Gemini Enterprise: a partir de US$ 30 por licença/mês; preço de cada edição (Business, Standard e Plus): consultar site oficial. API no tier pago, por milhão de tokens de entrada/saída: Gemini 4 Carbon e Gemini 4 Argon US$ 4/US$ 20 desde 1º de dezembro de 2026 (preço promocional de US$ 2/US$ 10 vigorou até 30 de novembro); Gemini 4 Neon US$ 3/US$ 15; Gemini 4 Hydrogen US$ 1,50/US$ 7,50; Gemini 3.8 Flash e 3.6 Flash US$ 0,75/US$ 3,75 até 31 de dezembro de 2026 e US$ 1,50/US$ 7,50 depois; Gemini 3.1 Pro Preview US$ 2/US$ 12 para prompts de até 200 mil tokens e US$ 4/US$ 18 acima; Gemini 3.5 Flash-Lite US$ 0,30/US$ 2,50; Gemini 3.1 Flash-Lite US$ 0,25/US$ 1,50. Os tokens de raciocínio são cobrados como saída. Contexto de 1.048.576 tokens nesses modelos. A partir de 1º de dezembro de 2026, as chamadas ao Gemini 2.5 Pro na API passam a ser atendidas pelo Gemini 3.8 Flash e cobradas pelo preço dele.',
+    pricing: 'Plano gratuito disponível; Google AI Plus US$ 4,99/mês; Google AI Pro US$ 19,99/mês; Google AI Ultra US$ 99,99 ou US$ 199,99/mês. No Brasil: AI Plus R$ 24,99/mês, AI Pro R$ 96,99/mês e AI Ultra R$ 779,90 ou R$ 999,90/mês. O gratuito tem seleção automática de modelo e 15 GB de armazenamento. Plus: Gemini 4 Hydrogen, o dobro dos limites do gratuito e 400 GB. Pro: Gemini 4 Neon e Gemini 4 Hydrogen, 4x os limites do gratuito e 5 TB. Ultra: acesso máximo ao Gemini 4 Carbon, ao Gemini 4 Neon e ao Gemini 4 Hydrogen, 5x os limites do AI Pro no plano de US$ 99,99 ou 20x no de US$ 199,99, e a partir de 20 TB. Gemini Enterprise: a partir de US$ 30 por licença/mês; preço de cada edição (Business, Standard e Plus): consultar site oficial. API no tier pago, por milhão de tokens de entrada/saída: Gemini 4 Carbon e Gemini 4 Argon US$ 4/US$ 20 desde 1º de dezembro de 2026 (preço promocional de US$ 2/US$ 10 vigorou até 30 de novembro); Gemini 4 Neon US$ 3/US$ 15; Gemini 4 Hydrogen US$ 1,50/US$ 7,50; Gemini 3.8 Flash e 3.6 Flash US$ 0,75/US$ 3,75 até 31 de dezembro de 2026 e US$ 1,50/US$ 7,50 depois; Gemini 3.1 Pro Preview US$ 2/US$ 12 para prompts de até 200 mil tokens e US$ 4/US$ 18 acima; Gemini 3.5 Flash-Lite US$ 0,30/US$ 2,50; Gemini 3.1 Flash-Lite US$ 0,25/US$ 1,50. Os tokens de raciocínio são cobrados como saída. Contexto de 1.048.576 tokens nesses modelos. Desde 1º de dezembro de 2026, o Gemini 2.5 Pro está desligado e as chamadas a ele na API são atendidas pelo Gemini 3.8 Flash e cobradas pelo preço dele.',
     pros: [
       'Modelos Gemini 3.x oferecem uma vasta janela de contexto de até 1 milhão de tokens em todos os tiers, ideal para processar grandes volumes de informações em texto, imagem, áudio e vídeo.',
       'Gemini 3.5 Flash e 3.6 Flash são modelos de produção de ponta do Google, otimizados para tarefas de alto volume com velocidade e custo-benefício.',
@@ -241,7 +241,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://aistudio.google.com',
-    pricesCheckedAt: '2026-12-01',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://gemini.google/us/subscriptions/?hl=en',
       'https://gemini.google/br/subscriptions/',
@@ -295,7 +295,7 @@ export const aiModels: AIModel[] = [
       value: 4.6
     },
     affiliateUrl: 'https://llama.meta.com/',
-    pricesCheckedAt: '2026-11-25',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://dev.meta.ai/docs/pricing-rate-limits',
       'https://dev.meta.ai/docs/models',
@@ -323,7 +323,7 @@ export const aiModels: AIModel[] = [
     cons: [
       'DALL-E GPT oficial será retirado do ChatGPT em 30 de agosto de 2026, e os usuários são encorajados a usar o ChatGPT Images.',
       'DALL-E 2 e DALL-E 3 foram oficialmente descontinuados em 12 de maio de 2026, sendo substituídos por GPT Image 1.5 e 2.0.',
-      'Os modelos `gpt-image-1`, `gpt-image-1-mini`, `gpt-image-1.5` e `chatgpt-image-latest` serão descontinuados em 1º de dezembro de 2026 (o `gpt-image-1` em 23 de outubro de 2026), consolidando todos os serviços de geração de imagens no `gpt-image-2`. Isso pode exigir uma segunda migração para desenvolvedores que haviam migrado recentemente do DALL-E 3 para o GPT Image 1.5.',
+      'Os modelos `gpt-image-1-mini`, `gpt-image-1.5` e `chatgpt-image-latest` foram desligados em 1º de dezembro de 2026 (o `gpt-image-1` em 23 de outubro de 2026), com o GPT Image 2.6 Sunburst ou o GPT Image 2.6 Flare como substitutos indicados. Isso exigiu uma segunda migração de quem havia saído recentemente do DALL-E 3 para o GPT Image 1.5.',
       'Ainda pode apresentar resultados que parecem "falsos" ou não atingir o fotorrealismo de alguns concorrentes como o Midjourney em certos casos.',
       'Apesar das melhorias, o modelo ainda pode ter dificuldades com tipografia complexa ou texto muito longo.',
       'O acesso completo e ilimitado aos recursos avançados requer assinatura do ChatGPT Plus.',
@@ -337,7 +337,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://chatgpt.com',
-    pricesCheckedAt: '2026-11-25',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://chatgpt.com/pricing',
       'https://developers.openai.com/api/docs/pricing',
@@ -397,7 +397,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://midjourney.com',
-    pricesCheckedAt: '2026-11-25',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans',
     ],
@@ -444,7 +444,7 @@ export const aiModels: AIModel[] = [
       value: 4.8
     },
     affiliateUrl: 'https://stability.ai',
-    pricesCheckedAt: '2026-11-25',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://platform.stability.ai/pricing',
       'https://stability.ai/license',
@@ -489,7 +489,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://www.make.com',
-    pricesCheckedAt: '2026-11-25',
+    pricesCheckedAt: '2026-12-02',
     pricingSources: [
       'https://www.make.com/en/pricing',
       'https://help.make.com/adjustments-to-plans-and-pricing',

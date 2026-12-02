@@ -11,6 +11,7 @@ tags:
 author: Redação Turbina IA
 isFeatured: false
 date: "2026-11-17"
+updatedAt: "2026-12-02"
 coverImage: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
 ---
 
@@ -29,7 +30,7 @@ Essa diferença de cobrança é o que torna a conta contraintuitiva. A entrada q
 
 ## Quanto custam os principais modelos por milhão de tokens
 
-Os preços abaixo foram conferidos nas páginas oficiais de cada provedora em 16 de novembro de 2026 e são os mesmos usados pela [calculadora de custos de API](/calculadora) do Turbina IA — os números mudam com frequência, então vale sempre confirmar o valor atual antes de orçar um projeto.
+Os preços abaixo foram conferidos nas páginas oficiais de cada provedora em 16 de novembro de 2026 (a linha do Gemini 4 Carbon / Argon foi atualizada em 2 de dezembro de 2026) e são os mesmos usados pela [calculadora de custos de API](/calculadora) do Turbina IA — os números mudam com frequência, então vale sempre confirmar o valor atual antes de orçar um projeto.
 
 | Modelo | Entrada (US$/milhão) | Saída (US$/milhão) | Observação |
 |---|---|---|---|
@@ -39,7 +40,7 @@ Os preços abaixo foram conferidos nas páginas oficiais de cada provedora em 16
 | Claude Sonnet 5.5 | 2,00 | 10,00 | Modelo intermediário da Anthropic |
 | GPT-6.1 Sol | 2,00 | 10,00 | Acima de 272 mil tokens de prompt, sobe para 4,00/15,00 |
 | Claude Opus 5.5 | 4,00 | 20,00 | O mais caro entre os modelos de acesso geral da Anthropic |
-| Gemini 4 Carbon / Argon | 2,00 | 10,00 | Preço promocional até 30/11/2026; a partir de dezembro dobra para 4,00/20,00 |
+| Gemini 4 Carbon / Argon | 4,00 | 20,00 | Preço desde 1º/12/2026; o promocional de 2,00/10,00 valeu até 30/11/2026 |
 | GPT-6 Astra | 10,00 | 50,00 | O modelo padrão do ChatGPT Plus hoje; o mais caro da OpenAI na API |
 
 A [página oficial de preços da Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) confirma os valores do Claude, enquanto a [documentação de preços do Gemini](https://ai.google.dev/gemini-api/docs/pricing) mostra o mesmo padrão promocional em todos os modelos Flash recentes do Google: preço de lançamento mais baixo por um prazo definido, com reajuste já anunciado para o início de 2027.
@@ -62,7 +63,7 @@ Um texto de 1.500 palavras em português equivale a aproximadamente 2.100 tokens
 
 ### Revisar um bug complicado de código
 
-Para uma tarefa que exige mais raciocínio — analisar 4 mil tokens de código e contexto de erro e devolver uma explicação com o patch, cerca de 1.200 tokens —, a diferença de preço entre os modelos de ponta fica mais evidente. O Claude Opus 5.5 cobra R$ 0,23 por chamada; o Gemini 4 Carbon, ainda no preço promocional, sai por R$ 0,11; já o GPT-6 Astra, hoje o modelo padrão do ChatGPT Plus, custa R$ 0,57 — mais que o dobro do Opus 5.5 pela mesma tarefa. Vale lembrar que o preço promocional do Gemini 4 Carbon termina em 30 de novembro: a partir de dezembro, o valor dobra e empata com o do Opus 5.5.
+Para uma tarefa que exige mais raciocínio — analisar 4 mil tokens de código e contexto de erro e devolver uma explicação com o patch, cerca de 1.200 tokens —, a diferença de preço entre os modelos de ponta fica mais evidente. O Claude Opus 5.5 cobra R$ 0,23 por chamada, e o Gemini 4 Carbon, que custa o mesmo por token desde 1º de dezembro, também sai por R$ 0,23; já o GPT-6 Astra, hoje o modelo padrão do ChatGPT Plus, custa R$ 0,57 — mais que o dobro do Opus 5.5 pela mesma tarefa. Até 30 de novembro, no preço promocional, o Gemini 4 Carbon saía pela metade (R$ 0,11).
 
 
 ![Imagem ilustrativa sobre Quanto custa a API do ChatGPT, do Claude e do Gemini em reais: exemplos por tarefa](https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80)

@@ -1030,10 +1030,10 @@ export const AI_TOOLS: AITool[] = [
       'Explorar ideias criativas de narrativa visual',
     ],
     pricing: 'Pago',
-    pricingDetails: 'Plano Grátis: acesso limitado ao Veo 3.1 Fast pelo app Gemini (3 gerações/dia); Google AI Pro a US$ 19.99/mês inclui 1.000 créditos Flow/mês (equivalente a ~100 vídeos Veo 3.1 Lite, ~50 Veo 3.1 Fast ou ~10 Veo 3.1 Quality, 5 gerações/dia no app Gemini); Google AI Ultra a US$ 99.99/mês (20TB de armazenamento) ou US$ 200/mês (30TB), com limites bem mais altos de Flow e Veo 3.1 Quality, além de YouTube Premium. Plano Estudantil Grátis (1 ano) até o final do ano acadêmico de 2026. Planos de API (Gemini API, Vertex AI, pay-per-second): Veo 3.1 Quality (US$ 0.40/segundo), Veo 3.1 Fast (US$ 0.15/segundo), Veo 3.1 Lite (a partir de US$ 0.03/segundo, sem áudio). Veo 2 e o Veo 3 original foram descontinuados em 30 de junho de 2026.',
+    pricingDetails: 'Plano Grátis: acesso limitado ao Veo 3.1 Fast pelo app Gemini (3 gerações/dia); Google AI Pro a US$ 19.99/mês inclui 1.000 créditos Flow/mês (equivalente a ~100 vídeos Veo 3.1 Lite, ~50 Veo 3.1 Fast ou ~10 Veo 3.1 Quality, 5 gerações/dia no app Gemini); Google AI Ultra a US$ 99.99/mês (20TB de armazenamento) ou US$ 200/mês (30TB), com limites bem mais altos de Flow e Veo 3.1 Quality, além de YouTube Premium. Plano Estudantil Grátis (1 ano) até o final do ano acadêmico de 2026. Planos de API (Gemini API, Vertex AI, pay-per-second, com áudio nativo): Veo 3.1 Quality a US$ 0.40/segundo em 720p/1080p (US$ 0.60/segundo em 4K); Veo 3.1 Fast a US$ 0.10/segundo em 720p (US$ 0.12/segundo em 1080p, US$ 0.30/segundo em 4K) — preço reduzido de US$ 0.15/segundo; Veo 3.1 Lite a partir de US$ 0.05/segundo em 720p (US$ 0.08/segundo em 1080p, sem versão 4K). Veo 2 e o Veo 3 original foram descontinuados em 30 de junho de 2026.',
     url: 'https://ai.google/frontier/veo/',
     tags: ['vídeo', 'geração', 'google', 'cinematográfico', 'animação', 'áudio', 'multimodal'],
-    updatedAt: '2026-08',
+    updatedAt: '2026-12',
   },
   {
     id: 'pika-labs',

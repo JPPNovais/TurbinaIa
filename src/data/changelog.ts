@@ -13,6 +13,58 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: 'openai-gpt-6-protein-design-2026-11',
+    date: '2026-11',
+    title: 'OpenAI diz que o GPT-6 já projeta proteínas usando só raciocínio e código',
+    developer: 'OpenAI',
+    category: 'Pesquisa',
+    description: 'Em 24 de novembro de 2026, a OpenAI publicou um preprint afirmando que os modelos GPT-6 conseguem propor estruturas e sequências de proteínas usando raciocínio e geração de código, sem depender de um modelo especializado de biologia para o desenho em si. Testes de bancada feitos pela parceira Onava confirmaram ligação em cerca de 10,9% dos 322 "minibinders" propostos para cinco alvos, e em cerca de 70% de 182 redesenhos de loops de anticorpo contra o receptor IL-4Rα.',
+    highlights: [
+      'A própria OpenAI reconhece limitações: ferramentas especializadas como o ProteinMPNN e o ESMFold ainda entraram no pipeline para sugerir sequências e filtrar candidatos, e a previsão de estrutura completa da proteína pelo modelo interno da empresa marcou TM-score de 0,38, bem abaixo do 0,93 do ESMFold2.',
+      'A OpenAI diz estar avaliando o risco biológico do avanço segundo seu próprio Preparedness Framework, e os resultados ainda não tiveram revisão por pares independente.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'openai-cisco-shirudo-2026-11',
+    date: '2026-11',
+    title: 'OpenAI e Cisco lançam o Shirudo, runtime open source que blinda Linux sem exigir patch imediato',
+    developer: 'OpenAI',
+    category: 'Lançamento',
+    description: 'Em 23 de novembro de 2026, a OpenAI e a Cisco lançaram em código aberto o Shirudo, um runtime para Linux baseado em eBPF que aplica barreiras temporárias a sistemas vulneráveis enquanto a correção definitiva não chega, sem exigir reinício do serviço. O projeto é uma reconstrução do Tetragon, a plataforma de segurança em eBPF que a Cisco havia aberto via Isovalent em 2022.',
+    highlights: [
+      'Agentes de IA geram e testam as "blindagens" temporárias, mas cada uma só entra em produção depois de assinada, verificada e aprovada por um operador humano — e a ferramenta ainda está em estágio pré-lançamento, sem ser considerada pronta para produção, segundo a SecurityWeek.',
+      'O núcleo do projeto usa licença BSD 2-Clause, com os programas eBPF sob licença dupla BSD/GPL.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'google-ai-mode-personal-intelligence-wallet-2026-11',
+    date: '2026-11',
+    title: 'Google conecta o Google Wallet ao AI Mode da Busca, com Drive e Gemini a caminho',
+    developer: 'Google',
+    category: 'Atualização',
+    description: 'A partir de 23 de novembro de 2026, o Google começou a liberar a conexão opcional do Google Wallet ao recurso "Personal Intelligence" do AI Mode na Busca — o mesmo vínculo já havia chegado ao aplicativo Gemini em 13 de novembro. O acesso é somente leitura: o AI Mode pode sugerir corte de gastos ou melhor uso de benefícios de cartão, mas não movimenta, administra nem investe dinheiro do usuário.',
+    highlights: [
+      'A conexão é opcional (opt-in), configurada em Configurações de Busca > Personalização da Busca ou no painel de apps conectados, e o Google afirma não treinar modelos generativos diretamente com dados de Gmail, Drive, Agenda ou Wallet.',
+      'Acesso ao Drive e ao aplicativo Gemini dentro do Personal Intelligence foram anunciados como próximos passos, ainda sem data de chegada nem lista de países cobertos.',
+    ],
+    impact: 'Baixo',
+  },
+  {
+    id: 'meta-muse-ember-lancamento-2026-11',
+    date: '2026-11',
+    title: 'Meta lança o Muse Ember, modelo leve para tarefas de agente em alto volume',
+    developer: 'Meta',
+    category: 'Lançamento',
+    description: 'Em 9 de novembro de 2026, a Meta Superintelligence Labs lançou o Muse Ember, o modelo mais leve e barato da família Muse até hoje, disponível como muse-ember-1.0 no Muse Code e na API da Meta. Multimodal (texto, imagem, áudio e vídeo) e com contexto de 1 milhão de tokens, foi desenhado para trabalhar ao lado de um modelo maior como o Muse Wonder dentro de um fluxo de agente: o Wonder planeja, o Ember executa o volume.',
+    highlights: [
+      'Preço de API: US$ 0,10/milhão de tokens de entrada, US$ 0,004/milhão em cache e US$ 0,50/milhão de saída — uma fração do custo de um modelo de ponta.',
+      'Nos benchmarks divulgados pela própria Meta, o Ember supera o Claude Haiku 5.5 e o GPT-6 Luna em alguns testes de agente (como o Terminal-Bench 4.0), mas perde em outros (como o FrontierCode 2.0); os números não têm verificação independente, e a Meta não libera os pesos do modelo.',
+    ],
+    impact: 'Médio',
+  },
+  {
     id: 'nvidia-rubin-hpc-sc26-2026-11',
     date: '2026-11',
     title: 'Nvidia apresenta o chip Rubin HPC e um pacote de ferramentas científicas na SC26',

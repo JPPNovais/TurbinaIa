@@ -4493,4 +4493,28 @@ export const GLOSSARIO: GlossarioTerm[] = [
     example: 'Em novembro de 2026, a OpenAI publicou um estudo mostrando que modelos GPT-6 conseguem propor estruturas de proteínas usando só raciocínio e código — um avanço útil para pesquisa médica, mas que a própria empresa disse estar avaliando sob a ótica do risco de uplift biológico antes de ampliar o acesso.',
     relatedTerms: ['Framework de Preparação (Preparedness Framework)', 'Red Teaming'],
   },
+  {
+    id: 'control-room-ia',
+    term: 'Control Room (Sala de Controle)',
+    category: 'Segurança & Ética',
+    definition: 'Sistema central que acompanha as cargas de trabalho de modelos de IA em execução numa infraestrutura de pesquisa e consegue interrompê-las rapidamente quando surge um risco de segurança. Cada motor de inferência confere com o serviço de Control Room antes de atender a um pedido, e um monitor de desalinhamento pode disparar a parada de uma tarefa específica; se o próprio serviço cair ou for desligado, o desenho prevê que a integração recuse novos pedidos de inferência em vez de deixá-los passar sem supervisão.',
+    example: 'A OpenAI descreve o Control Room como já implantado na própria infraestrutura de pesquisa da empresa, como uma camada adicional de contenção para modelos que lidam com tarefas de maior risco.',
+    relatedTerms: ['Framework de Preparação (Preparedness Framework)', 'Red Teaming', 'Desligamento Automático'],
+  },
+  {
+    id: 'publicidade-em-chatbots-de-ia',
+    term: 'Publicidade em Chatbots de IA',
+    category: 'Aplicações',
+    definition: 'Modelo de negócio em que um assistente de IA exibe anúncios pagos, visualmente separados e identificados como publicidade, dentro da própria conversa ou ao lado dela — geralmente restrito a contas do plano gratuito ou de entrada, sem afetar o conteúdo da resposta do modelo. É uma forma de monetizar o uso gratuito sem depender só de assinatura, e por isso vem sendo testada por alguns laboratórios enquanto outros evitam o formato por ora.',
+    example: 'A OpenAI começou a testar anúncios no ChatGPT em fevereiro de 2026 para contas dos planos Grátis e Go nos EUA, e ampliou o teste a Reino Unido, México, Brasil, Japão e Coreia do Sul ainda no mesmo ano; contas Plus, Pro, Business e Enterprise continuam sem anúncios. O Google, por ora, nega planos para levar o mesmo formato ao app do Gemini, apesar de já exibir publicidade nos AI Overviews e no Modo IA da Busca.',
+    relatedTerms: ['IA Generativa', 'Agente de IA (AI Agent)'],
+  },
+  {
+    id: 'provador-virtual-com-ia',
+    term: 'Provador Virtual com IA (AI Virtual Try-On)',
+    category: 'Aplicações',
+    definition: 'Recurso que usa um modelo de IA generativa para mostrar como uma peça de roupa ou acessório ficaria em uma pessoa, a partir de uma foto ou selfie enviada, sem precisar de prova física nem de um modelo 3D do corpo escaneado previamente. Diferente dos provadores de realidade aumentada mais antigos, a versão com IA generativa compõe a imagem final combinando a foto da pessoa com a foto do produto, servindo como referência visual — não como medida exata de caimento ou tamanho.',
+    example: 'A OpenAI lançou o recurso "Try On" dentro das compras do ChatGPT em 1º de outubro de 2026: um botão nas fichas de produtos de roupas e acessórios gera, via ChatGPT Images, uma imagem de como a peça ficaria em quem enviou a selfie, guardando a foto de referência para provas futuras até que o usuário a remova. O Google oferece recurso parecido dentro do próprio provador virtual de busca.',
+    relatedTerms: ['IA Generativa', 'Text-to-Image', 'Comércio Agêntico (Agentic Commerce)'],
+  },
 ];

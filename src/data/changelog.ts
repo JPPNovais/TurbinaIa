@@ -13,6 +13,47 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: 'openai-dots-teste-plus-2026-11',
+    date: '2026-11',
+    title: 'OpenAI começa a testar os agentes "dots" para um grupo pequeno de assinantes do Plus',
+    developer: 'OpenAI',
+    category: 'Lançamento',
+    description: 'Em 19 de novembro de 2026, a OpenAI ampliou o teste dos agentes "dots" — até então restritos a contas Pro, Business e Enterprise — para um grupo pequeno de assinantes do plano Plus, em paralelo a uma expansão também para contas Business Standard. A empresa não confirmou liberação geral do recurso para todos os assinantes do Plus.',
+    highlights: [
+      'O teste é limitado: nem todo assinante Plus vê a opção, e a OpenAI não divulgou critério de seleção nem data para abrir a todos.',
+      'Os dots já estavam disponíveis desde a DevDay de 29 de setembro de 2026 para Pro e Business Premium, com acesso ainda em beta no Enterprise sob controle do administrador do workspace.',
+    ],
+    impact: 'Baixo',
+  },
+  {
+    id: 'google-playground-jogos-navegador-2026-10',
+    date: '2026-10',
+    title: 'Google lança o Playground, ferramenta que cria jogos de navegador a partir de um prompt',
+    developer: 'Google',
+    category: 'Lançamento',
+    description: 'Em 7 de outubro de 2026, o Google lançou o Playground, uma plataforma experimental e gratuita (playground.google) que gera jogos simples para rodar direto no navegador a partir de uma descrição em texto, sem exigir programação. O usuário conversa com a IA para criar, testar e ajustar o jogo, podendo enviar imagens de referência que a ferramenta converte em assets gráficos no mesmo estilo.',
+    highlights: [
+      'Disponível de graça para maiores de 18 anos nos EUA; assinantes do Google One AI têm acesso antecipado à ferramenta de criação e um limite semanal de tokens maior.',
+      'O Google e a Unity anunciaram o Unity Spark, produto separado de criação de jogos com IA que deve chegar ao Playground ainda em 2026.',
+      'Concorre com o Horizon Create/Horizon Studio da Meta e a ferramenta Build do Roblox.',
+    ],
+    impact: 'Baixo',
+  },
+  {
+    id: 'anthropic-claude-marketplace-2026-09',
+    date: '2026-09',
+    title: 'Anthropic lança o Claude Marketplace com mais de 2.000 plugins e conectores',
+    developer: 'Anthropic',
+    category: 'Lançamento',
+    description: 'Em 23 de setembro de 2026, a Anthropic lançou o Claude Marketplace, um catálogo único para descobrir conectores, plugins, agentes e serviços de parceiros, com mais de 2.000 itens já no lançamento. O catálogo é dividido em três áreas: conectores e plugins, agentes e produtos, e parceiros de serviços — com integrações de lançamento da Atlassian, Google, Microsoft, Notion e Salesforce.',
+    highlights: [
+      'Desenvolvedores criam conectores e plugins usando o Model Context Protocol (MCP) e Agent Skills; consultorias podem pedir participação na Claude Partner Network.',
+      'Clientes empresariais elegíveis podem usar parte do gasto já comprometido com a Anthropic para comprar produtos listados no Marketplace.',
+      'Os plugins funcionam no Claude Web, Claude Desktop e Claude Cowork, e também ficam disponíveis no Claude Code quando a mesma conta está associada.',
+    ],
+    impact: 'Médio',
+  },
+  {
     id: 'openai-gpt-6-protein-design-2026-11',
     date: '2026-11',
     title: 'OpenAI diz que o GPT-6 já projeta proteínas usando só raciocínio e código',

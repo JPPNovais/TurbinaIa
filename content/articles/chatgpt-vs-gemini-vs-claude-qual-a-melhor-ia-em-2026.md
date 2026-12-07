@@ -104,7 +104,7 @@ O Gemini se apoia na busca do Google e o ChatGPT tem busca na web; os dois traze
 
 ### Imagem
 
-ChatGPT e Gemini geram imagem no próprio chat, inclusive no grátis, com limite. O passo a passo está em [como criar imagens com IA grátis](/blog/como-criar-imagens-com-ia-gratis).
+ChatGPT e Gemini geram imagem no próprio chat, inclusive no grátis, com limite. O passo a passo está em [como criar imagens com IA grátis](/blog/como-criar-imagens-com-ia-gratis), e a comparação com Midjourney e Stable Diffusion, no guia de [melhor IA para criar imagens](/blog/melhor-ia-para-criar-imagens-em-2026-chatgpt-gemini-midjourney-e-stable-diffusion).
 
 ## Qual escolher? Recomendação por perfil
 
@@ -116,7 +116,15 @@ ChatGPT e Gemini geram imagem no próprio chat, inclusive no grátis, com limite
 
 **Quem vive no Google:** Gemini. O AI Plus é a porta de entrada mais barata, e o AI Pro libera o Gemini 4 Argon com 5 TB.
 
-Para ver outras IAs além destas três, o [ranking das melhores IAs em 2026](/blog/melhores-ias-2026-ranking) organiza por uso.
+Para ver outras IAs além destas três, o [ranking das melhores IAs em 2026](/blog/melhores-ias-2026-ranking) organiza por uso, e o guia de [alternativas ao ChatGPT](/blog/alternativas-ao-chatgpt-em-2026-gemini-claude-copilot-perplexity-e-deepseek) inclui Copilot, Perplexity e DeepSeek.
+
+## Como começar em cada uma
+
+| | Guia de uso | Plano grátis e preços em reais |
+|---|---|---|
+| ChatGPT | [Como usar o ChatGPT](/blog/como-usar-chatgpt-guia-completo-para-iniciantes) | [Planos do ChatGPT](/blog/planos-do-chatgpt-em-2026-o-que-o-gratis-o-go-o-plus-e-o-pro-incluem-e-quanto-custam-em-reais) |
+| Gemini | [Como usar o Gemini](/blog/como-usar-o-gemini-guia-para-iniciantes-no-celular-no-navegador-e-no-google-workspace) | [Gemini grátis em 2026](/blog/gemini-gratis-em-2026-o-que-o-plano-sem-custo-do-google-inclui-e-quando-vale-o-ai-plus) |
+| Claude | [Como usar o Claude](/blog/como-usar-o-claude-guia-para-iniciantes-no-chat-projects-e-artefatos) | [Claude grátis em 2026](/blog/claude-gratis-em-2026-o-que-o-plano-sem-custo-da-anthropic-permite-fazer) |
 
 ## Perguntas Frequentes
 

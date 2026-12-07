@@ -1,7 +1,7 @@
 ---
 title: "Claude Grátis em 2026: o Que o Plano Sem Custo da Anthropic Permite Fazer"
-seoTitle: "Claude Grátis em 2026: Limites, Planos e Preços"
-description: "O Claude grátis libera Sonnet, arquivos e conectores, mas não Opus nem Claude Code. Veja os limites e quanto custam Pro, Max e Ultra em reais."
+seoTitle: "Claude é grátis? Limites do Free e preços em reais"
+description: "Sim, o Claude tem plano grátis, com Sonnet e Haiku, mas sem Opus nem Claude Code. Veja os limites e quanto custam Pro, Max e Ultra em reais."
 category: ferramentas
 tags:
   - Claude
@@ -10,13 +10,15 @@ tags:
 author: Redação Turbina IA
 isFeatured: false
 date: "2026-11-05"
-updatedAt: "2026-11-23"
+updatedAt: "2026-12-07"
 coverImage: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=1200&q=80"
 ---
 
-Criar e editar planilhas, conectar o chat ao Google Drive e usar skills prontas para PDF e PowerPoint: nada disso custava zero antes de fevereiro de 2026. A Anthropic liberou esse pacote para quem usa o Claude sem pagar justamente quando a OpenAI começou a testar anúncios no ChatGPT gratuito — um contraste que a própria empresa não deixou passar em branco, repetindo em vários canais que o Claude continuaria "sem anúncios à vista" ([MacRumors](https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/)).
+Sim, o Claude é gratuito: o plano Free custa US$ 0, não pede cartão e dá acesso aos modelos Sonnet e Haiku no site, no app de celular e no desktop, com um limite de uso que se renova a cada 5 horas e a cada semana. O que é pago são o Opus, o Claude Code e o uso maior, a partir do Pro (US$ 20/mês). Abaixo, o que entra no grátis, onde ele trava e quanto custa cada plano em reais, conferido na página oficial em 07/12/2026.
 
-> **Resposta Rápida (TL;DR):** O plano grátis do Claude dá acesso aos modelos Sonnet e Haiku, com uso limitado renovado a cada 5 horas e por semana, além de até 5 Projects, busca na web, memória entre conversas, conectores, skills e criação de arquivos. Não inclui Opus, Claude Code, Research nem prioridade em horários de pico — para isso é preciso o plano Pro, que custa US$ 20/mês no mensal ou US$ 17/mês no anual (cerca de R$ 118 e R$ 100 pela PTAX de 19/11/2026, antes de IOF e impostos). O Max sai por US$ 100/mês e o Ultra por US$ 200/mês.
+> **Resposta Rápida (TL;DR):** O plano grátis do Claude dá acesso aos modelos Sonnet e Haiku, com uso limitado renovado a cada 5 horas e por semana, além de até 5 Projects, busca na web, memória entre conversas, conectores, skills e criação de arquivos. Não inclui Opus, Claude Code, Research nem prioridade em horários de pico — para isso é preciso o plano Pro, que custa US$ 20/mês no mensal ou US$ 17/mês no anual (cerca de R$ 111 e R$ 95 pela PTAX de 01/12/2026, antes de IOF e impostos). O Max sai por US$ 100/mês e o Ultra por US$ 200/mês.
+
+Parte do pacote grátis é recente: criar e editar planilhas, conectar o chat ao Google Drive e usar skills prontas para PDF e PowerPoint passaram a custar zero em fevereiro de 2026, quando a OpenAI começou a testar anúncios no ChatGPT gratuito e a Anthropic repetiu que o Claude continuaria "sem anúncios à vista" ([MacRumors](https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/)). Para o passo a passo de uso (conta, primeiro prompt, Projects e Artefatos), veja o guia [como usar o Claude](/blog/como-usar-o-claude-guia-para-iniciantes-no-chat-projects-e-artefatos).
 
 ## O que está disponível sem pagar nada
 
@@ -48,21 +50,21 @@ A mesma central de ajuda resume a proposta do Pro em uma frase: pelo menos cinco
 | Max | US$ 100/mês | Todos, com Fable até metade do limite semanal | Sim | 5x o do Pro, a cada 5h e por semana |
 | Ultra | US$ 200/mês | Todos, com Fable até metade do limite semanal | Sim | 10x o do Pro por semana, sem limite de 5h para contas verificadas |
 
-*Valores e recursos conforme a página oficial de preços da Anthropic, conferida em 23/11/2026. Os preços não incluem impostos, e Max e Ultra só têm cobrança mensal ([Claude Pricing](https://claude.com/pricing)).*
+*Valores e recursos conforme a página oficial de preços da Anthropic, conferida em 07/12/2026. Os preços não incluem impostos, e Max e Ultra só têm cobrança mensal ([Claude Pricing](https://claude.com/pricing)).*
 
 Para quem usa IA no trabalho em equipe, a Anthropic também vende assentos de Team para times de 2 a 150 pessoas: o assento padrão custa US$ 20 por pessoa/mês na cobrança anual ou US$ 25 na mensal, e o premium, com 5x o uso do padrão, US$ 100 no anual ou US$ 125 no mensal. O Enterprise cobra US$ 20 por assento/mês, com mínimo de 20 assentos e cobrança anual, mais o uso nas tarifas da API ([Claude Pricing](https://claude.com/pricing)).
 
 ### Quanto custa o Claude em reais
 
-A Anthropic cobra em dólar. Convertendo pela PTAX de venda do Banco Central de 19/11/2026 (R$ 5,8889 por dólar), os valores ficam assim, **antes do IOF e de impostos** cobrados pelo cartão:
+A Anthropic cobra em dólar. Convertendo pela PTAX de venda do Banco Central de 01/12/2026 (R$ 5,5686 por dólar), os valores ficam assim, **antes do IOF e de impostos** cobrados pelo cartão:
 
-| Plano | Preço oficial | Em reais (PTAX 19/11/2026) |
+| Plano | Preço oficial | Em reais (PTAX 01/12/2026) |
 |---|---|---|
-| Pro mensal | US$ 20/mês | cerca de R$ 118/mês |
-| Pro anual | US$ 200/ano (US$ 17/mês) | cerca de R$ 1.178/ano (R$ 100/mês) |
-| Max | US$ 100/mês | cerca de R$ 589/mês |
-| Ultra | US$ 200/mês | cerca de R$ 1.178/mês |
-| Team padrão | US$ 20 (anual) ou US$ 25 (mensal) por pessoa/mês | cerca de R$ 118 ou R$ 147 por pessoa/mês |
+| Pro mensal | US$ 20/mês | cerca de R$ 111/mês |
+| Pro anual | US$ 200/ano (US$ 17/mês) | cerca de R$ 1.114/ano (R$ 95/mês) |
+| Max | US$ 100/mês | cerca de R$ 557/mês |
+| Ultra | US$ 200/mês | cerca de R$ 1.114/mês |
+| Team padrão | US$ 20 (anual) ou US$ 25 (mensal) por pessoa/mês | cerca de R$ 111 ou R$ 139 por pessoa/mês |
 
 O valor final na fatura muda com o câmbio do dia do fechamento e com o IOF da sua operadora. Para comparar com o ChatGPT Plus e o Google AI Pro, que tem preço em reais no Brasil, veja o guia [qual IA assinar em 2026](/blog/qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro).
 
@@ -89,9 +91,13 @@ Criar uma conta no Claude é simples: basta acessar claude.ai, informar e-mail o
 2. **Ative conectores só quando precisar.** Ligar o Claude ao Google Drive ou ao Notion é útil, mas cada consulta a um documento externo consome parte da cota da mesma forma que uma pergunta direta — vale desligar o que não está em uso.
 3. **Reserve as skills para tarefas repetitivas.** Em vez de explicar do zero como quer um relatório formatado toda vez, uma skill configurada uma única vez economiza instruções — e, por tabela, mensagens — nas conversas seguintes.
 
-**Leia também:** [Melhor IA Gratuita em 2026: ChatGPT, Gemini e Claude](/blog/melhores-ias-gratuitas-2026). Se o limite do grátis já atrapalha, veja se o Claude Pro compensa no guia [qual IA assinar em 2026](/blog/qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro).
+**Leia também:** [Melhor IA Gratuita em 2026: ChatGPT, Gemini e Claude](/blog/melhores-ias-gratuitas-2026) e [35 prompts para o Claude](/blog/35-prompts-para-o-claude-modelos-prontos-para-copiar-2026), que funcionam no plano grátis. Se o limite do grátis já atrapalha, veja se o Claude Pro compensa no guia [qual IA assinar em 2026](/blog/qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro).
 
 ## Perguntas Frequentes
+
+### O Claude é gratuito ou pago?
+
+Os dois. O plano Free custa US$ 0 e não pede cartão: dá acesso ao Sonnet e ao Haiku com limite de uso renovado a cada 5 horas e a cada semana. Opus, Claude Code e Research exigem plano pago, a partir do Pro, de US$ 20/mês ([Claude Pricing](https://claude.com/pricing)).
 
 ### O Claude grátis tem limite de mensagens por dia?
 
@@ -103,7 +109,7 @@ Não. O acesso ao Claude Code, o agente de linha de comando para programação, 
 
 ### Quanto custa o Claude Pro em reais?
 
-O Pro custa US$ 20 por mês na cobrança mensal ou US$ 200 por ano (US$ 17 por mês) no anual. Pela PTAX de 19/11/2026, isso dá cerca de R$ 118 por mês ou R$ 1.178 por ano, antes do IOF e de impostos. A cobrança é em dólar no cartão ([Claude Pricing](https://claude.com/pricing)).
+O Pro custa US$ 20 por mês na cobrança mensal ou US$ 200 por ano (US$ 17 por mês) no anual. Pela PTAX de 01/12/2026, isso dá cerca de R$ 111 por mês ou R$ 1.114 por ano, antes do IOF e de impostos. A cobrança é em dólar no cartão ([Claude Pricing](https://claude.com/pricing)).
 
 ### Quanto custa o Claude Code?
 

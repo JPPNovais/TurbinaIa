@@ -56,6 +56,14 @@ const path = require('path');
  * Gemini, no formato de como-usar-chatgpt-guia-completo-para-iniciantes, sem
  * repetir as tabelas de preço de claude-gratis-em-2026 e gemini-gratis-em-2026
  * (que já recebem as buscas de preço): linkam para elas.
+ *
+ * Revisão de 07/12/2026 (Search Console 28d até 05/12): a fila zerou de novo.
+ * Entra primeiro um guia de preço do Claude Code: ~20 consultas diferentes em
+ * 28 dias ("planos claude code" em posição 9,75, "claude code preço brasil",
+ * "claude code é pago", "claude code grátis") caem hoje só numa FAQ do
+ * claude-gratis-em-2026. Depois, uma lista de prompts de carreira, o formato
+ * de post que mais recebe clique (prompts-para-gemini, programação,
+ * copywriting); a seção de carreira de prompts-prontos-para-chatgpt tem só 11.
  */
 const BACKLOG = [
   {
@@ -227,6 +235,21 @@ const BACKLOG = [
     seoHint: 'Alternativas ao ChatGPT em 2026 (grátis e pagas)',
     coveredBy: /alternativas-ao-chatgpt|concorrentes-do-chatgpt/i,
     note: 'Busca vista no Search Console: "ias como claude", "concorrente do chatgpt gratuito". Não repita a ficha de melhores-ias-gratuitas-2026 nem o comparativo triplo: organize por motivo da troca (preço, privacidade, documento longo, pesquisa com fonte, código). Plano e preço só de src/data/ai-models.ts. Linkar o ranking, o /comparador e qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro.',
+  },
+  // --- Revisão de 07/12/2026 ---
+  {
+    id: 'claude-code-preco',
+    title: 'Claude Code é grátis? Quanto custa no Pro, no Max e pela API, em reais',
+    seoHint: 'Claude Code é grátis? Preço no Pro, Max e API em R$',
+    coveredBy: /claude-code-(e-gratis|preco|quanto-custa|planos)|quanto-custa-o-claude-code/i,
+    note: 'Buscas vistas no Search Console (28d até 05/12/2026): "planos claude code" (posição 9,75), "claude code preço brasil", "claude code é pago", "claude code grátis", "como ter o claude code de graça". Responda no primeiro parágrafo: o plano Free não inclui o Claude Code; ele vem em todos os planos pagos (Pro, Max, Ultra, Team) e divide o mesmo limite de uso do chat; também dá para usar pela API, pagando por token. Planos e preços só de claude.com/pricing (com User-Agent de navegador) e da central de ajuda support.claude.com, citando a data da consulta; tokens da API só de src/data/calculator-models.ts; reais pela PTAX de src/data/exchange-rate.ts, avisando que IOF e impostos ficam de fora. Mostre quando a assinatura compensa e quando a API compensa sem inventar quantas tarefas cabem no limite (a Anthropic não publica número). NÃO repita a tabela completa de planos do claude-gratis-em-2026-o-que-o-plano-sem-custo-da-anthropic-permite-fazer: linke para ela. Linkar também claude-code-como-instalar-e-usar-a-ia-da-anthropic-para-programar-no-terminal, melhor-ia-gratuita-para-programar-em-2026-copilot-chatgpt-claude-e-gemini-no-codigo, a /calculadora e o /comparador.',
+  },
+  {
+    id: 'prompts-curriculo-entrevista',
+    title: 'Prompts para currículo e entrevista de emprego: modelos para ChatGPT, Gemini e Claude',
+    seoHint: 'Prompts para currículo e entrevista de emprego',
+    coveredBy: /prompts-para-(curriculo|entrevista|carreira)/i,
+    note: 'Lista de prompts por etapa, no formato dos posts prompts-para-… (blocos de código copiáveis, variáveis em colchetes): currículo adaptado à vaga, resumo do LinkedIn, carta de apresentação, simulação de entrevista com perguntas comportamentais, resposta a "fale sobre você", negociação de salário e e-mail de follow-up. Não repita os 11 prompts da seção de carreira de prompts-prontos-para-chatgpt; linke aquela lista. Avise para não colar CPF, endereço nem dado de terceiros e para conferir tudo que a IA escrever sobre a própria experiência (ela pode inventar). Linkar também prompts-para-chatgpt-de-rh-descricao-de-vaga-triagem-de-curriculos-e-feedback (o lado do recrutador) e melhor-ia-para-escrever-textos-chatgpt-claude-ou-gemini.',
   },
 ];
 

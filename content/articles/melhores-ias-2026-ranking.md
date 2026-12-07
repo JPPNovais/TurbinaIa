@@ -51,12 +51,28 @@ No chat, ChatGPT, Claude e Gemini também servem para código. A escolha entre o
 
 ## Melhor IA para imagens
 
-Nesta revisão não há uma lista de geradores de terceiros com cota diária conferida. O que as páginas oficiais citadas acima afirmam:
+A comparação entre geradores (ChatGPT, Gemini, Midjourney e Stable Diffusion) está no guia [melhor IA para criar imagens em 2026](/blog/melhor-ia-para-criar-imagens-em-2026-chatgpt-gemini-midjourney-e-stable-diffusion), e os 30 modelos de prompt por estilo estão em [prompts para gerar imagens com IA](/blog/prompts-para-gerar-imagens-com-ia-30-modelos-por-estilo-para-chatgpt-e-gemini). O que as páginas oficiais citadas acima afirmam:
 
 - O ChatGPT Free cria imagem, com limite próprio, separado do chat de texto.
 - O Gemini sem plano inclui geração e edição de imagem.
 
 O passo a passo de prompt está em [como criar imagens com IA grátis](/blog/como-criar-imagens-com-ia-gratis). Ele não substitui a ficha de plano desta página.
+
+## Melhor IA por tarefa: guias completos
+
+Cada tarefa abaixo tem um guia próprio, com o critério de escolha e o que o plano grátis de cada ferramenta permite:
+
+| Tarefa | Guia |
+|---|---|
+| Escrever textos | [Melhor IA para escrever textos: ChatGPT, Claude ou Gemini](/blog/melhor-ia-para-escrever-textos-chatgpt-claude-ou-gemini) |
+| Resumir PDF e documentos longos | [Melhor IA para resumir PDF](/blog/melhor-ia-para-resumir-pdf-e-documentos-longos-chatgpt-claude-gemini-e-notebooklm) |
+| Traduzir textos e documentos | [Melhor IA para traduzir: ChatGPT, Gemini, Claude e DeepL](/blog/melhor-ia-para-traduzir-textos-e-documentos-chatgpt-gemini-claude-e-deepl-em-2026) |
+| Criar imagens | [Melhor IA para criar imagens em 2026](/blog/melhor-ia-para-criar-imagens-em-2026-chatgpt-gemini-midjourney-e-stable-diffusion) |
+| Criar vídeo | [Melhor IA para criar vídeo em 2026](/blog/melhor-ia-para-criar-video-em-2026-veo-31-grok-imagine-e-runway-depois-do-fim-do-sora) |
+| Criar apresentação de slides | [Melhor IA para slides: ChatGPT, Gemini ou Gamma](/blog/melhor-ia-para-criar-apresentacao-de-slides-chatgpt-gemini-ou-gamma) |
+| Estudar de graça | [Melhor IA gratuita para estudar](/blog/melhor-ia-gratuita-para-estudar-chatgpt-gemini-e-claude-no-resumo-e-no-simulado) |
+| Programar de graça | [Melhor IA gratuita para programar](/blog/melhor-ia-gratuita-para-programar-em-2026-copilot-chatgpt-claude-e-gemini-no-codigo) |
+| Trocar de ChatGPT | [Alternativas ao ChatGPT em 2026](/blog/alternativas-ao-chatgpt-em-2026-gemini-claude-copilot-perplexity-e-deepseek) |
 
 ## Melhores ferramentas de IA em 2026
 

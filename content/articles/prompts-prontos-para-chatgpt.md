@@ -12,7 +12,7 @@ tags:
 author: Redação Turbina IA
 isFeatured: true
 date: "2026-06-02"
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-07"
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
 ---
 
@@ -77,7 +77,7 @@ Este guia reúne prompts prontos para o ChatGPT organizados por categoria, com v
 - [Dia a dia](#prompts-para-o-dia-a-dia) — 11 prompts
 - [Negócios e empreendedorismo](#prompts-para-negocios-e-empreendedorismo) — 8 prompts
 
-Listas completas por profissão, em posts separados: [atendimento ao cliente](/blog/20-prompts-de-chatgpt-para-atendimento-ao-cliente-e-mail-chat-e-reclamacoes-2026), [RH e recrutamento](/blog/prompts-para-chatgpt-de-rh-descricao-de-vaga-triagem-de-curriculos-e-feedback), [WhatsApp de vendas](/blog/prompts-para-whatsapp-de-vendas-prospeccao-follow-up-e-resposta-a-objecao), [e-commerce](/blog/prompts-de-vendas-para-e-commerce-ficha-de-produto-carrinho-abandonado-e-anuncio-de-marketplace), [marketing digital](/blog/prompts-para-marketing-digital), [copywriting](/blog/prompts-para-copywriting-e-redacao) e [programação](/blog/prompts-para-programacao).
+Listas completas por profissão, em posts separados: [atendimento ao cliente](/blog/20-prompts-de-chatgpt-para-atendimento-ao-cliente-e-mail-chat-e-reclamacoes-2026), [RH e recrutamento](/blog/prompts-para-chatgpt-de-rh-descricao-de-vaga-triagem-de-curriculos-e-feedback), [WhatsApp de vendas](/blog/prompts-para-whatsapp-de-vendas-prospeccao-follow-up-e-resposta-a-objecao), [e-commerce](/blog/prompts-de-vendas-para-e-commerce-ficha-de-produto-carrinho-abandonado-e-anuncio-de-marketplace), [marketing digital](/blog/prompts-para-marketing-digital), [copywriting](/blog/prompts-para-copywriting-e-redacao), [redes sociais](/blog/prompts-para-redes-sociais-legenda-calendario-de-postagens-e-resposta-a-comentarios), [Excel e planilhas](/blog/prompts-para-excel-e-planilhas-no-chatgpt-formulas-tabela-dinamica-e-analise-de-dados), [professores](/blog/prompts-para-professores-plano-de-aula-atividade-e-feedback-com-ia), [geração de imagens](/blog/prompts-para-gerar-imagens-com-ia-30-modelos-por-estilo-para-chatgpt-e-gemini) e [programação](/blog/prompts-para-programacao). Para outros assistentes: [prompts para o Gemini](/blog/prompts-para-gemini) e [prompts para o Claude](/blog/35-prompts-para-o-claude-modelos-prontos-para-copiar-2026).
 
 ## Estrutura de um bom prompt (papel + contexto + tarefa + formato)
 
@@ -107,6 +107,32 @@ Se faltar alguma informação importante, faça até 3 perguntas antes de respon
 ```
 
 Troque cada colchete e cole no ChatGPT. Os prompts das áreas abaixo já nascem com essa lógica.
+
+## Prompt de comando para ChatGPT: comandos curtos que mudam a resposta
+
+"Prompt de comando" é como muita gente chama a instrução digitada no ChatGPT. Não há sintaxe especial nem código: o comando é uma frase em português. Além do prompt completo, alguns comandos curtos, colados no fim de qualquer pedido ou mandados depois da primeira resposta, corrigem os problemas mais comuns — resposta longa demais, genérica ou sem formato:
+
+```
+Responda em até 5 tópicos, com no máximo 2 linhas cada.
+```
+
+```
+Antes de responder, faça até 3 perguntas sobre o que falta para você fazer isso bem.
+```
+
+```
+Reescreva a resposta acima em tom [formal/descontraído/direto], para [público], sem jargão.
+```
+
+```
+Organize a resposta em uma tabela com as colunas [coluna 1], [coluna 2] e [coluna 3].
+```
+
+```
+Liste o que você supôs para chegar a essa resposta e o que eu devo conferir antes de usar.
+```
+
+Esses comandos funcionam no plano gratuito e também no Gemini e no Claude.
 
 ## Prompts para ChatGPT em português
 
@@ -630,7 +656,7 @@ Escreva em quatro partes: o papel ("Você é um recrutador sênior"), o contexto
 
 ### O que é um prompt de comando no ChatGPT?
 
-No ChatGPT, "prompt" é a instrução ou mensagem que você digita para a IA — o comando que diz o que ela deve fazer. Não tem relação com o Prompt de Comando do Windows (o cmd), que serve para executar comandos no sistema operacional. No ChatGPT não existe sintaxe especial: você escreve em linguagem natural, em português mesmo, e quanto mais claro e específico for o pedido, melhor a resposta.
+No ChatGPT, "prompt" é a instrução ou mensagem que você digita para a IA — o comando que diz o que ela deve fazer. Não tem relação com o Prompt de Comando do Windows (o cmd), que serve para executar comandos no sistema operacional. No ChatGPT não existe sintaxe especial: você escreve em linguagem natural, em português mesmo, e quanto mais claro e específico for o pedido, melhor a resposta. Comandos curtos que ajustam qualquer resposta estão na seção [prompt de comando para ChatGPT](#prompt-de-comando-para-chatgpt-comandos-curtos-que-mudam-a-resposta).
 
 ### Existe lista de prompts em português?
 

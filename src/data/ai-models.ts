@@ -104,7 +104,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://chatgpt.com',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://chatgpt.com/pricing',
       'https://developers.openai.com/codex/pricing',
@@ -179,7 +179,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://claude.ai',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://claude.com/pricing',
       'https://platform.claude.com/docs/en/about-claude/pricing',
@@ -192,7 +192,7 @@ export const aiModels: AIModel[] = [
     name: 'Gemini 3.x Models (Gemini 3.1 Pro, Gemini 3.5 Flash, Gemini 3.5 Flash-Lite, Gemini 3.6 Flash, Gemini 3.7 Flash, Gemini 3.8 Flash, Gemini AI Pro, Gemini AI Ultra)',
     developer: 'Google',
     category: 'Texto & Código',
-    pricing: 'Plano gratuito disponível; Google AI Plus US$ 4,99/mês; Google AI Pro US$ 19,99/mês; Google AI Ultra US$ 99,99 ou US$ 199,99/mês. No Brasil: AI Plus R$ 24,99/mês, AI Pro R$ 96,99/mês e AI Ultra R$ 779,90 ou R$ 999,90/mês. O gratuito tem seleção automática de modelo e 15 GB de armazenamento. Plus: Gemini 4 Hydrogen, o dobro dos limites do gratuito e 400 GB. Pro: Gemini 4 Neon e Gemini 4 Hydrogen, 4x os limites do gratuito e 5 TB. Ultra: acesso máximo ao Gemini 4 Carbon, ao Gemini 4 Neon e ao Gemini 4 Hydrogen, 5x os limites do AI Pro no plano de US$ 99,99 ou 20x no de US$ 199,99, e a partir de 20 TB. Gemini Enterprise: a partir de US$ 30 por licença/mês; preço de cada edição (Business, Standard e Plus): consultar site oficial. API no tier pago, por milhão de tokens de entrada/saída: Gemini 4 Carbon e Gemini 4 Argon US$ 4/US$ 20 desde 1º de dezembro de 2026 (preço promocional de US$ 2/US$ 10 vigorou até 30 de novembro); Gemini 4 Neon US$ 3/US$ 15; Gemini 4 Hydrogen US$ 1,50/US$ 7,50; Gemini 3.8 Flash e 3.6 Flash US$ 0,75/US$ 3,75 até 31 de dezembro de 2026 e US$ 1,50/US$ 7,50 depois; Gemini 3.1 Pro Preview US$ 2/US$ 12 para prompts de até 200 mil tokens e US$ 4/US$ 18 acima; Gemini 3.5 Flash-Lite US$ 0,30/US$ 2,50; Gemini 3.1 Flash-Lite US$ 0,25/US$ 1,50. Os tokens de raciocínio são cobrados como saída. Contexto de 1.048.576 tokens nesses modelos. Desde 1º de dezembro de 2026, o Gemini 2.5 Pro está desligado e as chamadas a ele na API são atendidas pelo Gemini 3.8 Flash e cobradas pelo preço dele.',
+    pricing: 'Plano gratuito disponível; Google AI Plus US$ 4,99/mês; Google AI Pro US$ 19,99/mês; Google AI Ultra US$ 99,99 ou US$ 199,99/mês. No Brasil: AI Plus R$ 24,99/mês, AI Pro R$ 96,99/mês e AI Ultra R$ 779,90 ou R$ 999,90/mês. O gratuito tem seleção automática de modelo e 15 GB de armazenamento. Plus: Gemini 4 Hydrogen, o dobro dos limites do gratuito e 400 GB. Pro: Gemini 4 Neon e Gemini 4 Hydrogen, 4x os limites do gratuito e 5 TB. Ultra: acesso máximo ao Gemini 4 Carbon, ao Gemini 4 Neon e ao Gemini 4 Hydrogen, 5x os limites do AI Pro no plano de US$ 99,99 ou 20x no de US$ 199,99, e a partir de 20 TB. Gemini Enterprise: a partir de US$ 30 por licença/mês; preço de cada edição (Business, Standard e Plus): consultar site oficial. API no tier pago, por milhão de tokens de entrada/saída: Gemini 4 Carbon e Gemini 4 Argon US$ 4/US$ 20 desde 1º de dezembro de 2026 (preço promocional de US$ 2/US$ 10 vigorou até 30 de novembro); Gemini 4 Neon US$ 3/US$ 15; Gemini 4 Hydrogen US$ 1,50/US$ 7,50; Gemini 3.8 Flash e 3.6 Flash US$ 0,75/US$ 3,75 até 31 de dezembro de 2026 e US$ 1,50/US$ 7,50 depois; Gemini 3.1 Pro Preview US$ 2/US$ 12 para prompts de até 200 mil tokens e US$ 4/US$ 18 acima; Gemini 3.5 Flash-Lite US$ 0,30/US$ 2,50; Gemini 3.1 Flash-Lite US$ 0,25/US$ 1,50. Os tokens de raciocínio são cobrados como saída. Contexto de 1.048.576 tokens nesses modelos. Desde 1º de dezembro de 2026, o Gemini 2.5 Pro está desligado e as chamadas a ele na API são atendidas pelo Gemini 3.8 Flash e cobradas pelo preço dele. O Gemini 4 Argon está descontinuado: a partir de 15 de dezembro de 2026 sai do Google AI Studio e as chamadas a ele na API passam a ser atendidas pelo Gemini 4 Carbon, cobradas pelo preço do Carbon.',
     pros: [
       'Modelos Gemini 3.x oferecem uma vasta janela de contexto de até 1 milhão de tokens em todos os tiers, ideal para processar grandes volumes de informações em texto, imagem, áudio e vídeo.',
       'Gemini 3.5 Flash e 3.6 Flash são modelos de produção de ponta do Google, otimizados para tarefas de alto volume com velocidade e custo-benefício.',
@@ -214,7 +214,7 @@ export const aiModels: AIModel[] = [
       'Gemini Spark, seu agente de IA pessoal, agora está disponível no aplicativo Gemini para macOS para organizar pastas, construir documentos com arquivos locais e lidar com fluxos de trabalho do Google Workspace (lançado em 30 de junho de 2026).',
       'O modo de voz do Gemini no aplicativo macOS agora suporta ditado, transcrevendo palavras faladas em texto polido, e o raciocínio do Gemini pode ser ativado para interagir com o contexto da tela, selecionar arquivos locais e gerar imagens em qualquer aplicativo (lançado em 29 de julho de 2026).',
       'O conhecimento de corte de dados para Gemini 3.6 Flash foi atualizado de janeiro de 2025 para março de 2026.',
-      'A Google já avançou para a geração Gemini 4 na API: o Gemini 4 Argon (disponibilidade geral em 13 de outubro de 2026) é o novo modelo de raciocínio para engenharia de software, matemática e agentes, e o Gemini 4 Carbon (anunciado em 28 de outubro de 2026) foca em cibersegurança, com mais do que o dobro de acerto do Argon na geração de código seguro segundo benchmarks internos da empresa.',
+      'A Google já avançou para a geração Gemini 4 na API: o Gemini 4 Argon (disponibilidade geral em 13 de outubro de 2026) é o novo modelo de raciocínio para engenharia de software, matemática e agentes, e o Gemini 4 Carbon (anunciado em 28 de outubro de 2026) foca em cibersegurança, com mais do que o dobro de acerto do Argon na geração de código seguro segundo benchmarks internos da empresa O Argon já foi descontinuado: a partir de 15 de dezembro de 2026, as chamadas a ele na API vão para o Gemini 4 Carbon.',
       'Gemini 4 Neon (lançado em 18 de novembro de 2026) fica entre o Gemini 4 Hydrogen (mais rápido e cotidiano) e o Gemini 4 Carbon (projetos mais difíceis e de longo horizonte), voltado a programação, análise de dados e cibersegurança, com 1.048.576 tokens de contexto. Custa US$ 3,00/US$ 15,00 por milhão de tokens de entrada/saída na API, com leitura de cache a US$ 0,15; disponível via Gemini API, Google AI Studio, Vertex AI, Gemini for Business e, no aplicativo Gemini, para assinantes do Google AI Pro e Ultra (não está no tier gratuito).'
     ],
     cons: [
@@ -241,7 +241,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://aistudio.google.com',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://gemini.google/us/subscriptions/?hl=en',
       'https://gemini.google/br/subscriptions/',
@@ -254,7 +254,7 @@ export const aiModels: AIModel[] = [
     name: 'Meta Muse Spark 1.3, Muse Spark 1.2, Muse Code, Muse Image, Muse Video, Llama 3.3 70B, Llama 3.2 (Vision), Llama 3.1 (405B), Muse Glimmer',
     developer: 'Meta',
     category: 'Texto & Código',
-    pricing: 'Pesos Llama e Muse Glimmer gratuitos para download; API do Muse Spark a US$ 1,25/US$ 4,25 por milhão de tokens no modo Standard. Meta Model API, por milhão de tokens de entrada/saída: Muse Wonder 1.0, o modelo mais capaz da Meta, em preview, a US$ 4/US$ 20, com cache a US$ 0,20, só no modo Standard; Muse Ember 1.0, modelo econômico para alto volume, a US$ 0,10/US$ 0,50 em requisições de até 200 mil tokens de entrada e US$ 0,30/US$ 1,50 acima disso, só no modo Standard; Muse Spark 1.3, 1.2 e 1.1 no modo Standard a US$ 1,25/US$ 4,25, com cache a US$ 0,15; modo Contributor, só no 1.3 e no 1.2, a US$ 0,10/US$ 0,20, em troca de a Meta poder usar prompts e respostas para treinar modelos. Contexto de 1.048.576 tokens no Muse Wonder, no Muse Spark e no Muse Ember. Muse Glimmer 30B, modelo de pesos abertos, roda no seu hardware ou via Together AI a US$ 0,35/US$ 1,50, com 128K de contexto. Pesos dos modelos Llama: download gratuito sob a licença comunitária Llama; empresas com mais de 700 milhões de usuários ativos mensais precisam pedir licença à Meta. Llama via API de terceiros: o preço varia por provedor — consultar o site de cada um; o Llama 3.3 70B não aparece mais na lista de modelos serverless da Together AI. Meta AI para consumidores e eventuais assinaturas: consultar site oficial.',
+    pricing: 'Pesos Llama e Muse Glimmer gratuitos para download; API do Muse Spark a US$ 1,25/US$ 4,25 por milhão de tokens no modo Standard. Meta Model API, por milhão de tokens de entrada/saída: Muse Wonder 1.0, o modelo mais capaz da Meta, em preview, a US$ 4/US$ 20, com cache a US$ 0,20, só no modo Standard; Muse Ember, modelo econômico para alto volume, só no modo Standard: a versão 1.1, recomendada para trabalhos novos, a US$ 0,07/US$ 0,35 em qualquer tamanho de contexto, gratuita de 8 a 15 de dezembro de 2026; a 1.0 a US$ 0,10/US$ 0,50 em requisições de até 200 mil tokens de entrada e US$ 0,30/US$ 1,50 acima disso; Muse Spark 1.3, 1.2 e 1.1 no modo Standard a US$ 1,25/US$ 4,25, com cache a US$ 0,15; modo Contributor, só no 1.3 e no 1.2, a US$ 0,10/US$ 0,20, em troca de a Meta poder usar prompts e respostas para treinar modelos. Contexto de 1.048.576 tokens no Muse Wonder, no Muse Spark e no Muse Ember. Muse Glimmer 30B, modelo de pesos abertos, roda no seu hardware ou via Together AI a US$ 0,35/US$ 1,50, com 128K de contexto. Pesos dos modelos Llama: download gratuito sob a licença comunitária Llama; empresas com mais de 700 milhões de usuários ativos mensais precisam pedir licença à Meta. Llama via API de terceiros: o preço varia por provedor — consultar o site de cada um; o Llama 3.3 70B não aparece mais na lista de modelos serverless da Together AI. Meta AI para consumidores e eventuais assinaturas: consultar site oficial.',
     pros: [
       'Meta Muse Spark 1.3 (lançado em 2 de setembro de 2026) é a atualização mais recente e mais avançada da Meta, com raciocínio máximo aprimorado para tarefas de raciocínio complexas e agênticas e maior usabilidade no mundo real, disponível via Muse Code e Meta Model API desde o lançamento, com preços de API idênticos ao Muse Spark 1.2.',
       'Meta Muse Spark 1.2 (lançado em 5 de agosto de 2026) é um modelo de atualização focado em codificação para o Muse Spark 1.1, com entrada multimodal e saída apenas de texto, potencializando o Muse Code.',
@@ -295,7 +295,7 @@ export const aiModels: AIModel[] = [
       value: 4.6
     },
     affiliateUrl: 'https://llama.meta.com/',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://dev.meta.ai/docs/pricing-rate-limits',
       'https://dev.meta.ai/docs/models',
@@ -337,7 +337,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://chatgpt.com',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://chatgpt.com/pricing',
       'https://developers.openai.com/api/docs/pricing',
@@ -397,7 +397,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://midjourney.com',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans',
     ],
@@ -444,7 +444,7 @@ export const aiModels: AIModel[] = [
       value: 4.8
     },
     affiliateUrl: 'https://stability.ai',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://platform.stability.ai/pricing',
       'https://stability.ai/license',
@@ -489,7 +489,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://www.make.com',
-    pricesCheckedAt: '2026-12-02',
+    pricesCheckedAt: '2026-12-09',
     pricingSources: [
       'https://www.make.com/en/pricing',
       'https://help.make.com/adjustments-to-plans-and-pricing',

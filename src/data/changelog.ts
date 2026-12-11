@@ -13,6 +13,46 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: 'anthropic-proibe-ataques-criptografia-claude-2026-12',
+    date: '2026-12',
+    title: 'Anthropic proíbe usar o Claude para desenvolver novas formas de quebrar criptografia',
+    developer: 'Anthropic',
+    category: 'Atualização',
+    description: 'Com vigência a partir de 8 de dezembro de 2026, a Anthropic acrescentou à sua Política de Uso a seção "Do Not Develop Cryptographic Attacks": passa a proibir o desenvolvimento de métodos novos ou aprimorados para quebrar criptografia amplamente usada em sistemas reais (inclusive esquemas legados ou já descontinuados) e para resolver os problemas matemáticos em que essa criptografia se apoia. A regra vale para o Claude.ai, o Claude Code, a API e o acesso via provedores de nuvem e revendedores autorizados.',
+    highlights: [
+      'Continuam permitidos: aprender, ensinar ou explicar trabalhos já publicados sobre criptografia, usar ou implementar criptografia e desenhar novos esquemas criptográficos — desde que não sirvam ao propósito proibido.',
+      'A Anthropic afirma que uma resposta bloqueada, isoladamente, não configura violação da política; pedidos afetados são marcados numa categoria de criptoanálise e usuários do Claude Code podem reportar falsos positivos pelo comando /feedback.',
+      'Reportagens da época associam a mudança a um comunicado conjunto da Anthropic com a OpenAI, em 5 de dezembro, sobre uso de IA em pesquisa de criptografia — mas essa ligação não está confirmada na própria página da política.',
+    ],
+    impact: 'Alto',
+  },
+  {
+    id: 'openai-codex-composer-predictions-2026-12',
+    date: '2026-12',
+    title: 'Codex ganha "Composer predictions": o campo de mensagem já sugere o próximo pedido',
+    developer: 'OpenAI',
+    category: 'Atualização',
+    description: 'A OpenAI testou em beta, a partir de 9 de outubro de 2026, o recurso "Composer predictions" no Codex: depois de uma resposta, a caixa de mensagem pode sugerir o próximo pedido dentro da mesma conversa — apertar Tab só preenche o campo, quem decide enviar continua sendo o usuário. A beta ficou restrita a contas pessoais do ChatGPT Pro no app de desktop do Codex. Segundo reportagens do início de dezembro de 2026, a OpenAI começou a tirar o recurso do beta e a estendê-lo, de forma gradual, ao Codex na nuvem e ao ChatGPT Work em outros planos pagos — a data exata dessa expansão não foi confirmada pela própria OpenAI.',
+    highlights: [
+      'Durante o beta, as sugestões não tinham custo extra para quem já era elegível; fora do beta, não está claro se isso muda — o contador de uso dentro do próprio produto é a referência mais confiável.',
+      'Por ora, o recurso continua restrito ao Codex: a caixa de mensagem do ChatGPT comum, fora do contexto de código, não foi afetada.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'elevenlabs-flows-studio-voice-design-2026-12',
+    date: '2026-12',
+    title: 'ElevenLabs leva o editor de vídeo Studio e a criação de voz por imagem para dentro do Flows',
+    developer: 'ElevenLabs',
+    category: 'Lançamento',
+    description: 'Em 7 de dezembro de 2026, a ElevenLabs integrou ao Flows (seu canvas de criação) um nó "Studio", que traz o editor de vídeo em múltiplas trilhas da ferramenta Studio para o mesmo canvas onde já ficam os nós de imagem, áudio e texto, e um nó "Voice Design" capaz de gerar uma voz a partir de uma imagem de personagem (além da descrição em texto, já disponível desde 30 de novembro). O Flows Agent passou a conseguir montar uma linha do tempo inteira a partir de uma descrição em texto, sem posicionamento manual de clipes.',
+    highlights: [
+      'Trocar a voz de um personagem atualiza automaticamente todas as cenas do projeto que usam aquela voz.',
+      'A empresa diz que novos modelos de imagem e vídeo de terceiros costumam ser integrados ao Flows "poucos dias" depois do próprio lançamento.',
+    ],
+    impact: 'Baixo',
+  },
+  {
     id: 'google-intelligent-eyewear-lancamento-2026-12',
     date: '2026-12',
     title: 'Google, Samsung, Warby Parker e Gentle Monster lançam os óculos "Intelligent Eyewear"',

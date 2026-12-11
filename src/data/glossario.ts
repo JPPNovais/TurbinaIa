@@ -4549,4 +4549,28 @@ export const GLOSSARIO: GlossarioTerm[] = [
     example: 'Na "X Subscription" da xAI, o mesmo pool de uso cobre tanto as mensagens enviadas ao Grok quanto as tarefas executadas pelo Grok Bot e pelo Cursor — gerar um vídeo longo no Grok Imagine consome do mesmo saldo que sobraria para programar no Cursor no resto do mês.',
     relatedTerms: ['Assinatura Unificada de IA (Bundled AI Subscription)', 'Créditos de IA (Credit-Based Pricing)'],
   },
+  {
+    id: 'slopaganda',
+    term: 'Slopaganda',
+    category: 'Segurança & Ética',
+    definition: 'Junção de "slop" (conteúdo de baixa qualidade feito em massa por IA generativa) com "propaganda": descreve o uso desse conteúdo em volume — textos, imagens ou vídeos gerados por IA — para tentar moldar a opinião pública ou espalhar desinformação, e não só para gerar cliques. A Oxford University Press escolheu o termo como uma de suas palavras do ano de 2026, citando um crescimento de uso de cerca de 1.300% em relação ao ano anterior.',
+    example: 'Uma rede de perfis que publica, todos os dias, dezenas de imagens e vídeos gerados por IA retratando um político de forma favorável ou desfavorável, sem identificar a origem sintética do conteúdo, pratica slopaganda.',
+    relatedTerms: ['AI Slop (Lixo Gerado por IA)', 'Desinformação Sintética', 'Deepfake'],
+  },
+  {
+    id: 'tokenmaxxing',
+    term: 'Tokenmaxxing',
+    category: 'Aplicações',
+    definition: 'Termo de ambiente de trabalho para a prática de maximizar o volume de tokens consumidos em ferramentas de IA — às vezes incentivada por painéis internos que rankeiam funcionários pelo uso — tratando o consumo de IA como sinal de produtividade ou status, mesmo quando isso não se traduz em resultado real. Segundo a IBM, o termo ganhou popularidade no início de 2026 e já perdeu força depois que empresas passaram a questionar esse tipo de métrica.',
+    example: 'Um funcionário que gera relatórios longos e repetidos com um agente de IA só para aparecer no topo do ranking interno de uso da ferramenta, sem que isso melhore o trabalho entregue, está fazendo tokenmaxxing.',
+    relatedTerms: ['Workslop', 'AI Slop (Lixo Gerado por IA)', 'Créditos de IA (Credit-Based Pricing)'],
+  },
+  {
+    id: 'prompt-rot',
+    term: 'Prompt Rot (Apodrecimento de Prompt)',
+    category: 'Aplicações',
+    definition: 'Diferente do "context rot" (perda de precisão dentro de uma janela de contexto grande), o prompt rot é a degradação da qualidade da resposta de um prompt que antes funcionava bem, geralmente porque o modelo por trás dele foi atualizado ou substituído silenciosamente. Como o texto do prompt não muda, mas o comportamento do modelo muda, o sintoma costuma ser confundido com erro do próprio prompt.',
+    example: 'Um prompt de classificação que tinha 95% de acerto há alguns meses começa a errar categorias com frequência depois que o provedor substitui o modelo padrão por uma nova versão — o prompt não mudou, mas "apodreceu" porque o modelo por trás dele mudou.',
+    relatedTerms: ['Apodrecimento de Contexto (Context Rot)', 'Depreciação de Modelo (Model Deprecation)', 'Prompt Engineering'],
+  },
 ];

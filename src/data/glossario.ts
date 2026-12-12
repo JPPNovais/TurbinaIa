@@ -4086,6 +4086,22 @@ export const GLOSSARIO: GlossarioTerm[] = [
     relatedTerms: ['Guerra de Preços de IA (AI Pricing War)', 'Modelo de Fronteira', 'Supercomputador de IA (AI Supercomputer)'],
   },
   {
+    id: 'ramageddon',
+    term: 'RAMageddon',
+    category: 'Fundamentos',
+    definition: 'Termo informal, surgido no início de 2026, para a escassez global de chips de memória RAM (sobretudo DRAM e HBM) provocada pela disputa das fabricantes por capacidade de produção dedicada à memória de alta largura de banda (HBM) usada em data centers de IA — cada wafer de silício destinado a HBM produz bem menos memória comum do que o mesmo wafer destinado a DRAM tradicional. O resultado reportado por analistas é alta de 80% a 90% no preço de módulos de memória em poucos meses, afetando desde data centers até smartphones, consoles de videogame e PCs comuns.',
+    example: 'Fabricantes de console e de PC passaram a repassar o aumento do custo de memória ao preço final do produto em 2026, um efeito colateral do boom de investimento em infraestrutura de IA que nada tem a ver com a demanda por jogos ou computadores pessoais.',
+    relatedTerms: ['Bolha de IA (AI Bubble)', 'Aceleradores de IA (AI Accelerators)', 'Modelo de Fronteira'],
+  },
+  {
+    id: 'interoperable-context',
+    term: 'Interoperable Context',
+    category: 'Ferramentas & APIs',
+    definition: 'Grupo de trabalho anunciado em 7 de dezembro de 2026 por Nvidia, Microsoft, OpenAI e Notion para criar formatos comuns de contexto de agente de IA — skills, plugins, instruções, bases de conhecimento e documentos — que possam ser levados de uma plataforma de IA para outra sem precisar recriar tudo do zero. A proposta é construir sobre padrões já existentes, como o MCP, o AGENTS.md e o Agent Skills, mas o anúncio inicial não define uma especificação nova nem cronograma, e a Anthropic (criadora do MCP e do Agent Skills) não está entre as fundadoras.',
+    example: 'Hoje, migrar os prompts, as skills e a base de conhecimento configurados num assistente de IA corporativo para outro fornecedor costuma exigir recriar tudo manualmente — o Interoperable Context tenta resolver justamente esse atrito, de forma parecida ao que a portabilidade de dados fez para redes sociais e serviços de e-mail.',
+    relatedTerms: ['MCP (Model Context Protocol)', 'A2A (Agent2Agent Protocol)', 'Agent Skills', 'Personal Agent Protocol'],
+  },
+  {
     id: 'bolha-de-ia',
     term: 'Bolha de IA (AI Bubble)',
     category: 'Fundamentos',
@@ -4556,6 +4572,14 @@ export const GLOSSARIO: GlossarioTerm[] = [
     definition: 'Junção de "slop" (conteúdo de baixa qualidade feito em massa por IA generativa) com "propaganda": descreve o uso desse conteúdo em volume — textos, imagens ou vídeos gerados por IA — para tentar moldar a opinião pública ou espalhar desinformação, e não só para gerar cliques. A Oxford University Press escolheu o termo como uma de suas palavras do ano de 2026, citando um crescimento de uso de cerca de 1.300% em relação ao ano anterior.',
     example: 'Uma rede de perfis que publica, todos os dias, dezenas de imagens e vídeos gerados por IA retratando um político de forma favorável ou desfavorável, sem identificar a origem sintética do conteúdo, pratica slopaganda.',
     relatedTerms: ['AI Slop (Lixo Gerado por IA)', 'Desinformação Sintética', 'Deepfake'],
+  },
+  {
+    id: 'palavra-do-ano-human-cambridge-2026',
+    term: '"Human" — Palavra do Ano Cambridge 2026',
+    category: 'Fundamentos',
+    definition: 'Em 18 de novembro de 2026, o Dicionário Cambridge escolheu "human" ("humano") como sua palavra do ano, citando o avanço da IA generativa como o motivo por trás da escolha: segundo a editora, o termo passou a ser usado com mais frequência para diferenciar trabalho, criatividade e interação feitos por pessoas daqueles produzidos por IA. Outro finalista avaliado pelo dicionário foi "agente" (agent), no sentido de sistema de IA capaz de tomar decisões e executar tarefas com pouca supervisão.',
+    example: 'Expressões como "escrito por humano", "atendimento 100% humano" ou "arte feita por humano" passaram a aparecer como diferencial de marketing justamente por não poderem mais ser dadas como certas.',
+    relatedTerms: ['AI Slop (Lixo Gerado por IA)', 'Slopaganda', 'Humano no Loop (Human-in-the-Loop)'],
   },
   {
     id: 'tokenmaxxing',

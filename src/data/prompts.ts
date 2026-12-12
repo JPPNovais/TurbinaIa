@@ -9303,4 +9303,28 @@ Por favor, comece a criar meu plano de mentoria adaptativa, considerando minha [
     template: 'Você vai transformar a transcrição de uma aula gravada em um resumo de estudo.\n\nMatéria/disciplina: [Ex: Direito Constitucional, Biologia Celular]\nObjetivo do resumo: [Ex: revisar para a prova, montar material de flashcard, entender um conceito específico]\n\nCole abaixo a transcrição da aula (ignore hesitações e repetições do professor):\n"[Cole aqui a transcrição]"\n\nOrganize o resumo assim:\n1. Lista dos tópicos principais abordados, na ordem em que apareceram.\n2. Para cada tópico, um resumo de 2 a 4 frases com a explicação central (não copie frases inteiras da transcrição, reescreva de forma mais direta).\n3. Destaque em negrito os termos técnicos e definições que o professor explicou com mais ênfase ou repetiu mais de uma vez.\n4. Uma lista final com 3 a 5 perguntas que provavelmente apareceriam numa prova sobre esse conteúdo, baseadas só no que foi dito na aula.\n\nSe algum trecho da transcrição estiver confuso ou incompleto a ponto de não dar para resumir com segurança, avise isso em vez de inventar o que o professor quis dizer.',
     tags: ['Transcrição', 'Estudos', 'Resumo', 'Educação'],
   },
+  {
+    id: 'produtividade-limpar-pontuar-transcricao-bruta',
+    title: 'Limpar e Pontuar uma Transcrição Bruta de Áudio',
+    category: 'Produtividade',
+    description: 'Transforme uma transcrição crua do ChatGPT, Gemini ou Whisper (sem pontuação, com hesitações e falas cortadas) em um texto legível, sem alterar o que foi dito.',
+    template: 'Você vai limpar a transcrição bruta de um áudio, deixando o texto legível sem mudar o que foi dito.\n\nTipo de áudio: [Ex: reunião, aula, nota de voz, entrevista]\nNúmero aproximado de pessoas falando: [Ex: 1, 2, "não sei dizer"]\n\nCole abaixo a transcrição bruta (sem pontuação correta, com hesitações, repetições ou falas cortadas):\n"[Cole aqui a transcrição]"\n\nFaça o seguinte, nesta ordem:\n1. Adicione pontuação e quebras de parágrafo onde fizer sentido, sem mudar nenhuma palavra do conteúdo.\n2. Remova apenas hesitações puras (“é... tipo... então...”) que não acrescentam significado, mantendo o resto da fala intacta.\n3. Se identificar claramente mais de uma pessoa falando, separe por "Pessoa 1:", "Pessoa 2:" etc. Se não houver como saber com certeza quem fala o quê, não invente — deixe como um texto corrido.\n4. Ao final, liste em até 5 itens qualquer trecho que ficou confuso, incompleto ou com palavra que pode ter sido mal transcrita, para eu checar no áudio original.\n\nNão resuma, não corrija o que foi dito e não acrescente nenhuma informação que não esteja no texto colado.',
+    tags: ['Transcrição', 'Áudio', 'Produtividade', 'Revisão'],
+  },
+  {
+    id: 'escrita-extrair-citacoes-de-entrevista',
+    title: 'Extrair Citações Prontas para Usar de uma Transcrição de Entrevista',
+    category: 'Escrita',
+    description: 'Identifique, em uma transcrição de entrevista ou depoimento, as falas mais fortes e citáveis para usar em uma matéria, post ou release — sem parafrasear ou inventar.',
+    template: 'Você vai ler a transcrição de uma entrevista ou depoimento e apontar as melhores citações para usar em um texto, sem reescrever a fala da pessoa.\n\nContexto: [Ex: entrevista para matéria sobre X, depoimento de cliente, podcast]\nO que o texto final precisa defender ou ilustrar: [Ex: "que o produto economiza tempo", "a opinião do entrevistado sobre o tema Y"]\n\nCole abaixo a transcrição:\n"[Cole aqui a transcrição]"\n\nDevolva:\n1. De 3 a 6 trechos que funcionem como citação direta (frase completa, sem cortar no meio do sentido), copiados exatamente como estão na transcrição — sem corrigir gramática nem trocar palavra.\n2. Para cada trecho, uma frase explicando por que ele é citável (reforça um ponto, é inesperado, é bem resumido, tem dado concreto).\n3. Se a transcrição tiver hesitações dentro de uma citação boa (tipo "é... eu acho que..."), marque entre colchetes onde cortaria para o texto ficar limpo, mas sem mudar o sentido nem inventar palavra que a pessoa não disse.\n\nSe nenhum trecho for claramente citável, diga isso em vez de forçar uma citação fraca.',
+    tags: ['Entrevista', 'Citações', 'Transcrição', 'Jornalismo'],
+  },
+  {
+    id: 'negocios-comparar-orcamentos-prestador-servico',
+    title: 'Comparar Orçamentos de Prestadores de Serviço',
+    category: 'Negócios',
+    description: 'Organize dois ou mais orçamentos de fornecedores ou prestadores de serviço numa tabela comparável, destacando o que cada um inclui ou deixa de fora.',
+    template: 'Preciso comparar orçamentos de diferentes prestadores de serviço para a mesma necessidade e decidir com mais clareza, não só pelo preço final.\n\nO que estou contratando: [Ex: reforma de banheiro, desenvolvimento de site, buffet de evento]\nO que mais importa na decisão, além do preço: [Ex: prazo de entrega, garantia, experiência prévia, forma de pagamento]\n\nCole abaixo os orçamentos (um por vez, com o nome do prestador):\n\nOrçamento 1 — [Nome do prestador]:\n"[Cole aqui]"\n\nOrçamento 2 — [Nome do prestador]:\n"[Cole aqui]"\n\n[Repita para mais orçamentos, se houver]\n\nMonte uma tabela comparando: preço total, forma de pagamento, prazo, o que está incluso, o que está explicitamente de fora e garantia (quando mencionada). Depois da tabela, aponte: (1) o que cada orçamento deixou vago ou não especificou — para eu perguntar antes de decidir; (2) se o mais barato parece mais barato só porque exclui algo que os outros incluem. Não estime nem complete nenhum valor que não esteja nos textos colados.',
+    tags: ['Orçamento', 'Fornecedores', 'Comparação', 'Negócios'],
+  },
 ];

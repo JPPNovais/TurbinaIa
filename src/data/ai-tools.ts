@@ -713,13 +713,13 @@ export const AI_TOOLS: AITool[] = [
   },
   {
     id: 'ideogram',
-    name: 'Ideogram 4.5',
+    name: 'Ideogram 4.6',
     developer: 'Ideogram AI',
     category: 'Imagens',
     emoji: '🎨',
     tagline: 'A melhor IA para gerar imagens com texto legível',
     description:
-      'Ideogram se destaca por sua capacidade única de gerar imagens com textos precisos e legíveis — algo que outras IAs costumam fazer mal. Em 3 de junho de 2026, a empresa lançou o Ideogram 4.0, modelo de 9,3 bilhões de parâmetros com pesos abertos (código de inferência sob licença Apache 2.0, licença não comercial para os pesos e licenciamento comercial separado para uso em produção), resolução nativa de 2K e suporte a prompts de layout em JSON. Em 30 de setembro de 2026, a empresa lançou o Ideogram 4.5, descrito como o modelo de edição mais preciso do mercado: elimina o acúmulo de artefatos e mudanças de cor que surgem a cada edição em modelos concorrentes, viabilizando edições multi-turno (várias rodadas de ajuste na mesma imagem) sem degradar a qualidade; disponível no app, na API e em parceiros de lançamento, com pesos abertos previstos para breve. Ideal para criar logotipos, pôsteres, capas e qualquer design que combine imagem e tipografia.',
+      'Ideogram se destaca por sua capacidade única de gerar imagens com textos precisos e legíveis — algo que outras IAs costumam fazer mal. Em 3 de junho de 2026, a empresa lançou o Ideogram 4.0, modelo de 9,3 bilhões de parâmetros com pesos abertos (código de inferência sob licença Apache 2.0, licença não comercial para os pesos e licenciamento comercial separado para uso em produção), resolução nativa de 2K e suporte a prompts de layout em JSON. Em 30 de setembro de 2026, veio o Ideogram 4.5, com edições multi-turno (várias rodadas de ajuste na mesma imagem) sem acumular artefatos nem mudanças de cor. Em 19 de novembro de 2026, a empresa lançou o Ideogram 4.6, com saída nativa em 4K, edição multi-etapas mais precisa e melhor consistência de textura, cor e personagem entre uma edição e outra, reduzindo deslocamentos de pixel fora da área editada. Ideal para criar logotipos, pôsteres, capas e qualquer design que combine imagem e tipografia.',
     useCases: [
       'Criar pôsteres e capas com texto integrado',
       'Gerar logotipos e identidades visuais',
@@ -727,10 +727,10 @@ export const AI_TOOLS: AITool[] = [
       'Criar material gráfico para redes sociais',
     ],
     pricing: 'Freemium',
-    pricingDetails: 'Plano Grátis: 10 slow credits/semana, suficiente para 10-40 imagens dependendo do modelo, gerações públicas; Plano Plus: US$ 20/mês (US$ 15/mês anual) para 1.000 priority credits/mês, gerações privadas; Plano Pro: US$ 60/mês (US$ 42/mês anual) para 3.500 priority credits/mês, 32 gerações concorrentes, geração em lote via CSV; Plano Team: US$ 30/usuário/mês (US$ 20/usuário/mês anual, mínimo 2 usuários) para 1.500 priority credits/usuário/mês. API (pay-per-image): de US$ 0.025 a US$ 0.10 por imagem para os modelos anteriores (Ideogram 2a Turbo a US$ 0.025, Ideogram 4.0 Quality a US$ 0.10); o novo Ideogram 4.5 (lançado em 30/09/2026), em resolução nativa 2K, tem quatro níveis de preço por imagem: Very Low a US$ 0.008, Low a US$ 0.03, Medium a US$ 0.06, High a US$ 0.10, e High com imagem de referência a US$ 0.22.',
+    pricingDetails: 'Plano Grátis: 10 slow credits/semana, suficiente para 10-40 imagens dependendo do modelo, gerações públicas; Plano Plus: US$ 20/mês (US$ 15/mês anual) para 1.000 priority credits/mês, gerações privadas; Plano Pro: US$ 60/mês (US$ 42/mês anual) para 3.500 priority credits/mês, 32 gerações concorrentes, geração em lote via CSV; Plano Team: US$ 30/usuário/mês (US$ 20/usuário/mês anual, mínimo 2 usuários) para 1.500 priority credits/usuário/mês. API (pay-per-image): de US$ 0.025 a US$ 0.10 por imagem para os modelos anteriores (Ideogram 2a Turbo a US$ 0.025, Ideogram 4.0 Quality a US$ 0.10); o Ideogram 4.5 (lançado em 30/09/2026), em resolução nativa 2K, tem quatro níveis de preço por imagem: Very Low a US$ 0.008, Low a US$ 0.03, Medium a US$ 0.06, High a US$ 0.10, e High com imagem de referência a US$ 0.22. A tabela de preço por imagem do Ideogram 4.6 (lançado em 19/11/2026) ainda não foi confirmada em fonte oficial.',
     url: 'https://ideogram.ai',
     tags: ['imagem', 'texto em imagem', 'logo', 'pôster', 'tipografia', 'design'],
-    updatedAt: '2026-10',
+    updatedAt: '2026-12',
   },
   {
     id: 'adobe-firefly',
@@ -748,11 +748,11 @@ export const AI_TOOLS: AITool[] = [
       'Gerar texturas e padrões para projetos criativos',
     ],
     pricing: 'Freemium',
-    pricingDetails: 'Plano Grátis: 25 créditos generativos mensais, acesso limitado; Plano Firefly Standard: US$ 9.99/mês (2.000 créditos generativos); Plano Firefly Pro: US$ 19.99/mês (4.000 créditos generativos, inclui Adobe Photoshop e Express Premium); Plano Firefly Pro Plus: US$ 49.99/mês (10.000 créditos generativos); Plano Firefly Premium: US$ 199.99/mês (50.000 créditos generativos, acesso ilimitado ao modelo Adobe Firefly Video). Todos os planos pagos incluem gerações ilimitadas de imagens e vetores padrão. Planos Creative Cloud Pro (a partir de US$ 69.99/mês) incluem uso ilimitado de geração padrão. Assinatura do aplicativo móvel Firefly a US$ 9.99/mês. Plano Enterprise: US$ 24/usuário/mês como add-on (pool de créditos negociável, indenização). API Firefly sob consulta (a partir de US$ 1.000/mês com custo por imagem de US$ 0.02-0.10). Promoção por tempo limitado (até 21 de outubro de 2026, sem cupom, para novos assinantes elegíveis nos EUA): 30% de desconto no primeiro ano para quem assina diretamente pela Adobe, levando o Pro Plus a US$ 34.97/mês e o Premium a US$ 139.91/mês (ambos com compromisso de 12 meses).',
+    pricingDetails: 'Plano Grátis: 25 créditos generativos mensais, acesso limitado; Plano Firefly Standard: US$ 9.99/mês (2.000 créditos generativos); Plano Firefly Pro: US$ 19.99/mês (4.000 créditos generativos, inclui Adobe Photoshop e Express Premium); Plano Firefly Pro Plus: US$ 49.99/mês (10.000 créditos generativos); Plano Firefly Premium: US$ 199.99/mês (50.000 créditos generativos, acesso ilimitado ao modelo Adobe Firefly Video). Todos os planos pagos incluem gerações ilimitadas de imagens e vetores padrão; os créditos generativos premium (vídeo, áudio, modelos parceiros) não acumulam de um ciclo para o outro. Segundo a página de ajuda da Adobe sobre créditos generativos, gerar vídeo consome 100 créditos por segundo em 1080p e 50 créditos por segundo em 720p. Planos Creative Cloud Pro (a partir de US$ 69.99/mês) incluem uso ilimitado de geração padrão. Assinatura do aplicativo móvel Firefly a US$ 9.99/mês. Plano Enterprise: US$ 24/usuário/mês como add-on (pool de créditos negociável, indenização). API Firefly sob consulta (a partir de US$ 1.000/mês com custo por imagem de US$ 0.02-0.10). A promoção de 30% de desconto no primeiro ano para novos assinantes elegíveis nos EUA (sem cupom, direto pela Adobe) tinha prazo até 21 de outubro de 2026 e já expirou.',
     url: 'https://firefly.adobe.com',
     tags: ['adobe', 'photoshop', 'design', 'edição', 'creative cloud', 'imagem'],
     popularityRank: 7,
-    updatedAt: '2026-10',
+    updatedAt: '2026-12',
   },
   {
     id: 'nano-banana-pro',

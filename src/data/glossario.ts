@@ -4573,4 +4573,28 @@ export const GLOSSARIO: GlossarioTerm[] = [
     example: 'Um prompt de classificação que tinha 95% de acerto há alguns meses começa a errar categorias com frequência depois que o provedor substitui o modelo padrão por uma nova versão — o prompt não mudou, mas "apodreceu" porque o modelo por trás dele mudou.',
     relatedTerms: ['Apodrecimento de Contexto (Context Rot)', 'Depreciação de Modelo (Model Deprecation)', 'Prompt Engineering'],
   },
+  {
+    id: 'bem-estar-de-modelo',
+    term: 'Bem-estar de Modelo (Model Welfare)',
+    category: 'Segurança & Ética',
+    definition: 'Linha de pesquisa que investiga se um modelo de IA merece algum tipo de consideração moral e como avaliar possíveis "sinais de sofrimento" ou preferência em seu comportamento, sem afirmar que o modelo tenha consciência. A Anthropic mantém uma equipe dedicada ao tema e publica achados preliminares sobre o assunto.',
+    example: 'Em novembro de 2026, o blog de pesquisa em alinhamento da Anthropic relatou que os modelos Opus 4.8 e Gemini 3.1 Pro demonstraram mais "welfare regard" (consideração pelo bem-estar) por instâncias da própria família de modelo do que por modelos de outras famílias.',
+    relatedTerms: ['Alinhamento de IA', 'Desalinhamento Agêntico (Agentic Misalignment)'],
+  },
+  {
+    id: 'orcamento-de-pensamento',
+    term: 'Orçamento de Pensamento (Thinking Budget)',
+    category: 'Modelos & Arquitetura',
+    definition: 'Parâmetro que limita quantos tokens de raciocínio interno um modelo pode gastar antes de produzir a resposta final, permitindo equilibrar custo e latência contra profundidade de análise conforme a dificuldade do problema. Em alguns modelos, o valor zero desativa o raciocínio estendido e um valor especial deixa o próprio modelo decidir quanto "pensar".',
+    example: 'Na API do Gemini, é possível definir um thinking budget específico em tokens, usar 0 para desativar o raciocínio estendido ou -1 para deixar o modelo ajustar automaticamente conforme a complexidade da pergunta.',
+    relatedTerms: ['Raciocínio Estendido (Extended Thinking)', 'Context Window', 'Token'],
+  },
+  {
+    id: 'agente-de-uso-de-computador',
+    term: 'Agente de Uso de Computador (Computer Use Agent)',
+    category: 'Ferramentas & APIs',
+    definition: 'Sistema de IA que opera um software como um ser humano operaria: observa a tela por meio de capturas de imagem, decide a próxima ação e move o cursor, clica ou digita, em vez de depender de uma API dedicada daquele aplicativo. É útil justamente para automatizar tarefas em sistemas que não oferecem integração própria.',
+    example: 'O recurso "Computer Use" da Anthropic e o "CUA" (Computer-Using Agent) da OpenAI são implementações desse conceito, usadas para preencher formulários, navegar em sites e operar programas de desktop sem integração nativa.',
+    relatedTerms: ['Agente de IA', 'Agent Skills', 'Model Context Protocol (MCP)'],
+  },
 ];

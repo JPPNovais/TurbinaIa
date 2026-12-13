@@ -13,6 +13,34 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: 'openai-gpt-6-3-astra-lancamento-2026-12',
+    date: '2026-12',
+    title: 'OpenAI lança o GPT-6.3 Astra, com percepção nativa de áudio e vídeo e modo persistente de 24 horas',
+    developer: 'OpenAI',
+    category: 'Lançamento',
+    description: 'Em 11 de dezembro de 2026, a OpenAI lançou o GPT-6.3 Astra, cerca de três semanas depois do GPT-6.2 Astra ter decepcionado parte dos usuários, [segundo o anúncio oficial da OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/) e [cobertura da VentureBeat](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode). O modelo já está disponível no mesmo dia no ChatGPT e no Codex para os planos Plus, Pro, Business, Edu e Enterprise, e na API como `gpt-6.3-astra`.',
+    highlights: [
+      'A OpenAI manteve o preço de API igual ao do GPT-6.2 Astra: US$ 8/M tokens de entrada e US$ 40/M tokens de saída, segundo a cobertura do lançamento.',
+      'Entre as novidades estão percepção nativa de áudio e vídeo e um modo persistente que mantém o modelo trabalhando numa tarefa por até 24 horas.',
+      'O lançamento reforça o padrão de 2026 da OpenAI de atualizar o Astra em ciclos de poucas semanas, cada vez com acesso no mesmo dia para todos os planos pagos.',
+    ],
+    impact: 'Alto',
+  },
+  {
+    id: 'midjourney-v9-lancamento-2026-12',
+    date: '2026-12',
+    title: 'Midjourney lança a V9, com pré-visualização em tempo real e upscaler para 4K',
+    developer: 'Midjourney',
+    category: 'Lançamento',
+    description: 'Em 9 de dezembro de 2026, a Midjourney tornou a V9 a versão padrão no site e no Discord, sucedendo a V8.2 (ainda disponível por seleção manual), segundo múltiplas coberturas especializadas do lançamento. A nova versão reduz para cerca de seis meses o intervalo entre atualizações principais do modelo.',
+    highlights: [
+      'Traz pré-visualização da imagem em tempo real enquanto o prompt é digitado, um modo "thinking" e um upscaler nativo para 4K.',
+      'O Edit Model lançado com a V9 ainda aparece rotulado como "V8.2" em partes da interface — a empresa disse que vai corrigir a nomenclatura.',
+      'A Midjourney não publicou até esta edição os detalhes de preço e consumo de GPU da V9 em sua página oficial, então os valores dos planos continuam sendo os da V8.2.',
+    ],
+    impact: 'Médio',
+  },
+  {
     id: 'github-copilot-deprecacao-modelos-14-dezembro-2026-12',
     date: '2026-12',
     title: 'GitHub Copilot aposenta Gemini 4 Argon, Grok 4.6 e Kimi K3 (entre outros) em 14 de dezembro',

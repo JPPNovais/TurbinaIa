@@ -674,7 +674,7 @@ export const AI_TOOLS: AITool[] = [
     emoji: '🎨',
     tagline: 'A IA preferida para arte de alta qualidade estética',
     description:
-      'Midjourney é uma ferramenta de geração de imagens via Discord reconhecida pela qualidade artística excepcional de suas saídas. É a escolha favorita de designers, artistas e criativos que buscam resultados com alto valor estético. A versão padrão atual é a V8.2 (padrão desde 24 de julho de 2026, sucedendo a V8.1), evolução da arquitetura redesenhada introduzida na V7 (abril de 2025), com texturas mais ricas e detalhes mais coerentes. Em 27 de agosto de 2026, a Midjourney abriu para teste público o novo Edit Model do V8.2, que edita imagens existentes a partir de instruções em texto (em vez de máscaras manuais), com suporte a inpainting, outpainting e geração a partir de até 4 imagens de referência simultâneas — substituindo as ferramentas Omni Reference, Character Reference e Retexture.',
+      'Midjourney é uma ferramenta de geração de imagens via Discord reconhecida pela qualidade artística excepcional de suas saídas. É a escolha favorita de designers, artistas e criativos que buscam resultados com alto valor estético. Em 9 de dezembro de 2026, a V9 passou a ser a versão padrão no site e no Discord, sucedendo a V8.2 (que continua disponível por seleção manual) e reduzindo para cerca de seis meses o intervalo entre versões principais; a atualização traz pré-visualização em tempo real enquanto o prompt é digitado, um modo "thinking" e um upscaler para 4K, segundo múltiplas coberturas especializadas do lançamento — a Midjourney ainda não publicou os detalhes de preço e consumo de GPU da V9 em sua página oficial. Antes disso, a versão padrão era a V8.2 (padrão desde 24 de julho de 2026, sucedendo a V8.1), evolução da arquitetura redesenhada introduzida na V7 (abril de 2025), com texturas mais ricas e detalhes mais coerentes. Em 27 de agosto de 2026, a Midjourney abriu para teste público o novo Edit Model do V8.2, que edita imagens existentes a partir de instruções em texto (em vez de máscaras manuais), com suporte a inpainting, outpainting e geração a partir de até 4 imagens de referência simultâneas — substituindo as ferramentas Omni Reference, Character Reference e Retexture.',
     useCases: [
       'Criar arte conceitual para games e filmes',
       'Gerar ilustrações com estilo artístico único',
@@ -687,7 +687,7 @@ export const AI_TOOLS: AITool[] = [
     tags: ['imagem', 'arte', 'design', 'ilustração', 'discord', 'artístico'],
     isFeatured: true,
     popularityRank: 8,
-    updatedAt: '2026-09',
+    updatedAt: '2026-12',
   },
   {
     id: 'stable-diffusion',

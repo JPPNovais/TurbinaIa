@@ -113,7 +113,7 @@ O Pro custa US$ 20 por mês na cobrança mensal ou US$ 200 por ano (US$ 17 por m
 
 ### Quanto custa o Claude Code?
 
-O Claude Code não tem preço separado: ele está incluído em todos os planos pagos, a partir do Pro (US$ 20/mês ou US$ 17/mês no anual), e divide o mesmo limite de uso do chat. O passo a passo de instalação está no guia do [Claude Code](/blog/claude-code-como-instalar-e-usar-a-ia-da-anthropic-para-programar-no-terminal) ([Claude Pricing](https://claude.com/pricing)).
+O Claude Code não tem preço separado: ele está incluído em todos os planos pagos, a partir do Pro (US$ 20/mês ou US$ 17/mês no anual), e divide o mesmo limite de uso do chat. O passo a passo de instalação está no guia do [Claude Code](/blog/claude-code-como-instalar-e-usar-a-ia-da-anthropic-para-programar-no-terminal), e a conta em reais de cada plano e da API está em [Claude Code é grátis? Quanto custa no Pro, no Max e pela API](/blog/claude-code-e-gratis-quanto-custa-no-pro-no-max-e-pela-api-em-reais) ([Claude Pricing](https://claude.com/pricing)).
 
 ### Dá para criar arquivos como Word e Excel sem pagar pelo Claude?
 

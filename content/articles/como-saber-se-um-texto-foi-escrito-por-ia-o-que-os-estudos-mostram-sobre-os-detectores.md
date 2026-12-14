@@ -1,7 +1,7 @@
 ---
 title: "Como Saber se um Texto Foi Escrito por IA: o Que os Estudos Mostram Sobre os Detectores"
-seoTitle: "Detector de IA é confiável? O que a ciência mostra"
-description: "Estudos de Stanford e da Universidade da Flórida testaram detectores de texto por IA e encontraram taxas de erro de até 68,6%. Veja como usar essas"
+seoTitle: "Como saber se um texto foi escrito por IA (detectores)"
+description: "Como saber se um texto foi escrito por IA: o que GPTZero e Turnitin medem, por que estudos acharam até 68,6% de erro e como verificar sem injustiça."
 category: tutoriais
 tags:
   - Detector de IA
@@ -10,12 +10,13 @@ tags:
 author: Redação Turbina IA
 isFeatured: false
 date: "2026-11-03"
+updatedAt: "2026-12-14"
 coverImage: "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1200&q=80"
 ---
 
 Uma redação de inglês escrita por um candidato ao TOEFL — a prova de proficiência mais usada por universidades estrangeiras — foi apontada como "gerada por IA" por quase todos os sete detectores testados em um estudo da Universidade Stanford. O problema: nenhuma linha daquele texto tinha passado por um chatbot. A pessoa só escrevia em inglês como alguém que aprendeu o idioma na vida adulta, com frases mais simples e vocabulário mais repetitivo — exatamente o padrão que os algoritmos de detecção associam a máquinas.
 
-> **Resposta Rápida (TL;DR):** Detectores de texto por IA como GPTZero, Turnitin e Copyleaks não têm precisão confiável. Um estudo da Universidade Stanford encontrou taxa média de falso positivo de 61,3% em redações de não-nativos em inglês, e uma pesquisa de 2026 da Universidade da Flórida mediu taxas de erro entre 0,05% e 68,6% dependendo da ferramenta e do texto. Nenhum resultado desses sistemas deve ser tratado como prova — apenas como um sinal a mais entre vários.
+> **Resposta Rápida (TL;DR):** Não existe um jeito 100% seguro de saber se um texto foi escrito por IA. Detectores de texto por IA como GPTZero, Turnitin e Copyleaks não têm precisão confiável. Um estudo da Universidade Stanford encontrou taxa média de falso positivo de 61,3% em redações de não-nativos em inglês, e uma pesquisa de 2026 da Universidade da Flórida mediu taxas de erro entre 0,05% e 68,6% dependendo da ferramenta e do texto. Nenhum resultado desses sistemas deve ser tratado como prova — apenas como um sinal a mais entre vários.
 
 ## O que esses detectores realmente medem
 
@@ -43,7 +44,7 @@ Esse recuo institucional ecoa o que já virou padrão em outra frente da IA: a c
 
 ![Imagem ilustrativa sobre Como Saber se um Texto Foi Escrito por IA: o Que os Estudos Mostram Sobre os Detectores](https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80)
 
-## Como usar um detector sem cometer uma injustiça
+## Como verificar se um texto foi escrito por IA sem cometer uma injustiça
 
 Isso não significa que esses sistemas sejam inúteis — significa que o resultado deles precisa ser tratado como um indício, não como veredito. Algumas práticas reduzem o risco de um erro:
 

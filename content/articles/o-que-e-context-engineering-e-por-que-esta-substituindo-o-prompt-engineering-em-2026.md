@@ -1,7 +1,7 @@
 ---
 title: "O que é 'Context Engineering' e Por que Está Substituindo o Prompt Engineering em 2026"
-seoTitle: "Context Engineering: O Que É e Por Que Substitui o Prompt"
-description: "Entenda o que é context engineering, por que especialistas dizem que ela supera o prompt engineering e como aplicar isso na prática hoje."
+seoTitle: "Engenharia de contexto (context engineering): o que é"
+description: "O que é engenharia de contexto (context engineering), por que ela supera o prompt engineering em agentes de IA e as técnicas para aplicar hoje."
 category: tutoriais
 tags:
   - Context Engineering
@@ -11,13 +11,13 @@ tags:
 author: Redação Turbina IA
 isFeatured: false
 date: "2026-07-17"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-14"
 coverImage: "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTg1Mzd8MHwxfHNlYXJjaHwxfHxPJTIwcXVlJTIwJUMzJUE5JTIwQ29udGV4dCUyMEVuZ2luZWVyaW5nJTIwZSUyMFBvciUyMHF1ZSUyMEVzdCVDMyVBMSUyMFN1YnN0aXR1aW5kbyUyMG8lMjBQcm9tcHQlMjBFbmdpbmVlcmluZyUyMGVtJTIwMjAyNiUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjB0ZWNobm9sb2d5fGVufDB8MHx8fDE3ODQzMDk0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080"
 ---
 
 Em 29 de setembro de 2025, a Anthropic publicou um texto técnico que deu nome oficial a uma prática que times de engenharia de IA já vinham adotando de forma dispersa: [context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents). O argumento da empresa é direto — encontrar a frase certa para um prompt deixou de ser o gargalo. O que determina se um agente de IA funciona bem agora é a "configuração de contexto" que ele recebe a cada chamada: instruções, ferramentas, histórico de mensagens, dados externos, tudo isso competindo por um espaço finito de atenção do modelo.
 
-> **Resposta Rápida (TL;DR):** Context engineering é a prática de selecionar, organizar e gerenciar todo o conjunto de informações — instruções, ferramentas, dados externos, histórico de conversa — que um modelo de IA recebe antes de gerar uma resposta, não apenas o texto do prompt. Ela ganhou força porque agentes de IA operam em loops de múltiplas etapas, e a qualidade do resultado depende mais da curadoria contínua desse "ambiente informacional" do que da redação da pergunta inicial. Prompt engineering não desapareceu, mas seu peso relativo caiu à medida que os modelos passaram a ter acesso direto a dados e ferramentas de cada organização.
+> **Resposta Rápida (TL;DR):** Context engineering (engenharia de contexto, em português) é a prática de selecionar, organizar e gerenciar todo o conjunto de informações — instruções, ferramentas, dados externos, histórico de conversa — que um modelo de IA recebe antes de gerar uma resposta, não apenas o texto do prompt. Ela ganhou força porque agentes de IA operam em loops de múltiplas etapas, e a qualidade do resultado depende mais da curadoria contínua desse "ambiente informacional" do que da redação da pergunta inicial. Prompt engineering não desapareceu, mas seu peso relativo caiu à medida que os modelos passaram a ter acesso direto a dados e ferramentas de cada organização.
 
 Não é só marketing de laboratório. Um levantamento acadêmico publicado no [arXiv em julho de 2025](https://arxiv.org/abs/2507.13334), que revisou mais de 1.400 artigos científicos sobre o tema, trata context engineering como "disciplina formal" que vai muito além do desenho de prompts. E a mudança de discurso já chegou às consultorias: a [Gartner projeta que 40% das aplicações empresariais estarão integradas a agentes de IA especializados até o fim de 2026](https://www.businessthink.unsw.edu.au/articles/context-engineering-ai-agents-enterprise-ai), ante menos de 5% em 2025 — um salto que está forçando empresas a repensar como alimentam esses sistemas com informação.
 
@@ -157,7 +157,7 @@ Já para quem lidera adoção de IA dentro de uma empresa, o recado das fontes c
 
 ## Perguntas Frequentes
 
-### O que é context engineering, em poucas palavras?
+### O que é engenharia de contexto (context engineering), em poucas palavras?
 
 É a prática de controlar e organizar tudo o que um modelo de IA recebe antes de gerar uma resposta — não só o pedido direto, mas histórico de conversa, documentos, resultados de ferramentas e instruções de sistema — para que a informação relevante não se perca no meio do ruído.
 
@@ -172,6 +172,10 @@ Porque modelos de linguagem têm o que a Anthropic chama de orçamento de atenç
 
 ### Quais técnicas a Anthropic recomenda para tarefas longas?
 Três: compactação (resumir a conversa perto do limite da janela e recomeçar a partir do resumo), notas estruturadas (o agente grava anotações persistidas fora da janela de contexto) e arquitetura de subagentes (agentes auxiliares exploram muito material e devolvem só um resumo de 1.000 a 2.000 tokens ao agente principal).
+
+### Quais técnicas e ferramentas a engenharia de contexto usa?
+
+As técnicas documentadas pela Anthropic são compactação do histórico, notas estruturadas gravadas fora da janela (memória do agente), subagentes que devolvem só um resumo e recuperação just-in-time, em que o agente guarda uma referência e só busca o conteúdo quando precisa. Na prática, isso é aplicado sobre quatro coisas que disputam a janela de contexto: instruções do sistema, definições de ferramentas, documentos recuperados por busca e histórico da conversa.
 
 ### Preciso de uma equipe de dados para aplicar context engineering?
 Depende da escala. Para uso individual, aplicar os princípios básicos — separar instrução de dado, evitar excesso de tokens irrelevantes, estruturar informação em formato claro — já traz ganho perceptível. Para agentes corporativos em produção, sim: fontes como [MIT Technology Review](https://www.technologyreview.com/2026/03/10/1134083/building-a-strong-data-infrastructure-for-ai-agent-success/) apontam que a maioria das empresas trava na escala justamente por falta de arquitetura de dados dedicada a alimentar agentes com contexto confiável.

@@ -80,6 +80,8 @@ Vale lembrar que, mesmo com o novo nome, a proposta central não mudou: o Gemini
 
 **Veja também:** [Gemini Chega ao Windows com Atalho Alt+Space](/blog/gemini-chega-ao-windows-com-atalho-altspace-como-funciona-precos-e-o-que-ainda-falta).
 
+**Passo a passo:** [Como usar o Gemini Notebook: guia completo para organizar estudos e pesquisas](/blog/como-usar-o-gemini-notebook-ex-notebooklm-guia-completo-para-organizar-estudos-e-pesquisas).
+
 ## Perguntas Frequentes
 
 ### O que aconteceu com o NotebookLM?

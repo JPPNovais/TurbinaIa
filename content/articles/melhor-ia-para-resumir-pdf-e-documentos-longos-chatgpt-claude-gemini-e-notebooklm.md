@@ -27,7 +27,7 @@ A tabela abaixo reúne os limites documentados oficialmente por cada empresa at�
 |---|---|---|---|
 | ChatGPT | 512 MB | 2 milhões de tokens por arquivo de texto/documento | [Central de ajuda da OpenAI](https://help.openai.com/en/articles/8555545-file-uploads-faq) |
 | Claude | 500 MB | Até 1.000 páginas de PDF (só as 100 primeiras com análise visual) | [Suporte da Anthropic](https://support.claude.com/en/articles/8241126-does-claude-ai-have-a-file-upload-limit) |
-| Gemini Notebook (NotebookLM) | ~200 MB por fonte | 500 mil palavras por fonte, até 50 fontes por caderno | [FAQ do Google](https://support.google.com/notebooklm/answer/16269187) |
+| [Gemini Notebook (NotebookLM)](/blog/como-usar-o-gemini-notebook-ex-notebooklm-guia-completo-para-organizar-estudos-e-pesquisas) | ~200 MB por fonte | 500 mil palavras por fonte, até 50 fontes por caderno | [FAQ do Google](https://support.google.com/notebooklm/answer/16269187) |
 
 Na prática, um relatório corporativo de 80 páginas ou um e-book de 400 páginas em texto corrido cabe sem esforço em qualquer uma das três. O ponto de ruptura aparece em dois cenários: PDFs escaneados sem OCR (que podem ser grandes em megabytes e vazios em tokens) e o hábito de empilhar dezenas de documentos relacionados — um processo judicial completo, uma coleção de artigos para revisão bibliográfica, as atas de um ano de reuniões. Para isso, nenhuma das três foi desenhada para rodar dentro de uma única conversa de chat; é aí que o Gemini Notebook entra como categoria à parte.
 

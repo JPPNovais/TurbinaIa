@@ -70,7 +70,7 @@ Quem tem um plano elegível pode seguir um caminho simples: abrir o ChatGPT pelo
 
 Um detalhe que ainda trava o uso em certos contextos: a edição de Pages e, por extensão, de slides continua restrita ao navegador e ao aplicativo de desktop. Quem usa o ChatGPT principalmente no celular ainda só consegue visualizar e compartilhar o resultado, não editar.
 
-Para o conteúdo que vai dentro dos slides — roteiro, resumo de relatório, tópicos de uma reunião —, a seção Trabalho e Produtividade dos nossos [prompts para ChatGPT](/blog/prompts-prontos-para-chatgpt) tem modelos prontos para copiar.
+Para o conteúdo que vai dentro dos slides — roteiro, resumo de relatório, tópicos de uma reunião —, a seção Trabalho e Produtividade dos nossos [prompts para ChatGPT](/blog/prompts-prontos-para-chatgpt) tem modelos prontos para copiar. E, se você não assina um plano que libera o ChatGPT Slides, o comparativo [melhor IA para criar apresentação de slides](/blog/melhor-ia-para-criar-apresentacao-de-slides-chatgpt-gemini-ou-gamma) mostra o que o Gemini e o Gamma fazem no lugar.
 
 **Veja também:** [ChatGPT Troca Texto por Botões e Gráficos Interativos](/blog/chatgpt-troca-texto-por-botoes-e-graficos-interativos-como-funciona-a-intelligent-ui-do-gpt-6).
 

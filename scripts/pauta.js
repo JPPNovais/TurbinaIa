@@ -64,6 +64,18 @@ const path = require('path');
  * claude-gratis-em-2026. Depois, uma lista de prompts de carreira, o formato
  * de post que mais recebe clique (prompts-para-gemini, programação,
  * copywriting); a seção de carreira de prompts-prontos-para-chatgpt tem só 11.
+ *
+ * Revisão de 14/12/2026 (Search Console 06–12/12 e 28d até 12/12): a fila
+ * tinha só o item de currículo. Entram (1) prompts para fotos no Gemini:
+ * "prompts para gemini fotos" (posição 30), "prompts para fotos gemini" (36),
+ * "melhores prompts para fotos no gemini" (22), encostados em
+ * prompts-para-gemini, o post de prompts com mais clique; (2) um guia de como
+ * assinar e pagar ChatGPT, Claude e Gemini no Brasil: "como assinar o gemini"
+ * (posição 55), "claude valor assinatura" (42), "assinatura claude" (19); (3)
+ * prompts para blog, ainda pequeno ("prompts de ia para blog", posição 51).
+ * Também: suggestInternalPosts reserva vagas para os guias mais novos — a
+ * lista fixa sozinha já enchia o limite e os guias de dezembro saíam sem
+ * nenhum link de entrada.
  */
 const BACKLOG = [
   {
@@ -251,6 +263,28 @@ const BACKLOG = [
     coveredBy: /prompts-para-(curriculo|entrevista|carreira)/i,
     note: 'Lista de prompts por etapa, no formato dos posts prompts-para-… (blocos de código copiáveis, variáveis em colchetes): currículo adaptado à vaga, resumo do LinkedIn, carta de apresentação, simulação de entrevista com perguntas comportamentais, resposta a "fale sobre você", negociação de salário e e-mail de follow-up. Não repita os 11 prompts da seção de carreira de prompts-prontos-para-chatgpt; linke aquela lista. Avise para não colar CPF, endereço nem dado de terceiros e para conferir tudo que a IA escrever sobre a própria experiência (ela pode inventar). Linkar também prompts-para-chatgpt-de-rh-descricao-de-vaga-triagem-de-curriculos-e-feedback (o lado do recrutador) e melhor-ia-para-escrever-textos-chatgpt-claude-ou-gemini.',
   },
+  // --- Revisão de 14/12/2026 ---
+  {
+    id: 'prompts-fotos-gemini',
+    title: 'Prompts para fotos no Gemini: modelos para editar e criar imagens a partir da sua foto',
+    seoHint: 'Prompts para fotos no Gemini: modelos prontos',
+    coveredBy: /prompts-(para-)?(fotos?|editar-fotos?)-(no-|com-o-)?gemini|prompts-de-fotos?-(no-|para-o-)?gemini/i,
+    note: 'Buscas vistas no Search Console (28d até 12/12/2026): "prompts para gemini fotos" (posição 30), "prompts para fotos gemini" (36), "melhores prompts para fotos no gemini" (22). Lista no formato dos posts prompts-para-… (blocos de código copiáveis, variáveis em colchetes), focada em editar a PRÓPRIA foto no app do Gemini: retrato profissional para LinkedIn, troca de fundo, foto de produto, restaurar foto antiga, estilo ilustração. Nome do modelo de imagem e limites do plano grátis só da central de ajuda do Google (support.google.com/gemini) ou de gemini.google/us/subscriptions/?hl=en, citando a data; se não achar, não cite modelo nem limite. Avise para não enviar foto de outra pessoa sem autorização. Não repita os 30 prompts de prompts-para-gerar-imagens-com-ia-30-modelos-por-estilo-para-chatgpt-e-gemini (lá é criar do zero): linke aquele post, prompts-para-gemini e como-usar-o-gemini-guia-para-iniciantes-no-celular-no-navegador-e-no-google-workspace.',
+  },
+  {
+    id: 'como-assinar-ia',
+    title: 'Como assinar ChatGPT, Claude e Gemini no Brasil: forma de pagamento, cobrança em reais e cancelamento',
+    seoHint: 'Como assinar ChatGPT, Claude e Gemini no Brasil',
+    coveredBy: /como-assinar-(o-)?(chatgpt|claude|gemini)|como-pagar-(o-)?(chatgpt|claude|gemini)/i,
+    note: 'Buscas vistas no Search Console (28d até 12/12/2026): "como assinar o gemini" (posição 55), "claude valor assinatura" (42), "assinatura claude" (19), "claude pro indicação". Guia de passo a passo (onde clicar para assinar no site e no app, cobrança pela App Store/Google Play x site, moeda da cobrança, como cancelar e o que acontece com o histórico), só com a central de ajuda de cada empresa (help.openai.com, support.claude.com, support.google.com) citando a data. NÃO repita as tabelas de preço: linke planos-do-chatgpt-em-2026-o-que-o-gratis-o-go-o-plus-e-o-pro-incluem-e-quanto-custam-em-reais, claude-gratis-em-2026-o-que-o-plano-sem-custo-da-anthropic-permite-fazer, gemini-gratis-em-2026-o-que-o-plano-sem-custo-do-google-inclui-e-quando-vale-o-ai-plus e qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro. Se falar de IOF, diga só que cobrança em dólar no cartão tem IOF, sem inventar alíquota.',
+  },
+  {
+    id: 'prompts-blog',
+    title: 'Prompts de IA para blog: pauta, estrutura, rascunho, SEO e revisão',
+    seoHint: 'Prompts de IA para blog: pauta, rascunho e SEO',
+    coveredBy: /prompts-(de-ia-)?para-blog/i,
+    note: 'Busca vista no Search Console (28d até 12/12/2026): "prompts de ia para blog" (posição 51). Lista por etapa com blocos copiáveis (ideias de pauta a partir de perguntas reais, estrutura com H2/H3, lede com resposta direta, FAQ, meta description de até 155 caracteres, revisão de fatos). Insista que número, preço e citação precisam ser conferidos na fonte, porque a IA inventa. Não repita prompts-para-copywriting-e-redacao nem prompts-para-marketing-digital: linke os dois e o pilar o-que-e-aeo-geo-como-aparecer-nas-respostas-de-ia.',
+  },
 ];
 
 function loadArticles(articlesDir) {
@@ -312,8 +346,12 @@ function nextBacklogItem(articles) {
   return pendingBacklog(articles)[0] || null;
 }
 
-/** Lista curta de posts reais para o modelo linkar. Só entram slugs que existem. */
-function suggestInternalPosts(articles, limit = 24) {
+/**
+ * Lista curta de posts reais para o modelo linkar. Só entram slugs que existem.
+ * As últimas `recentSlots` vagas ficam com os guias mais novos fora da lista
+ * fixa — sem isso a lista fixa enchia o limite e post novo nunca recebia link.
+ */
+function suggestInternalPosts(articles, limit = 32, recentSlots = 8) {
   const preferred = [
     'prompts-prontos-para-chatgpt',
     'melhores-ias-2026-ranking',
@@ -347,6 +385,7 @@ function suggestInternalPosts(articles, limit = 24) {
   const picked = [];
   const seen = new Set();
   for (const slug of preferred) {
+    if (picked.length >= limit - recentSlots) break;
     const article = bySlug.get(slug);
     if (!article || seen.has(slug)) continue;
     seen.add(slug);

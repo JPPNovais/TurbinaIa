@@ -30,7 +30,7 @@ export const AI_MODELS: CalculatorModel[] = [
     outputPricePerM: 20.00,
     contextWindow: '1M tokens',
     description: 'O principal modelo de raciocínio da Google, voltado a engenharia de software, matemática e agentes de várias etapas. Disponível na API paga (não está no tier gratuito). O preço promocional de US$ 2,00/US$ 10,00 por milhão de tokens vigorou até 30 de novembro de 2026; desde 1º de dezembro de 2026 custa US$ 4,00/US$ 20,00. O preço de saída inclui os tokens de raciocínio. Já está descontinuado: a partir de 15 de dezembro de 2026 sai do Google AI Studio e as chamadas na API vão automaticamente para o Gemini 4 Carbon, pelo preço dele (o mesmo, hoje).',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://aistudio.google.com/docs/pricing',
   },
   {
@@ -40,7 +40,7 @@ export const AI_MODELS: CalculatorModel[] = [
     outputPricePerM: 20.00,
     contextWindow: '1M tokens',
     description: 'O modelo de raciocínio mais capaz da Google, com foco em engenharia de software, ciência, cibersegurança e tarefas de longo horizonte. Disponível na API paga desde 10 de novembro de 2026 (não está no tier gratuito). O preço promocional de US$ 2,00/US$ 10,00 por milhão de tokens vigorou até 30 de novembro de 2026; desde 1º de dezembro de 2026 custa US$ 4,00/US$ 20,00. O preço de saída inclui os tokens de raciocínio.',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://aistudio.google.com/docs/pricing',
   },
   {
@@ -106,14 +106,25 @@ export const AI_MODELS: CalculatorModel[] = [
   },
   // OpenAI
   {
+    name: 'GPT-6.3 Astra',
+    provider: 'OpenAI',
+    inputPricePerM: 8.00,
+    outputPricePerM: 40.00,
+    contextWindow: '1.05M tokens',
+    description: 'Lançado em 11 de dezembro de 2026, sucede o GPT-6.2 Astra como modelo mais avançado da OpenAI em ChatGPT, Codex e na API, com percepção nativa de áudio e vídeo e um novo modo "persistente" para tarefas longas (às vezes acima de 24h). Mantém o mesmo preço do GPT-6.2 Astra. Entrada em cache a US$ 0,40/M; até 922 mil tokens de entrada e 128K de saída. Prompts acima de 272 mil tokens custam US$ 16,00/US$ 60,00 por milhão.',
+    longContext: { aboveTokens: 272_000, inputPricePerM: 16.00, outputPricePerM: 60.00 },
+    pricesCheckedAt: '2026-12-14',
+    pricingUrl: 'https://developers.openai.com/api/docs/pricing',
+  },
+  {
     name: 'GPT-6.2 Astra',
     provider: 'OpenAI',
     inputPricePerM: 8.00,
     outputPricePerM: 40.00,
     contextWindow: '1.05M tokens',
-    description: 'O modelo mais capaz da OpenAI na API, mais barato que o GPT-6 Astra (US$ 10,00/US$ 50,00). Entrada em cache a US$ 0,40/M; até 922 mil tokens de entrada e 128K de saída. Prompts acima de 272 mil tokens custam US$ 16,00/US$ 60,00 por milhão.',
+    description: 'Foi o modelo mais capaz da OpenAI na API antes do GPT-6.3 Astra (lançado em 11 de dezembro de 2026), mais barato que o GPT-6 Astra (US$ 10,00/US$ 50,00). Entrada em cache a US$ 0,40/M; até 922 mil tokens de entrada e 128K de saída. Prompts acima de 272 mil tokens custam US$ 16,00/US$ 60,00 por milhão.',
     longContext: { aboveTokens: 272_000, inputPricePerM: 16.00, outputPricePerM: 60.00 },
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://developers.openai.com/api/docs/pricing',
   },
   {
@@ -135,7 +146,7 @@ export const AI_MODELS: CalculatorModel[] = [
     contextWindow: '1.05M tokens',
     description: 'Lançado em 3 de setembro de 2026 e, desde 14 de setembro, modelo padrão do ChatGPT Plus, Pro, Business e Enterprise. É o modelo mais caro da OpenAI na API. Prompts acima de 272 mil tokens custam US$ 20,00/US$ 75,00 por milhão. Entrada em cache: US$ 1,00/M; saída máxima de 128K tokens.',
     longContext: { aboveTokens: 272_000, inputPricePerM: 20.00, outputPricePerM: 75.00 },
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://developers.openai.com/api/docs/pricing',
   },
   {
@@ -210,7 +221,7 @@ export const AI_MODELS: CalculatorModel[] = [
     outputPricePerM: 40.00,
     contextWindow: '1M tokens',
     description: 'O modelo mais capaz da Anthropic com acesso geral, lançado em 9 de novembro de 2026 no lugar do Fable 5.1, com cerca de 20% de corte no preço (o Fable 5.1 custava US$ 10,00/US$ 50,00) e saída até 30% mais rápida. Contexto de 1M de tokens e até 128K de saída; leitura de cache a US$ 0,20/M. O raciocínio fica sempre ligado e é cobrado como saída.',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://platform.claude.com/docs/en/about-claude/pricing',
   },
   {
@@ -220,7 +231,7 @@ export const AI_MODELS: CalculatorModel[] = [
     outputPricePerM: 20.00,
     contextWindow: '1M tokens',
     description: 'O Opus atual da Anthropic, lançado em 22 de setembro de 2026 no lugar do Opus 5, com cerca de 20% de corte no preço (o Opus 5 custava US$ 5,00/US$ 25,00). Contexto de 1M de tokens e até 128K de saída; leitura de cache a US$ 0,20/M.',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://platform.claude.com/docs/en/about-claude/pricing',
   },
   {
@@ -230,7 +241,7 @@ export const AI_MODELS: CalculatorModel[] = [
     outputPricePerM: 10.00,
     contextWindow: '1M tokens',
     description: 'O modelo intermediário da Anthropic, lançado em 28 de setembro de 2026 no lugar do Sonnet 5, pelo mesmo preço de API (US$ 2,00/US$ 10,00). Contexto de 1M de tokens e até 128K de saída.',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://platform.claude.com/docs/en/about-claude/pricing',
   },
   {
@@ -241,7 +252,7 @@ export const AI_MODELS: CalculatorModel[] = [
     contextWindow: '1M tokens',
     description: 'O modelo mais rápido e barato da Anthropic, lançado em 7 de outubro de 2026 no lugar do Haiku 4.5, com 1M de tokens de contexto. O preço de US$ 0,10/US$ 0,50 vale para prompts de até 100 mil tokens; acima disso, US$ 0,50/US$ 2,50 por milhão.',
     longContext: { aboveTokens: 100_000, inputPricePerM: 0.50, outputPricePerM: 2.50 },
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://platform.claude.com/docs/en/about-claude/pricing',
   },
   // DeepSeek
@@ -326,7 +337,7 @@ export const AI_MODELS: CalculatorModel[] = [
     outputPricePerM: 2.10,
     contextWindow: '1M tokens',
     description: 'O modelo principal da Mistral AI, de pesos abertos e multimodal, em disponibilidade geral (GA) desde 5 de novembro de 2026, com 1M de tokens de contexto. Entrada em cache a US$ 0,07/M. É o substituto indicado do Mistral Large 3 e do Mistral Medium 3.5, descontinuados em 31 de outubro de 2026, que saem da API em 30 de abril de 2027 e já não aparecem na tabela de preços oficial.',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://docs.mistral.ai/inference/pricing',
   },
   {
@@ -347,7 +358,7 @@ export const AI_MODELS: CalculatorModel[] = [
     outputPricePerM: 10.00,
     contextWindow: '128K tokens',
     description: 'Versão de agosto de 2024 do Command R+, ainda ativa na API da Cohere, com 128K de contexto e até 4K de saída.',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-14',
     pricingUrl: 'https://cohere.com/pricing',
   },
 ];

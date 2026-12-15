@@ -350,12 +350,13 @@ export const aiModels: AIModel[] = [
   },
   {
     id: 'midjourney-v8-1',
-    name: 'Midjourney V8.2, Midjourney V8.1, Midjourney V7, Niji 7, Midjourney Video V1',
+    name: 'Midjourney V9, Midjourney V8.2, Midjourney V8.1, Midjourney V7, Niji 7, Midjourney Video V1',
     developer: 'Midjourney',
     category: 'Geração de Imagem',
     pricing: 'Só planos pagos: Basic US$ 10/mês, Standard US$ 30/mês, Pro US$ 60/mês e Mega US$ 120/mês. No plano anual há 20% de desconto: US$ 96/ano, ou US$ 8/mês; US$ 288/ano, ou US$ 24/mês; US$ 576/ano, ou US$ 48/mês; e US$ 1.152/ano, ou US$ 96/mês. GPU rápida por mês: 3,3 h no Basic, 15 h no Standard, 30 h no Pro e 60 h no Mega; hora extra a US$ 4. Modo Relax ilimitado para imagens a partir do Standard e para vídeo SD no Pro e no Mega. Modo Stealth só no Pro e no Mega. Empresas com receita bruta acima de US$ 1 milhão por ano precisam do Pro ou do Mega.',
     pros: [
-      'Midjourney V8.2 (lançado como padrão em 24 de julho de 2026) é o modelo mais recente, focado em estética, qualidade de imagem e personalização, gerando imagens mais criativas, ousadas, sofisticadas e nítidas, com redução significativa de imagens de baixa qualidade.',
+      'Midjourney V9 (lançado como padrão em dezembro de 2026, substituindo o V8.2) adiciona um modo de raciocínio (ativado com --thinking ou pelo menu de imagem no site), que gasta mais tempo de computação verificando objetos, anatomia e texto do prompt antes de entregar a imagem, regenerando automaticamente quando encontra erro; também traz upscaler de 4K (no lugar do antigo upscaler de 2K), pré-visualização ao vivo enquanto a imagem é gerada e aceita prompts bem mais longos que o V8.2.',
+      'Midjourney V8.2 (lançado como padrão em 24 de julho de 2026, substituído pelo V9 em dezembro de 2026) é focado em estética, qualidade de imagem e personalização, gerando imagens mais criativas, ousadas, sofisticadas e nítidas, com redução significativa de imagens de baixa qualidade.',
       'V8.2 suporta Style References, Image Prompts, Raw Mode, Remix, Variations e imagens HD.',
       'Midjourney V8.1 (lançado em 30 de abril de 2026, padrão de 10 de junho a 23 de julho de 2026) é o modelo mais rápido até o momento, 4-5 vezes mais rápido que as versões anteriores, com melhor aderência a prompts, retenção de detalhes e saída de imagem HD 2K.',
       'No V8.1, o modo HD é 3x mais rápido e 3x mais barato, e agora é o padrão. A resolução padrão é 50% mais rápida e 25% mais barata. Há um botão "Run as HD" para qualquer trabalho SD.',
@@ -374,6 +375,7 @@ export const aiModels: AIModel[] = [
       'Novo Prompt Shortener e função Describe atualizada (imagem para texto) no V8.1.'
     ],
     cons: [
+      'No V9, a mesma cota de horas de GPU rápida rende menos imagens em HD do que no V8.2, porque cada imagem consome mais tempo de GPU; a Midjourney não divulgou oficialmente o custo exato do modo de raciocínio.',
       'Midjourney V8.2 é uma atualização incremental, e alguns questionam se ela responde às preocupações de que o Midjourney está perdendo a batalha de imagens de IA.',
       'Midjourney V8.2 não suporta Omni Reference ou Draft Mode, e não alimenta o Editor do Midjourney (que ainda usa V6).',
       'As bibliotecas de prompt calibradas no V8.1 podem "desviar na cor, contraste e humor" com o V8.2 como padrão.',
@@ -399,11 +401,11 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://midjourney.com',
-    pricesCheckedAt: '2026-12-09',
+    pricesCheckedAt: '2026-12-15',
     pricingSources: [
       'https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans',
     ],
-    description: 'Midjourney é uma plataforma líder em geração de imagens, com o modelo V8.2 (lançado como padrão em 24 de julho de 2026) sendo o mais recente, focado em estética, qualidade de imagem e personalização, produzindo imagens mais criativas, ousadas, sofisticadas e nítidas. O V8.1 (padrão até 23 de julho de 2026) oferecia velocidade superior (4-5x mais rápido), melhor aderência a prompts, retenção de detalhes e saída em HD 2K. O modo HD agora é padrão e mais eficiente. A plataforma evoluiu para incluir o Midjourney Video V1 para animação de imagens a partir de imagens estáticas (com opção de prompts de texto), com a capacidade de estender os vídeos até 21 segundos, e o Niji 7 (lançado em 9 de janeiro de 2026) para estilos artísticos específicos, com melhorias notáveis na coerência e detalhes da arte de linha, além de melhorias para --sref. O Editor Web é totalmente maduro, permitindo inpainting, outpainting e uma experiência de usuário aprimorada. Recursos como Consistência de Personagem (--cref) e Style Reference (--sref) garantem coerência visual, embora o --cref não seja suportado no Niji 7, com --oref sendo recomendado para V7. O Draft Mode para V8.1 permite prototipagem rápida e econômica, mas não é suportado no V8.2. Embora não haja um plano gratuito ou API pública, os planos pagos oferecem uso comercial das imagens e diferentes níveis de horas de GPU e privacidade (Stealth Mode). A Midjourney continua a ser a referência para qualidade artística, mas a geração de vídeo ainda possui limitações e a empresa enfrenta desafios legais, além de apresentar renderização de texto fraca e menor precisão de prompt comparado a outros modelos.'
+    description: 'Midjourney é uma plataforma líder em geração de imagens. Em dezembro de 2026, o modelo V9 passou a ser o padrão, trazendo modo de raciocínio (--thinking), upscaler de 4K, pré-visualização ao vivo e prompts mais longos; os preços dos planos não mudaram, mas cada imagem em HD consome mais tempo de GPU rápida do que no V8.2. O modelo anterior, V8.2 (padrão de 24 de julho a dezembro de 2026), era focado em estética, qualidade de imagem e personalização, produzindo imagens mais criativas, ousadas, sofisticadas e nítidas. O V8.1 (padrão até 23 de julho de 2026) oferecia velocidade superior (4-5x mais rápido), melhor aderência a prompts, retenção de detalhes e saída em HD 2K. O modo HD agora é padrão e mais eficiente. A plataforma evoluiu para incluir o Midjourney Video V1 para animação de imagens a partir de imagens estáticas (com opção de prompts de texto), com a capacidade de estender os vídeos até 21 segundos, e o Niji 7 (lançado em 9 de janeiro de 2026) para estilos artísticos específicos, com melhorias notáveis na coerência e detalhes da arte de linha, além de melhorias para --sref. O Editor Web é totalmente maduro, permitindo inpainting, outpainting e uma experiência de usuário aprimorada. Recursos como Consistência de Personagem (--cref) e Style Reference (--sref) garantem coerência visual, embora o --cref não seja suportado no Niji 7, com --oref sendo recomendado para V7. O Draft Mode para V8.1 permite prototipagem rápida e econômica, mas não é suportado no V8.2. Embora não haja um plano gratuito ou API pública, os planos pagos oferecem uso comercial das imagens e diferentes níveis de horas de GPU e privacidade (Stealth Mode). A Midjourney continua a ser a referência para qualidade artística, mas a geração de vídeo ainda possui limitações e a empresa enfrenta desafios legais, além de apresentar renderização de texto fraca e menor precisão de prompt comparado a outros modelos.'
   },
   {
     id: 'stability-ai-sd-sa-models',

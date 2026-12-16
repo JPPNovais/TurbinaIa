@@ -11,6 +11,7 @@ tags:
 author: Redação Turbina IA
 isFeatured: false
 date: "2026-11-23"
+updatedAt: "2026-12-16"
 coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
 ---
 
@@ -38,9 +39,9 @@ Cada ferramenta resolve um problema diferente. O Midjourney nunca teve plano gra
 | [ChatGPT](/blog/chatgpt-vs-gemini-vs-claude-qual-a-melhor-ia-em-2026) Images (GPT Image 2.0) | Sim, com limite de gerações | Plus US$ 20/mês; API a partir de ~US$ 0,05/imagem | Edição conversacional, boa renderização de texto |
 | [Gemini](/blog/prompts-para-gemini) (Nano Banana Pro/2) | Sim, cota diária variável | Google AI Plus R$ 24,99/mês; AI Pro R$ 96,99/mês | Edição fiel a referências, integração com Google Fotos e Drive |
 | Midjourney V8.2 | Não existe | Basic US$ 10/mês | Estética, composição e acabamento visual |
-| Stable Diffusion (Stability AI) | Sem cota recorrente; 25 créditos de teste | API a partir de US$ 0,009/imagem (SDXL) | Peso aberto, controle total, uso local sem custo por geração |
+| Stable Diffusion (Stability AI) | Sem cota recorrente; 25 créditos de teste | API de imagem: consultar site oficial | Peso aberto, controle total, uso local sem custo por geração |
 
-Os valores de Midjourney e Stability AI batem com o que está documentado na [página oficial de planos do Midjourney](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans) e confirmados por análises independentes recentes, como a da [eesel.ai](https://eesel.ai/blog/midjourney-pricing) para o Midjourney. Para a Stability AI, o preço por crédito (US$ 0,01) e o custo de cada modelo — Stable Image Ultra a 8 créditos, SD 3.5 Large a 6,5 créditos, SDXL a partir de 0,9 crédito — foi verificado em mais de uma fonte, incluindo o detalhamento técnico da [Activepieces](https://www.activepieces.com/blog/stability-ai-api-pricing-in-2026-and-cost-per-image).
+Os valores de Midjourney e Stability AI batem com o que está documentado na [página oficial de planos do Midjourney](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans) e confirmados por análises independentes recentes, como a da [eesel.ai](https://eesel.ai/blog/midjourney-pricing) para o Midjourney. Para a Stability AI, o preço por crédito (US$ 0,01) e os 25 créditos de teste continuam na [página oficial de preços](https://docs.stability.ai/pricing), mas, desde dezembro de 2026, ela só lista os serviços de áudio; o custo por imagem de cada modelo (Stable Image Ultra, SD 3.5, SDXL) não aparece mais lá, então consulte o site oficial antes de contratar.
 
 ## Quando vale cada uma
 

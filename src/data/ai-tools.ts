@@ -705,11 +705,11 @@ export const AI_TOOLS: AITool[] = [
       'Integrar em aplicações próprias via API',
     ],
     pricing: 'Grátis',
-    pricingDetails: 'Plano Grátis: Open source e gratuito para uso local, sob a Stability AI Community License para quem fatura menos de US$ 1 milhão por ano. DreamStudio (API e web UI) oferece 25 créditos gratuitos para começar, e cada crédito custa US$ 0.01. Stable Image Core (3 créditos, US$ 0.03/imagem), Stable Diffusion 3.5 Large (6.5 créditos, aprox. US$ 0.065/imagem), Stable Image Ultra (8 créditos, aprox. US$ 0.08/imagem).',
+    pricingDetails: 'Plano Grátis: Open source e gratuito para uso local, sob a Stability AI Community License para quem fatura menos de US$ 1 milhão por ano. A API da Stability AI dá 25 créditos gratuitos para começar, e cada crédito custa US$ 0,01. Preço da geração de imagens pela API: consultar site oficial (desde dezembro de 2026, a página oficial de preços só lista os serviços de áudio, como o Stable Audio 3.0, a 8 créditos).',
     url: 'https://stability.ai',
     tags: ['imagem', 'open source', 'local', 'gratuito', 'customizável', 'comunidade'],
     popularityRank: 16,
-    updatedAt: '2026-11',
+    updatedAt: '2026-12',
   },
   {
     id: 'ideogram',

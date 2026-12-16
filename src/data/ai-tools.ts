@@ -400,11 +400,11 @@ export const AI_TOOLS: AITool[] = [
       'Colaborar em código em tempo real',
     ],
     pricing: 'Freemium',
-    pricingDetails: 'Plano Grátis (Starter): Créditos diários limitados para Agente e AI, 1 app publicável, Agente limitado; Plano Core: US$ 20/mês (US$ 17/mês anual) inclui US$ 20 em créditos mensais, até 5 colaboradores, workspaces ilimitados, acesso a modelos AI avançados e Replit Agent; Plano Pro: US$ 100/mês (US$ 90/mês anual, lançado em Fev 2026) para até 15 builders, créditos com desconto por volume, rollover de créditos por um mês, suporte prioritário, 50 Viewer seats, 8 vCPUs, 16 GiB memória, 256 GiB armazenamento por app, private deployments; Plano Enterprise: sob consulta.',
+    pricingDetails: 'Desde novembro de 2026, o plano Grátis (Starter) saiu do ar para novos usuários — quem cria conta agora recebe um teste grátis de 3 dias do Core; quem já tinha Starter mantém um Free Mode com créditos limitados de Agente e 1 app publicável, segundo a documentação oficial de planos da Replit. Plano Core: US$ 20/mês (US$ 17/mês anual) inclui US$ 20 em créditos mensais, até 5 colaboradores, workspaces ilimitados, acesso a modelos AI avançados e Replit Agent; Plano Pro: US$ 100/mês (US$ 90/mês anual, lançado em Fev 2026) para até 15 builders, créditos com desconto por volume, rollover de créditos por até dois meses, suporte prioritário, 50 Viewer seats, 8 vCPUs, 16 GiB memória, 256 GiB armazenamento por app, private deployments; Plano Enterprise: sob consulta.',
     url: 'https://replit.com',
     tags: ['ide online', 'programação', 'deploy', 'aprendizado', 'prototipagem'],
     popularityRank: 27,
-    updatedAt: '2026-08',
+    updatedAt: '2026-12',
   },
   {
     id: 'tabnine',

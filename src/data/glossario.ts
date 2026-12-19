@@ -4693,4 +4693,28 @@ export const GLOSSARIO: GlossarioTerm[] = [
     example: 'Um profissional que evita aprender a usar ferramentas de IA no trabalho por medo de que isso só acelere sua própria substituição, em vez de ajudá-lo, está descrevendo exatamente o sentimento que o FOBO nomeia.',
     relatedTerms: ['Frontier Professional', 'Botsitting', 'Atrofia Cognitiva (Cognitive Atrophy)'],
   },
+  {
+    id: 'claude-cowork',
+    term: 'Claude Cowork',
+    category: 'Ferramentas & APIs',
+    definition: 'Agente da Anthropic voltado a trabalho não técnico, lançado em janeiro de 2026 como preview de pesquisa: em vez de o usuário dividir uma tarefa em vários prompts, ele recebe acesso a uma pasta de arquivos no computador do usuário e entrega um resultado finalizado — uma planilha de despesas a partir de capturas de tela, um relatório a partir de anotações soltas, uma caixa de e-mail organizada. Por baixo, roda sobre a mesma arquitetura agêntica do Claude Code, mas dentro do Claude Desktop, sem precisar abrir terminal.',
+    example: 'Como o Cowork pode ler, editar e criar arquivos na pasta liberada, a própria Anthropic alerta que ele também pode apagar arquivos se for instruído a isso — por isso decisões mais sensíveis continuam exigindo confirmação do usuário.',
+    relatedTerms: ['Claude Code', 'Agente de IA (AI Agent)', 'Agentes Gerenciados (Managed Agents)'],
+  },
+  {
+    id: 'aceleracionismo-ia',
+    term: 'Aceleracionismo (e/acc)',
+    category: 'Segurança & Ética',
+    definition: 'Postura que defende acelerar ao máximo o desenvolvimento e a adoção de IA, tratando qualquer pausa ou regulação pesada como risco maior do que os danos que a própria tecnologia pode causar. A sigla "e/acc" (effective accelerationism) circula desde 2023 em comunidades de tecnologia, sobretudo no X, e funciona como contraponto direto ao movimento de segurança de IA, que prioriza cautela e controle antes de ampliar capacidade.',
+    example: 'Quando uma empresa de IA justifica lançar um modelo mais capaz sem esperar por uma auditoria de segurança externa completa, alegando que "ficar para trás é o risco real", está reproduzindo a lógica do aceleracionismo — o oposto do discurso de pausa defendido por parte da comunidade de segurança de IA.',
+    relatedTerms: ['Segurança de IA (AI Safety)', 'Era da AGI', 'Pacing the Frontier'],
+  },
+  {
+    id: 'doomerismo-ia',
+    term: 'Doomerismo (AI Doomerism)',
+    category: 'Segurança & Ética',
+    definition: 'Postura que enfatiza cenários catastróficos do avanço da IA — de perda em massa de empregos a risco existencial — e costuma defender desaceleração, pausa ou controle rígido do desenvolvimento de modelos de fronteira. É o espelho oposto do aceleracionismo (e/acc) no mesmo debate: onde um lado vê risco em frear, o outro vê risco em acelerar. "Doomerism" foi um dos termos finalistas da palavra do ano de 2026 da Oxford University Press, ao lado de "slopaganda".',
+    example: 'Um comentarista que descreve a IA avançada como ameaça existencial iminente e pede moratória total em novos modelos de fronteira está no polo do doomerismo — assim como quem descarta esse risco por completo como exagero está, no sentido oposto, próximo do aceleracionismo.',
+    relatedTerms: ['Aceleracionismo (e/acc)', 'Segurança de IA (AI Safety)', 'Slopaganda'],
+  },
 ];

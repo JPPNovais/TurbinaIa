@@ -13,6 +13,34 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: 'claude-code-conversas-por-voz-beta-2026-12',
+    date: '2026-12',
+    title: 'Claude Code ganha conversas por voz em beta, no navegador e no app de desktop',
+    developer: 'Anthropic',
+    category: 'Atualização',
+    description: 'Em 15 de dezembro de 2026, a Anthropic lançou em beta as conversas por voz dentro do Claude Code, segundo o [changelog oficial](https://claude.com/changelog/voice-conversations-in-claude-code). O recurso chega à versão web e à versão de desktop para quem está nos planos Pro, Max, Ultra e Team, e é ativado pelo botão "Talk to Claude" dentro de uma sessão.',
+    highlights: [
+      'Funciona tanto em sessões locais quanto em sessões na nuvem, segundo cobertura da imprensa especializada sobre o lançamento.',
+      'O beta está disponível só em inglês por enquanto; voz continua indisponível no terminal, na extensão do VS Code e nos apps mobile do Claude Code.',
+      'É um recurso separado do modo de voz já existente no app do Claude (ativado digitando `/voice`), lançado em 2026.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'chatgpt-remove-abas-chat-work-dezembro-2026-12',
+    date: '2026-12',
+    title: 'ChatGPT remove as abas separadas de Chat e Work e amplia o acesso ao Skydive',
+    developer: 'OpenAI',
+    category: 'Atualização',
+    description: 'Segundo as [notas de lançamento oficiais do ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), por volta de 14 e 15 de dezembro de 2026 a OpenAI removeu as abas separadas de "Chat" e "Work" da interface e ampliou o Skydive — seu recurso de pesquisa aprofundada com apresentação em slides — para assinantes Pro fora da União Europeia, Reino Unido e Suíça, além de contas Business com assento Premium.',
+    highlights: [
+      'A mudança nas abas unifica a navegação em vez de separar conversas pessoais e de trabalho em seções distintas.',
+      'O Skydive já havia sido lançado antes só para um grupo restrito; a expansão geográfica e de planos aumenta bastante quem consegue testá-lo.',
+      'As mesmas notas de lançamento confirmam a aposentadoria do modelo "Legacy" a partir de 5 de janeiro de 2027, com migração automática de quem ainda o usa.',
+    ],
+    impact: 'Baixo',
+  },
+  {
     id: 'openai-gpt-6-3-astra-lancamento-2026-12',
     date: '2026-12',
     title: 'OpenAI lança o GPT-6.3 Astra, com percepção nativa de áudio e vídeo e modo persistente de 24 horas',

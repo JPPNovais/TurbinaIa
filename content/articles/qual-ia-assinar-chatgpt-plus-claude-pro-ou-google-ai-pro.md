@@ -120,7 +120,7 @@ O Go usa o mesmo modelo do plano grátis, o GPT-6 Luna, com limites maiores. Val
 
 ### Dá para pagar o ChatGPT ou o Claude em reais?
 
-As páginas oficiais da OpenAI e da Anthropic mostram preços em dólar. A cobrança no cartão sai em reais, pelo câmbio do banco, com IOF. Só o Google publica a tabela oficial em reais para o Brasil.
+As páginas oficiais da OpenAI e da Anthropic mostram preços em dólar. A cobrança no cartão sai em reais, pelo câmbio do banco, com IOF. Só o Google publica a tabela oficial em reais para o Brasil. O passo a passo de pagamento e cancelamento está no guia de [como assinar ChatGPT, Claude e Gemini no Brasil](/blog/como-assinar-chatgpt-claude-e-gemini-no-brasil-forma-de-pagamento-cobranca-em-reais-e-cancelamento).
 
 ### A assinatura dá acesso à API?
 

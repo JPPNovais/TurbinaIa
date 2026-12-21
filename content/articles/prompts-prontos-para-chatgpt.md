@@ -77,7 +77,7 @@ Este guia reúne prompts prontos para o ChatGPT organizados por categoria, com v
 - [Dia a dia](#prompts-para-o-dia-a-dia) — 11 prompts
 - [Negócios e empreendedorismo](#prompts-para-negocios-e-empreendedorismo) — 8 prompts
 
-Listas completas por profissão, em posts separados: [atendimento ao cliente](/blog/20-prompts-de-chatgpt-para-atendimento-ao-cliente-e-mail-chat-e-reclamacoes-2026), [RH e recrutamento](/blog/prompts-para-chatgpt-de-rh-descricao-de-vaga-triagem-de-curriculos-e-feedback), [WhatsApp de vendas](/blog/prompts-para-whatsapp-de-vendas-prospeccao-follow-up-e-resposta-a-objecao), [e-commerce](/blog/prompts-de-vendas-para-e-commerce-ficha-de-produto-carrinho-abandonado-e-anuncio-de-marketplace), [marketing digital](/blog/prompts-para-marketing-digital), [copywriting](/blog/prompts-para-copywriting-e-redacao), [redes sociais](/blog/prompts-para-redes-sociais-legenda-calendario-de-postagens-e-resposta-a-comentarios), [Excel e planilhas](/blog/prompts-para-excel-e-planilhas-no-chatgpt-formulas-tabela-dinamica-e-analise-de-dados), [professores](/blog/prompts-para-professores-plano-de-aula-atividade-e-feedback-com-ia), [geração de imagens](/blog/prompts-para-gerar-imagens-com-ia-30-modelos-por-estilo-para-chatgpt-e-gemini) e [programação](/blog/prompts-para-programacao). Para outros assistentes: [prompts para o Gemini](/blog/prompts-para-gemini) e [prompts para o Claude](/blog/35-prompts-para-o-claude-modelos-prontos-para-copiar-2026).
+Listas completas por profissão, em posts separados: [atendimento ao cliente](/blog/20-prompts-de-chatgpt-para-atendimento-ao-cliente-e-mail-chat-e-reclamacoes-2026), [RH e recrutamento](/blog/prompts-para-chatgpt-de-rh-descricao-de-vaga-triagem-de-curriculos-e-feedback), [WhatsApp de vendas](/blog/prompts-para-whatsapp-de-vendas-prospeccao-follow-up-e-resposta-a-objecao), [e-commerce](/blog/prompts-de-vendas-para-e-commerce-ficha-de-produto-carrinho-abandonado-e-anuncio-de-marketplace), [marketing digital](/blog/prompts-para-marketing-digital), [copywriting](/blog/prompts-para-copywriting-e-redacao), [redes sociais](/blog/prompts-para-redes-sociais-legenda-calendario-de-postagens-e-resposta-a-comentarios), [Excel e planilhas](/blog/prompts-para-excel-e-planilhas-no-chatgpt-formulas-tabela-dinamica-e-analise-de-dados), [professores](/blog/prompts-para-professores-plano-de-aula-atividade-e-feedback-com-ia), [advogados](/blog/prompts-para-advogados-com-ia-peticao-contrato-e-parecer-sem-cair-na-armadilha-da-citacao-falsa), [blog](/blog/prompts-de-ia-para-blog-pauta-estrutura-rascunho-e-revisao-de-fatos), [geração de imagens](/blog/prompts-para-gerar-imagens-com-ia-30-modelos-por-estilo-para-chatgpt-e-gemini) e [programação](/blog/prompts-para-programacao). Para outros assistentes: [prompts para o Gemini](/blog/prompts-para-gemini) e [prompts para o Claude](/blog/35-prompts-para-o-claude-modelos-prontos-para-copiar-2026).
 
 ## Estrutura de um bom prompt (papel + contexto + tarefa + formato)
 
@@ -394,7 +394,7 @@ Gere uma mensagem de commit no padrão Conventional Commits para as alterações
 
 ## Prompts para Carreira
 
-Do currículo à negociação de salário: prompts para quem está buscando emprego, mudando de área ou querendo crescer onde está.
+Do currículo à negociação de salário: prompts para quem está buscando emprego, mudando de área ou querendo crescer onde está. Para a entrevista em si (simulação, perguntas difíceis e carta de apresentação), há uma lista própria de [prompts para currículo e entrevista de emprego](/blog/prompts-para-curriculo-e-entrevista-de-emprego-modelos-para-chatgpt-gemini-e-claude).
 
 ```
 Você é um recrutador sênior da área de [área]. Reescreva meu currículo abaixo destacando resultados mensuráveis, com verbos de ação e palavras-chave da vaga de [cargo]. Mantenha em uma página. [cole o currículo]
@@ -444,7 +444,7 @@ Escreva uma carta de pedido de demissão educada para a [empresa], com último d
 
 ## Prompts para Finanças Pessoais
 
-Para organizar o orçamento, sair das dívidas e entender o básico de investimentos. O ChatGPT ajuda a fazer contas e comparar cenários, mas não substitui um profissional certificado em decisões de investimento.
+Para organizar o orçamento, sair das dívidas e entender o básico de investimentos. O ChatGPT ajuda a fazer contas e comparar cenários, mas não substitui um profissional certificado em decisões de investimento. A lista completa de [prompts para finanças pessoais](/blog/prompts-para-financas-pessoais-com-ia-orcamento-dividas-e-investimentos) traz mais modelos de orçamento, dívidas e investimentos.
 
 ```
 Minha renda mensal líquida é [valor] e meus gastos são: [liste categoria e valor]. Organize tudo em uma tabela usando a regra 50-30-20, mostre onde estou acima do recomendado e sugira 3 cortes realistas.
@@ -546,7 +546,7 @@ Estou com bloqueio criativo no projeto [projeto]. Faça 10 perguntas provocativa
 
 ## Prompts para o Dia a Dia
 
-Cardápio da semana, viagem, festa, conversa difícil: o ChatGPT também ajuda fora do trabalho.
+Cardápio da semana, viagem, festa, conversa difícil: o ChatGPT também ajuda fora do trabalho. Para roteiro, orçamento e tradução na viagem, veja os [prompts para planejar viagem com IA](/blog/prompts-para-planejar-viagem-com-ia-roteiro-orcamento-e-traducao-no-bolso).
 
 ```
 Monte um cardápio semanal de almoço e jantar para [número] pessoas, com orçamento de [valor] por semana, considerando [restrições: vegetariano, sem lactose etc.]. Inclua a lista de compras agrupada por seção do mercado.

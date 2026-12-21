@@ -216,7 +216,7 @@ O Gemini cria e edita imagens a partir de uma foto sua e de uma descrição em p
 Na imagem que você acabou de gerar, mude apenas [o detalhe, ex.: a cor do casaco para verde-oliva] e mantenha todo o resto exatamente igual: rosto, fundo, luz e enquadramento.
 ```
 
-O último prompt é o que mais economiza tempo: em vez de pedir uma imagem nova a cada ajuste, corrija **um detalhe por vez** na mesma conversa. Duas observações: o número de imagens por dia varia conforme o plano, e as imagens criadas pelo Gemini recebem uma marca d'água digital invisível (SynthID) que identifica o conteúdo como gerado por IA. Evite enviar fotos de outras pessoas sem autorização.
+O último prompt é o que mais economiza tempo: em vez de pedir uma imagem nova a cada ajuste, corrija **um detalhe por vez** na mesma conversa. Duas observações: o número de imagens por dia varia conforme o plano, e as imagens criadas pelo Gemini recebem uma marca d'água digital invisível (SynthID) que identifica o conteúdo como gerado por IA. Evite enviar fotos de outras pessoas sem autorização. Para mais modelos (ensaio, fundo, roupa, cenário), veja a lista completa de [prompts para fotos no Gemini](/blog/prompts-para-fotos-no-gemini-modelos-prontos-para-editar-e-criar-a-partir-da-sua-foto).
 
 ---
 

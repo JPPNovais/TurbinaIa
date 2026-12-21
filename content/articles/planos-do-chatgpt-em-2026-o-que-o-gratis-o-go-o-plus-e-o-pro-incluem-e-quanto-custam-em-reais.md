@@ -71,7 +71,7 @@ Para Go, Plus e Business, a resposta é simples: a OpenAI já cobra em real, nos
 | Pro 200 | US$ 200 | ≈ R$ 1.177,78 |
 | Pro 500 | US$ 500 | ≈ R$ 2.944,45 |
 
-Essa conversão é só uma referência: ela não inclui o IOF cobrado pelo cartão em compra internacional, nem a variação de câmbio entre o dia da cobrança e a data usada aqui. Quem quer simular o custo de usar a API da OpenAI por tarefa, em vez da assinatura mensal, encontra a conta pronta na [calculadora de custo de IA](/calculadora) do Turbina IA, que já usa esse mesmo câmbio.
+Essa conversão é só uma referência: ela não inclui o IOF cobrado pelo cartão em compra internacional, nem a variação de câmbio entre o dia da cobrança e a data usada aqui. Formas de pagamento e cancelamento estão no guia de [como assinar ChatGPT, Claude e Gemini no Brasil](/blog/como-assinar-chatgpt-claude-e-gemini-no-brasil-forma-de-pagamento-cobranca-em-reais-e-cancelamento). Quem quer simular o custo de usar a API da OpenAI por tarefa, em vez da assinatura mensal, encontra a conta pronta na [calculadora de custo de IA](/calculadora) do Turbina IA, que já usa esse mesmo câmbio.
 
 ## Business e Enterprise: para quem assina em nome da empresa
 

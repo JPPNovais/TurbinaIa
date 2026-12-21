@@ -1,7 +1,7 @@
 ---
 title: "Melhor IA para Resumir PDF e Documentos Longos: ChatGPT, Claude, Gemini e NotebookLM"
-seoTitle: "Melhor IA para Resumir PDF e Documentos Longos"
-description: "ChatGPT trava em 2 milhões de tokens por arquivo, Claude lê PDFs de até 1.000 páginas e o Gemini Notebook aceita 50 fontes por caderno. Veja qual usar."
+seoTitle: "Melhor IA para resumir PDF grátis: ChatGPT, Claude ou Gemini"
+description: "Claude para PDF longo (até 1.000 páginas), ChatGPT para documento curto, Gemini Notebook para vários arquivos. Os três resumem de graça, com limites."
 category: tutoriais
 tags:
   - ChatGPT

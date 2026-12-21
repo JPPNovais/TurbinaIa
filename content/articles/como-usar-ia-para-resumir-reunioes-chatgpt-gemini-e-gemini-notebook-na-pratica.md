@@ -27,7 +27,7 @@ A parte que trava o uso em escala é o acesso. O [Tecnoblog noticiou](https://te
 
 Para chamadas por Zoom, Teams ou Webex, não existe integração automática: é preciso abrir o app de desktop do ChatGPT no Mac e ativar a gravação manualmente, captando o áudio da própria chamada. Não há, até o momento, um recurso equivalente que entre sozinho numa reunião de vídeo como fazem assistentes dedicados a isso — o [Tecnoblog também registrou](https://tecnoblog.net/noticias/se-cuida-copilot-chatgpt-sera-capaz-de-ouvir-e-resumir-reunioes-online/) que a OpenAI vinha testando um recurso de acompanhar videochamadas diretamente, mas o que está em produção até agora é a gravação local pelo desktop.
 
-Uma vantagem que passa batido: o ChatGPT também resume transcrições prontas. Se a sua ferramenta de videochamada (Google Meet, Zoom, Teams) já gera uma transcrição automática, basta colar o texto ou subir o arquivo na conversa e pedir um resumo — sem precisar do Modo de Gravação e sem as restrições de plataforma dele.
+Uma vantagem que passa batido: o ChatGPT também resume transcrições prontas. Se a sua ferramenta de videochamada (Google Meet, Zoom, Teams) já gera uma transcrição automática, basta colar o texto ou subir o arquivo na conversa e pedir um resumo — sem precisar do Modo de Gravação e sem as restrições de plataforma dele. Se a chamada não gerou transcrição, o guia de [como transcrever áudio e vídeo com IA de graça](/blog/como-transcrever-audio-e-video-com-ia-de-graca-chatgpt-gemini-e-whisper-em-2026) mostra como obter o texto primeiro.
 
 ![Pessoa em reunião de trabalho usando notebook, com notas e prancheta sobre a mesa](https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=1200&q=80)
 

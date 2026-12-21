@@ -76,6 +76,15 @@ const path = require('path');
  * Também: suggestInternalPosts reserva vagas para os guias mais novos — a
  * lista fixa sozinha já enchia o limite e os guias de dezembro saíam sem
  * nenhum link de entrada.
+ *
+ * Revisão de 21/12/2026 (Search Console 13–19/12 e 28d até 19/12): a fila
+ * zerou de novo. Entram (1) planos do Claude, com ~14 buscas de preço sem
+ * página própria; (2) prompts para Claude Code, encostado no guia de
+ * instalação (posição 53 → 19) e em prompts-para-programacao (a página de
+ * blog com mais clique na semana); (3) agregadores de IA, busca pequena.
+ * Os guias publicados de 10 a 20/12 continuavam com 0 link de entrada mesmo
+ * aparecendo na lista sugerida: formatPostList agora separa os guias recentes
+ * e o redator é obrigado a linkar pelo menos um deles.
  */
 const BACKLOG = [
   {
@@ -285,6 +294,27 @@ const BACKLOG = [
     coveredBy: /prompts-(de-ia-)?para-blog/i,
     note: 'Busca vista no Search Console (28d até 12/12/2026): "prompts de ia para blog" (posição 51). Lista por etapa com blocos copiáveis (ideias de pauta a partir de perguntas reais, estrutura com H2/H3, lede com resposta direta, FAQ, meta description de até 155 caracteres, revisão de fatos). Insista que número, preço e citação precisam ser conferidos na fonte, porque a IA inventa. Não repita prompts-para-copywriting-e-redacao nem prompts-para-marketing-digital: linke os dois e o pilar o-que-e-aeo-geo-como-aparecer-nas-respostas-de-ia.',
   },
+  {
+    id: 'planos-do-claude',
+    title: 'Planos do Claude em 2026: o que o Free, o Pro, o Max e o Team incluem e quanto custam em reais',
+    seoHint: 'Planos do Claude: Free, Pro e Max em reais (2026)',
+    coveredBy: /planos-do-claude|claude-planos|precos?-do-claude/i,
+    note: 'Search Console 28d até 19/12/2026: ~14 buscas de preço do Claude sem página própria ("planos claude" posição 15,8; "claude planos" 25,7; "claude preço" 6,3; "quanto custa o claude" 6; "assinatura claude" 19,3; "claude barato" 22; "claude valor assinatura" 47,7), hoje caindo no claude-gratis-em-2026, que desde 07/12 responde "o Claude é grátis?". Mesmo formato de planos-do-chatgpt-em-2026-…: tabela por plano (limite de uso, modelos, Claude Code incluso ou não) e tabela em reais pela PTAX do dia, com IOF fora da conta. Preços SÓ de claude.com/pricing, com a data da consulta escrita no texto. Linkar claude-gratis-em-2026-… (o plano Free), claude-code-e-gratis-… (Claude Code), como-assinar-chatgpt-claude-e-gemini-no-brasil-… (pagamento) e qual-ia-assinar-…. Não repetir o FAQ do claude-gratis.',
+  },
+  {
+    id: 'prompts-claude-code',
+    title: 'Prompts para Claude Code: pedidos prontos para revisar, testar, refatorar e documentar código',
+    seoHint: 'Prompts para Claude Code: modelos prontos',
+    coveredBy: /prompts-(para-)?(o-)?claude-code/i,
+    note: 'Search Console 7d (13–19/12/2026): o guia claude-code-como-instalar-… teve 48 impressões (posição 53,5 → 19,4) e "claude code install" 10 impressões em posição 9; prompts-para-programacao é a página de blog com mais clique na semana (3). Lista no formato prompts-para-… (blocos copiáveis, variáveis em colchetes), por tarefa: entender um repositório, plano antes de editar, testes, refatoração, revisão de diff, CLAUDE.md e commit. Comandos e recursos só como estão na documentação oficial da Anthropic. Linkar claude-code-como-instalar-…, claude-code-e-gratis-…, agent-skills-no-claude-… e prompts-para-programacao.',
+  },
+  {
+    id: 'ias-num-lugar-so',
+    title: 'Todas as IAs num só lugar: Poe, Perplexity, Copilot e outros serviços que reúnem vários modelos',
+    seoHint: 'Todas as IAs em um só lugar: vale a pena?',
+    coveredBy: /ias?-(em|num)-(um-)?(so|unico)-lugar|varias-ias-em-um/i,
+    note: 'Busca pequena, mas com posição boa: "todas as ias em um só lugar" teve 6 impressões em 28d até 19/12/2026, posição 14. Explique o que cada serviço oferece de graça e no pago, quais modelos aparecem (só o que a página oficial lista na data da pesquisa) e a diferença entre usar o agregador e assinar direto. Linkar o /comparador, melhores-ias-gratuitas-2026 e qual-ia-assinar-…. Fica depois dos dois itens acima.',
+  },
 ];
 
 function loadArticles(articlesDir) {
@@ -401,10 +431,17 @@ function suggestInternalPosts(articles, limit = 32, recentSlots = 8) {
   return picked.slice(0, limit);
 }
 
-function formatPostList(articles) {
-  return suggestInternalPosts(articles)
-    .map((article) => `- [${article.title}](/blog/${article.slug})`)
-    .join('\n');
+function formatPostList(articles, recentSlots = 8) {
+  const posts = suggestInternalPosts(articles, 32, recentSlots);
+  const line = (article) => `- [${article.title}](/blog/${article.slug})`;
+  const fixed = posts.slice(0, posts.length - recentSlots);
+  const recent = posts.slice(posts.length - recentSlots);
+  return [
+    ...fixed.map(line),
+    '',
+    'Guias recentes (pelo menos 1 dos links precisa ser para um destes, o que tiver mais relação com o tema):',
+    ...recent.map(line),
+  ].join('\n');
 }
 
 module.exports = {

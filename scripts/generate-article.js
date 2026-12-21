@@ -487,7 +487,7 @@ date: "${today}"
 
 7. **seoTitle (OBRIGATÓRIO):** no frontmatter, campo \`seoTitle\` com no máximo 60 caracteres, a palavra-chave principal no começo, sem reticências (\`…\`) e sem promessa que o texto não cumpre. É o \`<title>\` do Google. O \`title\` continua sendo o H1 e pode ser mais longo.
 
-8. **Links para outros posts (OBRIGATÓRIO — 2 ou 3):** no corpo, em frases que já existem, coloque 2 ou 3 links Markdown para posts DESTA lista (caminhos exatamente assim, \`/blog/slug\`). Não invente slug. Ferramentas do site (\`/comparador\`, \`/calculadora\`, \`/prompts\`, \`/glossario\`) podem entrar além desses 2 ou 3, não no lugar deles.
+8. **Links para outros posts (OBRIGATÓRIO — 2 ou 3):** no corpo, em frases que já existem, coloque 2 ou 3 links Markdown para posts DESTA lista (caminhos exatamente assim, \`/blog/slug\`), sendo pelo menos 1 da parte "Guias recentes". Não invente slug. Ferramentas do site (\`/comparador\`, \`/calculadora\`, \`/prompts\`, \`/glossario\`) podem entrar além desses 2 ou 3, não no lugar deles.
 
 Posts que você pode linkar:
 ${internalPosts}

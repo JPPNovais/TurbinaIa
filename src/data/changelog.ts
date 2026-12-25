@@ -13,6 +13,62 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: 'anthropic-claude-opus-5-6-sonnet-5-6-lancamento-2026-12',
+    date: '2026-12',
+    title: 'Anthropic lança o Claude Opus 5.6 e o Claude Sonnet 5.6, com ganhos em código e percepção visual',
+    developer: 'Anthropic',
+    category: 'Lançamento',
+    description: 'Em 21 de dezembro de 2026, a Anthropic lançou o Claude Opus 5.6 e o Claude Sonnet 5.6, sucedendo a geração 5.5 com ganhos em codificação e trabalho profissional, segundo o [changelog oficial](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6). Os preços de API não mudaram: Opus 5.6 continua a US$ 4/US$ 20 por milhão de tokens e Sonnet 5.6 a US$ 2/US$ 10.',
+    highlights: [
+      'O Sonnet 5.6 passou a ser o modelo padrão do plano gratuito no claude.ai; o Opus 5.6 segue restrito aos planos pagos.',
+      'A Anthropic destaca percepção visual e espacial como o avanço mais notável do Opus 5.6.',
+      'A liberação geral do Opus 5.6 foi atrasada para adicionar salvaguardas depois que testes internos classificaram o modelo acima do limiar de risco biológico sem essas proteções; parte dos pedidos bloqueados é redirecionada automaticamente para modelos anteriores.',
+    ],
+    impact: 'Alto',
+  },
+  {
+    id: 'google-gemini-helium-lancamento-2026-12',
+    date: '2026-12',
+    title: 'Google lança o Gemini Helium, modelo leve para tarefas de alto volume e subagentes',
+    developer: 'Google',
+    category: 'Lançamento',
+    description: 'Em 18 de dezembro de 2026, o Google lançou o Gemini Helium, sucessor do Gemini 4 Hydrogen (lançado cerca de cinco semanas antes) pelo mesmo preço de API, segundo o [blog oficial do Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/). O modelo é voltado a cargas de alto volume e subagentes rodando em paralelo a um modelo maior, como o Gemini 4 Neon.',
+    highlights: [
+      'Preço de API: US$ 1,50/US$ 7,50 por milhão de tokens de entrada/saída, igual ao Hydrogen que substitui.',
+      'Disponível via Gemini API, Google AI Studio e Antigravity; chega ao plano gratuito do app Gemini pela seleção automática de modelo.',
+      'O Hydrogen continua disponível na API, sem data de desligamento anunciada.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'openai-gpt-live-1-2-video-tela-2026-12',
+    date: '2026-12',
+    title: 'OpenAI leva vídeo ao vivo e compartilhamento de tela ao Voice do ChatGPT com o GPT-Live-1.2',
+    developer: 'OpenAI',
+    category: 'Lançamento',
+    description: 'Por volta de 18 de dezembro de 2026, a OpenAI lançou o GPT-Live-1.2, que passou a ser o modelo padrão do Voice do ChatGPT em planos pagos e adicionou vídeo ao vivo pela câmera e compartilhamento de tela no app móvel, segundo cobertura independente de veículos como [TechRadar](https://techradar.com/computing/artificial-intelligence/chatgpt-adds-eyes-to-its-voice-with-new-screen-and-video-sharing-feature) e [9to5Mac](https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video/).',
+    highlights: [
+      'Vídeo e compartilhamento de tela ficam restritos a iOS e Android; desktop e web continuam só em áudio.',
+      'Usuários dos planos Grátis e Go recebem o GPT-Live-1.2 Quip como padrão, sem os recursos de vídeo e tela.',
+      'Segundo as notas de versão da OpenAI, ligar o vídeo não consome mais rápido o limite de uso de voz nos planos Plus, Pro e Business, embora limites separados de vídeo e tela possam se aplicar.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'mistral-5-nano-flash-preview-nvidia-2026-12',
+    date: '2026-12',
+    title: 'Mistral lança os primeiros modelos da família Mistral 5, Nano e Flash, treinados com a Nvidia',
+    developer: 'Mistral AI',
+    category: 'Lançamento',
+    description: 'Em 17 de dezembro de 2026, a Mistral AI lançou em preview o Mistral 5 Flash e o Mistral 5 Nano, os dois primeiros modelos da nova família 5, de pesos abertos e treinados em parceria com a Nvidia usando a plataforma DSX AI Factory, segundo cobertura independente da [SiliconANGLE](https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/) e da [IT Brief](https://itbrief.com.au/story/mistral-launches-smaller-open-weight-ai-models-with-nvidia).',
+    highlights: [
+      'Mistral 5 Flash: Mixture-of-Experts de 422 bilhões de parâmetros (24 bilhões ativos por token), voltado a agentes e programação, com 1M de tokens de contexto.',
+      'Preço de API do Flash: US$ 0,21/US$ 0,60 por milhão de tokens de entrada/saída, segundo a página oficial de preços da Mistral.',
+      'Disponíveis pela API da Mistral, OpenRouter, planos pagos do Mistral Vibe e Hugging Face.',
+    ],
+    impact: 'Baixo',
+  },
+  {
     id: 'google-gemini-live-1-live-duplex-1-lancamento-2026-12',
     date: '2026-12',
     title: 'Google lança o Gemini Live 1 e o Gemini Live Duplex 1, primeiro modelo "full-duplex" que ouve e fala ao mesmo tempo',
@@ -244,6 +300,20 @@ export const CHANGELOG: ChangelogEntry[] = [
     highlights: [
       'Em preview restrito — não é disponibilidade geral ainda.',
       'Pensado para controle de custo corporativo, não para uso individual.',
+    ],
+    impact: 'Baixo',
+  },
+  {
+    id: 'minimax-m4-lancamento-2026-12',
+    date: '2026-12',
+    title: 'MiniMax lança o M4, modelo de 2,74 trilhões de parâmetros com 1M de tokens de contexto',
+    developer: 'MiniMax',
+    category: 'Lançamento',
+    description: 'No início de dezembro de 2026, a MiniMax lançou o M4, um modelo Mixture-of-Experts com 2,74 trilhões de parâmetros totais e cerca de 66 bilhões ativados por token, com janela de contexto de 1 milhão de tokens, segundo o [blog oficial da MiniMax](https://www.minimax.io/blog/m4). O modelo já está disponível pela API da MiniMax e pelos planos pagos do MiniMax Code.',
+    highlights: [
+      'A MiniMax descreve o M4 como "de pesos abertos", mas os pesos ainda não foram publicados — a página oficial diz apenas que serão liberados "em breve".',
+      'Multimodal nativo, voltado a tarefas que exigem contexto muito longo.',
+      'Os números de parâmetros e desempenho são divulgados pela própria MiniMax, sem benchmark independente confirmado até esta edição.',
     ],
     impact: 'Baixo',
   },

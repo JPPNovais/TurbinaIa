@@ -1232,6 +1232,26 @@ export const AI_TOOLS: AITool[] = [
     updatedAt: '2026-10',
   },
   {
+    id: 'udio',
+    name: 'Udio',
+    developer: 'Udio',
+    category: 'Áudio & Voz',
+    emoji: '🎵',
+    tagline: 'Gera música completa a partir de texto, mas sem poder baixar o arquivo',
+    description:
+      'Udio é uma ferramenta de geração de música com IA, concorrente direta da Suno: a partir de uma descrição textual, cria faixas completas com letra, vocal e instrumentação. Em outubro de 2025, a Udio fechou um acordo que encerrou o processo por direitos autorais movido pela Universal Music Group, criando em paralelo uma futura plataforma de streaming e remixagem licenciada entre as duas empresas, segundo a [Bloomberg](https://www.bloomberg.com/news/articles/2025-10-30/ai-firm-udio-angers-users-with-universal-deal-restricting-songs). Como parte do acordo, a Udio desativou o download de qualquer música criada na plataforma, em qualquer plano, pago ou gratuito: as faixas ficam restritas ao próprio app, sem poder ser exportadas, enviadas a serviços de streaming ou usadas fora dali.',
+    useCases: [
+      'Criar e ouvir música dentro do próprio app, sem levar o arquivo para fora',
+      'Testar ideias e estilos musicais rapidamente',
+      'Explorar remixes dentro da plataforma',
+    ],
+    pricing: 'Freemium',
+    pricingDetails: 'Plano Free: créditos diários para gerar e ouvir músicas dentro do app, sem opção de download. Planos pagos (Standard e Pro) ampliam a cota mensal de créditos, mas mantêm a mesma restrição de download em todos os níveis desde o acordo com a Universal Music Group — a Udio não publica uma tabela de preços tão direta quanto a da concorrência, então confira os valores atuais em udio.com antes de assinar.',
+    url: 'https://www.udio.com',
+    tags: ['música', 'geração', 'composição', 'letra'],
+    updatedAt: '2026-12',
+  },
+  {
     id: 'descript',
     name: 'Descript',
     developer: 'Descript',

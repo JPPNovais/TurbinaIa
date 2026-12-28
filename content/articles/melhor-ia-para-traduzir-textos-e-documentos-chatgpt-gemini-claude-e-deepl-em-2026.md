@@ -79,7 +79,7 @@ Os planos pagos do ChatGPT, do Claude e do Gemini — e o que cada um libera al�
 
 Para um recado em inglês que chegou agora e precisa de resposta rápida, o Google Translate com Gemini resolve sem custo e sem fricção. Para revisar a tradução de um contrato de dez páginas sem perder um termo jurídico pelo caminho, Claude ou DeepL saem na frente — o primeiro se você já paga por ele para outras tarefas, o segundo se tradução é a única coisa que você precisa resolver bem. O ChatGPT Translate, por ora, vale mais como curiosidade: a tradução dentro do ChatGPT comum, apoiada nos mesmos modelos que já fazem outras tarefas de texto, continua sendo a aposta mais estável da OpenAI nesse campo — como mostra o [comparativo de melhor IA para escrever textos](/blog/melhor-ia-para-escrever-textos-chatgpt-claude-ou-gemini) já publicado aqui.
 
-Vale um teste antes de decidir: traduza o mesmo parágrafo nas quatro ferramentas e compare o resultado no seu idioma de destino específico — a diferença de qualidade entre elas varia mais por idioma do que qualquer ranking genérico é capaz de capturar.
+Vale um teste antes de decidir: traduza o mesmo parágrafo nas quatro ferramentas e compare o resultado no seu idioma de destino específico — a diferença de qualidade entre elas varia mais por idioma do que qualquer ranking genérico é capaz de capturar. Se o objetivo é aprender a língua, e não só traduzir, o guia de [como aprender idioma com IA](/blog/como-aprender-idioma-com-ia-chatgpt-gemini-e-duolingo-max-como-professor-particular) mostra como usar o ChatGPT e o Gemini como professor particular.
 
 ## Perguntas Frequentes
 

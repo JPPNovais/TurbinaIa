@@ -161,7 +161,7 @@ Para quem quer expandir o uso além do ChatGPT, a lista de [melhores IAs gratuit
 
 ---
 
-Para praticar o que você aprendeu aqui, use a nossa [lista de prompts para ChatGPT](/blog/prompts-prontos-para-chatgpt): são mais de 100 modelos prontos para copiar, em português, organizados por categoria. Se estiver em dúvida entre ficar no grátis ou pagar, o guia [qual IA assinar em 2026](/blog/qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro) explica a diferença entre ChatGPT Go, Plus e Pro.
+Para praticar o que você aprendeu aqui, use a nossa [lista de prompts para ChatGPT](/blog/prompts-prontos-para-chatgpt): são mais de 100 modelos prontos para copiar, em português, organizados por categoria. Se estiver em dúvida entre ficar no grátis ou pagar, o guia [qual IA assinar em 2026](/blog/qual-ia-assinar-chatgpt-plus-claude-pro-ou-google-ai-pro) explica a diferença entre ChatGPT Go, Plus e Pro. Quando as conversas começarem a se acumular, o guia de [Projetos no ChatGPT](/blog/projetos-no-chatgpt-como-organizar-conversas-arquivos-e-instrucoes-em-pastas) mostra como separar arquivos e instruções por pasta.
 
 ## Perguntas Frequentes
 

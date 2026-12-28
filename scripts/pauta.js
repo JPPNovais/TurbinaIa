@@ -315,6 +315,37 @@ const BACKLOG = [
     coveredBy: /ias?-(em|num)-(um-)?(so|unico)-lugar|varias-ias-em-um/i,
     note: 'Busca pequena, mas com posição boa: "todas as ias em um só lugar" teve 6 impressões em 28d até 19/12/2026, posição 14. Explique o que cada serviço oferece de graça e no pago, quais modelos aparecem (só o que a página oficial lista na data da pesquisa) e a diferença entre usar o agregador e assinar direto. Linkar o /comparador, melhores-ias-gratuitas-2026 e qual-ia-assinar-…. Fica depois dos dois itens acima.',
   },
+  // Revisão de 28/12/2026: a fila tinha zerado. Os 4 itens abaixo vêm do
+  // Search Console 28d até 26/12/2026 e da troca de nomes dos modelos na
+  // página de planos do Gemini (Helium, Neon e Carbon; o Argon saiu).
+  {
+    id: 'modelos-do-gemini',
+    title: 'Gemini Helium, Neon e Carbon: qual a diferença entre os modelos do Gemini e em que plano cada um está',
+    seoHint: 'Gemini Helium, Neon e Carbon: qual a diferença',
+    coveredBy: /helium-neon|modelos-do-gemini|gemini-helium/i,
+    note: 'Em 28/12/2026 a página gemini.google/br/subscriptions/ lista: plano sem custo com seleção automática de modelo; Gemini Helium a partir do Google AI Plus (R$ 24,99/mês); Gemini Neon no AI Pro (R$ 96,99/mês); Gemini Carbon no AI Ultra (a partir de R$ 779,90/mês). O Gemini 4 Argon não aparece mais. Explique para que serve cada modelo e em que plano está, SÓ com o que a página de planos e o blog oficial do Google (blog.google) dizem, com a data da consulta no texto. Reconfira os preços na página no dia. Não repita a tabela de gemini-gratis-em-2026-…: linke esse guia, qual-ia-assinar-…, como-usar-o-gemini-guia-para-iniciantes-… e o /comparador.',
+  },
+  {
+    id: 'api-gemini',
+    title: 'API do Gemini: como criar a chave no Google AI Studio, o que é grátis e quanto custa em reais',
+    seoHint: 'API do Gemini: chave grátis e preço em reais',
+    coveredBy: /api-do-gemini|gemini-api|chave-(da-)?api-(do-)?gemini/i,
+    note: 'Search Console 28d até 26/12/2026: "custo api gemini" 13 impressões (posição 33,6), "api ia em reais" 5 (29), "valor api claude" 5 (20) — o guia quanto-custa-a-api-… tem 129 impressões e 0 clique. Passo a passo: criar a chave no AI Studio, nível gratuito e limites, primeiro pedido com curl, e preço por milhão de tokens SÓ de ai.google.dev / aistudio.google.com/docs/pricing com a data. Em reais, use a PTAX de src/data/exchange-rate.ts e mande para a /calculadora. Não repita a tabela de exemplos por tarefa do quanto-custa-a-api-…: linke esse guia, como-reduzir-o-custo-da-api-de-ia-… e a /calculadora. Nunca mostre chave real.',
+  },
+  {
+    id: 'como-usar-copilot',
+    title: 'Como usar o Microsoft Copilot de graça: no Windows, no Edge e no celular',
+    seoHint: 'Como usar o Copilot da Microsoft grátis',
+    coveredBy: /como-usar-o-(microsoft-)?copilot|copilot-gratis-no-windows|microsoft-copilot-gratis/i,
+    note: 'Fecha a série "como usar" (como-usar-chatgpt-… 20 impr, como-usar-o-gemini-… 130 impr em 28d até 26/12/2026). Diferencie o Copilot da Microsoft do GitHub Copilot (linke github-copilot-gratis-…). Recursos e limites do grátis só como estão em microsoft.com/copilot e na ajuda oficial da Microsoft, com a data. Linkar alternativas-ao-chatgpt-em-2026-…, melhores-ias-gratuitas-2026 e microsoft-desiste-da-corrida-pelo-chatbot-pessoal-….',
+  },
+  {
+    id: 'gemini-no-gmail-docs',
+    title: 'Gemini no Gmail, no Docs e no Drive: como usar e em que plano cada recurso está',
+    seoHint: 'Gemini no Gmail e no Docs: como usar',
+    coveredBy: /gemini-no-gmail|gemini-no-(google-)?docs/i,
+    note: 'A página de planos (28/12/2026) põe "Gemini no Gmail" a partir do AI Plus e Docs, Planilhas e Drive a partir do AI Pro. Passo a passo por app (resumir e-mail, rascunho, revisar texto no Docs, perguntar ao Drive), com o que a ajuda oficial (support.google.com) diz, na data. Linkar como-usar-o-gemini-guia-para-iniciantes-…, gemini-gratis-em-2026-… e como-usar-o-gemini-notebook-….',
+  },
 ];
 
 function loadArticles(articlesDir) {
@@ -330,7 +361,8 @@ function loadArticles(articlesDir) {
       const category = ((raw.match(/^category:\s*(\S+)/m) || [])[1] || '').replace(/["']/g, '');
       const date = (raw.match(/^date:\s*"?(\d{4}-\d{2}-\d{2})"?/m) || [])[1] || '';
       const noindex = /^noindex:\s*true\s*$/m.test(raw.split(/\n---/)[0]);
-      return { slug, title: title.replace(/^"|"$/g, ''), category, date, noindex };
+      const links = [...new Set([...raw.matchAll(/\]\(\/blog\/([a-z0-9-]+)\)/g)].map((m) => m[1]))].filter((s) => s !== slug);
+      return { slug, title: title.replace(/^"|"$/g, ''), category, date, noindex, links };
     });
 }
 
@@ -421,9 +453,16 @@ function suggestInternalPosts(articles, limit = 32, recentSlots = 8) {
     seen.add(slug);
     picked.push(article);
   }
+  // Guias com menos links de entrada vêm primeiro (revisão de 28/12/2026: os
+  // guias de 22–24/12 ficaram com 0 link porque o redator sempre escolhia os
+  // mais novos da lista); no empate, o mais novo.
+  const inbound = new Map();
+  for (const article of articles) {
+    for (const target of article.links || []) inbound.set(target, (inbound.get(target) || 0) + 1);
+  }
   const guides = [...articles]
     .filter((article) => article.category !== 'noticias' && !article.noindex && !seen.has(article.slug))
-    .sort((a, b) => b.date.localeCompare(a.date));
+    .sort((a, b) => (inbound.get(a.slug) || 0) - (inbound.get(b.slug) || 0) || b.date.localeCompare(a.date));
   for (const article of guides) {
     if (picked.length >= limit) break;
     picked.push(article);
@@ -439,7 +478,7 @@ function formatPostList(articles, recentSlots = 8) {
   return [
     ...fixed.map(line),
     '',
-    'Guias recentes (pelo menos 1 dos links precisa ser para um destes, o que tiver mais relação com o tema):',
+    'Guias recentes (pelo menos 1 dos links precisa ser para um destes, o que tiver mais relação com o tema — os primeiros ainda têm poucos links de entrada):',
     ...recent.map(line),
   ].join('\n');
 }

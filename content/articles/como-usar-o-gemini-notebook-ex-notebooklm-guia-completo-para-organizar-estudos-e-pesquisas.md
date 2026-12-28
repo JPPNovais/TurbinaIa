@@ -37,7 +37,7 @@ Uma vantagem prática sobre colar tudo direto num chat genérico: como o context
 
 ## Audio Overview e Video Overview: os resumos que chamam atenção
 
-O recurso que popularizou o produto continua sendo o Audio Overview: um resumo em áudio, no formato de podcast, com duas vozes de IA debatendo o conteúdo das fontes enviadas. Dá para orientar o tom pedindo, por exemplo, um resumo mais técnico ou mais didático, de acordo com o [blog oficial do Google Labs](https://blog.google/technology/google-labs/notebooklm-student-features/).
+O recurso que popularizou o produto continua sendo o Audio Overview: um resumo em áudio, no formato de podcast, com duas vozes de IA debatendo o conteúdo das fontes enviadas. Dá para orientar o tom pedindo, por exemplo, um resumo mais técnico ou mais didático, de acordo com o [blog oficial do Google Labs](https://blog.google/technology/google-labs/notebooklm-student-features/). Quem quer comparar esse resumo em áudio com outras ferramentas encontra o teste no guia de [melhor IA para transformar texto em podcast](/blog/melhor-ia-para-transformar-texto-em-podcast-em-2026-gemini-notebook-elevenlabs-e-o-limite-do-chatgpt).
 
 Depois veio o Video Overview, um resumo em formato de slideshow narrado das fontes, pensado para quem prefere revisar visualmente em vez de ler ou ouvir. Segundo a [atualização de recursos do próprio Google](https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-video-overviews-studio-upgrades/), tanto o Audio quanto o Video Overview ganharam um painel próprio no Studio (a área lateral de ferramentas do notebook), e já é possível gerar mais de um de cada por notebook — antes só dava para manter uma versão de cada vez.
 

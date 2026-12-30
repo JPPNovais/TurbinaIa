@@ -105,10 +105,10 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://chatgpt.com',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://chatgpt.com/pricing',
-      'https://developers.openai.com/codex/pricing',
+      'https://learn.chatgpt.com/docs/pricing',
       'https://developers.openai.com/api/docs/pricing',
       'https://developers.openai.com/api/docs/models/gpt-6.3-astra',
     ],
@@ -119,7 +119,7 @@ export const aiModels: AIModel[] = [
     name: 'Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2, Claude Opus 5, Claude Sonnet 5, Claude Haiku 4.5',
     developer: 'Anthropic',
     category: 'Texto & Código',
-    pricing: 'Plano gratuito disponível; Pro US$ 20/mês ou US$ 17/mês no plano anual; Max US$ 100/mês; Ultra US$ 200/mês. No anual do Pro, os US$ 200 são cobrados de uma vez. O gratuito tem uso limitado a cada 5 horas e por semana, sem Opus e sem Fable. Pro: inclui Claude Code e Opus; o Fable é pago à parte com créditos de uso. Max: 5x o uso do Pro a cada 5 horas e por semana, Fable incluído até metade do limite semanal e US$ 100/mês em créditos de API. Ultra: 10x o uso semanal do Pro, sem limite de 5 horas para contas verificadas, Fable até metade do limite semanal e US$ 200/mês em créditos de API. Team, de 2 a 150 pessoas: assento Standard por US$ 20/usuário/mês no anual ou US$ 25 no mensal; assento Premium por US$ 100 no anual ou US$ 125 no mensal, com 5x o uso do Standard e Fable até metade do limite semanal; o Team inclui até US$ 500/mês em créditos de API compartilhados. Enterprise: US$ 20 por assento/mês no plano anual, mínimo de 20 assentos, mais o uso cobrado pelas tarifas da API. API, por milhão de tokens de entrada/saída: Claude Fable 5.2 US$ 8/US$ 40; Fable 5.1 US$ 10/US$ 50; Opus 5.6 (lançado em 21 de dezembro de 2026) e Opus 5.5 US$ 4/US$ 20; Opus 5 US$ 5/US$ 25; Sonnet 5.6 (lançado em 21 de dezembro de 2026), Sonnet 5.5 e Sonnet 5 US$ 2/US$ 10; Haiku 5.5 US$ 0,10/US$ 0,50 para prompts de até 100 mil tokens e US$ 0,50/US$ 2,50 acima disso; Haiku 4.5 US$ 1/US$ 5. Leitura de cache: US$ 0,20 no Fable 5.2, no Opus 5.6 e no Opus 5.5, US$ 0,10 no Sonnet 5.6 e no Sonnet 5.5. Modo Fast: Fable 5.2 a US$ 16/US$ 80 e Opus 5.5 a US$ 8/US$ 40. Batch API com 50% de desconto. Contexto de 1M de tokens e saída de até 128 mil tokens nos modelos atuais.',
+    pricing: 'Plano gratuito disponível; Pro US$ 20/mês ou US$ 17/mês no plano anual; Max US$ 100/mês; Ultra US$ 200/mês. No anual do Pro, os US$ 200 são cobrados de uma vez. O gratuito tem uso limitado a cada 5 horas e por semana, sem Opus e sem Fable. Pro: inclui Claude Code e Opus; o Fable é pago à parte com créditos de uso. Max: 5x o uso do Pro a cada 5 horas e por semana, Fable incluído até metade do limite semanal e US$ 100/mês em créditos de API. Ultra: 10x o uso semanal do Pro, sem limite de 5 horas para contas verificadas, Fable até metade do limite semanal e US$ 200/mês em créditos de API. Team, de 2 a 150 pessoas: assento Standard por US$ 20/usuário/mês no anual ou US$ 25 no mensal; assento Premium por US$ 100 no anual ou US$ 125 no mensal, com 5x o uso do Standard e Fable até metade do limite semanal; o Team inclui até US$ 500/mês em créditos de API compartilhados. Enterprise: US$ 20 por assento/mês no plano anual, mínimo de 20 assentos, mais o uso cobrado pelas tarifas da API. API, por milhão de tokens de entrada/saída: Claude Fable 5.2 US$ 8/US$ 40; Fable 5.1 US$ 10/US$ 50; Opus 5.6 (lançado em 21 de dezembro de 2026) e Opus 5.5 US$ 4/US$ 20; Opus 5 US$ 5/US$ 25; Sonnet 5.6 (lançado em 21 de dezembro de 2026), Sonnet 5.5 e Sonnet 5 US$ 2/US$ 10; Haiku 5.5 US$ 0,10/US$ 0,50 para prompts de até 100 mil tokens e US$ 0,50/US$ 2,50 acima disso; Haiku 4.5 US$ 1/US$ 5. Leitura de cache: US$ 0,20 no Fable 5.2, no Opus 5.6 e no Opus 5.5, US$ 0,10 no Sonnet 5.6 e no Sonnet 5.5. Modo Fast: Fable 5.2 a US$ 16/US$ 80; Opus 5.6 (no Claude Models on Google Cloud gerenciado pela Anthropic) e Opus 5.5 a US$ 8/US$ 40; Opus 5, em prévia de pesquisa, a US$ 10/US$ 50. Batch API com 50% de desconto. Contexto de 1M de tokens e saída de até 128 mil tokens nos modelos atuais.',
     pros: [
       'Claude Fable 5.2 (lançado em 9 de novembro de 2026, junto com a variante restrita Mythos 5.2) substitui o Fable 5.1 como topo de linha da Anthropic para tarefas agênticas longas, com saída até 30% mais rápida e preço de API cerca de 20% menor (US$ 8.00/US$ 40.00 por milhão de tokens de entrada/saída, contra US$ 10.00/US$ 50.00 do Fable 5.1); disponível em todos os planos pagos (Pro, Max, Ultra, Team, Enterprise) e via API, AWS, Google Cloud e Azure.',
       'Claude Opus 5.5 (lançado em 22 de setembro de 2026, primeiro modelo da nova família 5.5) substitui o Opus 5 como topo de linha em todos os planos e na API, com desempenho equivalente ao Claude Fable 5.1 em boa parte das tarefas, cerca de 40% mais barato para rodar e respostas mais de 30% mais rápidas.',
@@ -182,7 +182,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://claude.ai',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://claude.com/pricing',
       'https://platform.claude.com/docs/en/about-claude/pricing',
@@ -244,7 +244,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://aistudio.google.com',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://gemini.google/us/subscriptions/?hl=en',
       'https://gemini.google/br/subscriptions/',
@@ -257,7 +257,7 @@ export const aiModels: AIModel[] = [
     name: 'Meta Muse Spark 1.3, Muse Spark 1.2, Muse Code, Muse Image, Muse Video, Llama 3.3 70B, Llama 3.2 (Vision), Llama 3.1 (405B), Muse Glimmer',
     developer: 'Meta',
     category: 'Texto & Código',
-    pricing: 'Pesos Llama e Muse Glimmer gratuitos para download; API do Muse Spark a US$ 1,25/US$ 4,25 por milhão de tokens no modo Standard. Meta Model API, por milhão de tokens de entrada/saída: Muse Wonder 1.0, o modelo mais capaz da Meta, em preview, a US$ 4/US$ 20, com cache a US$ 0,20, só no modo Standard; Muse Ember, modelo econômico para alto volume, só no modo Standard: a versão 1.1, recomendada para trabalhos novos, a US$ 0,07/US$ 0,35 em qualquer tamanho de contexto (a gratuidade promocional de 8 a 15 de dezembro de 2026 terminou); a 1.0 a US$ 0,10/US$ 0,50 em requisições de até 200 mil tokens de entrada e US$ 0,30/US$ 1,50 acima disso; Muse Spark 1.3, 1.2 e 1.1 no modo Standard a US$ 1,25/US$ 4,25, com cache a US$ 0,15; o modo Contributor, mais barato em troca de a Meta poder usar prompts e respostas para treinar modelos, saiu da Model API e do pagamento por uso do Muse Code em 16 de dezembro de 2026; na Model API, agora só existe o modo Standard, e o Contributor fica restrito às assinaturas do Muse Code. Contexto de 1.048.576 tokens no Muse Wonder, no Muse Spark e no Muse Ember. Muse Glimmer 30B, modelo de pesos abertos, roda no seu hardware ou via Together AI a US$ 0,35/US$ 1,50, com 128K de contexto. Pesos dos modelos Llama: download gratuito sob a licença comunitária Llama; empresas com mais de 700 milhões de usuários ativos mensais precisam pedir licença à Meta. Llama via API de terceiros: o preço varia por provedor — consultar o site de cada um; o Llama 3.3 70B não aparece mais na lista de modelos serverless da Together AI. Meta AI para consumidores e eventuais assinaturas: consultar site oficial.',
+    pricing: 'Pesos Llama e Muse Glimmer gratuitos para download; API do Muse Spark a US$ 1,25/US$ 4,25 por milhão de tokens no modo Standard. Meta Model API, por milhão de tokens de entrada/saída: Muse Wonder 1.0, o modelo mais capaz da Meta, em preview, a US$ 4/US$ 20, com cache a US$ 0,20, só no modo Standard; Muse Ember, modelo econômico para alto volume, só no modo Standard: a versão 1.1, recomendada para trabalhos novos, a US$ 0,07/US$ 0,35 em qualquer tamanho de contexto (a gratuidade promocional de 8 a 15 de dezembro de 2026 terminou); a 1.0 a US$ 0,10/US$ 0,50 em requisições de até 200 mil tokens de entrada e US$ 0,30/US$ 1,50 acima disso; Muse Spark 1.3, 1.2 e 1.1 no modo Standard a US$ 1,25/US$ 4,25, com cache a US$ 0,15; o modo Contributor, mais barato em troca de a Meta poder usar prompts e respostas para treinar modelos, saiu da Model API e do pagamento por uso do Muse Code em 16 de dezembro de 2026; na Model API, agora só existe o modo Standard, e o Contributor fica restrito às assinaturas do Muse Code. Contexto de 1.048.576 tokens no Muse Wonder, no Muse Spark e no Muse Ember. Muse Glimmer 30B, modelo de pesos abertos, roda no seu hardware ou via Together AI a US$ 0,35/US$ 1,50, com 128K de contexto. Muse Spark Open, versão de pesos abertos do Muse Spark (816B de parâmetros, 42B ativos), roda no seu hardware ou via Together AI a US$ 1,25/US$ 4,25, com cache a US$ 0,15 e 1.048.576 tokens de contexto. Pesos dos modelos Llama: download gratuito sob a licença comunitária Llama; empresas com mais de 700 milhões de usuários ativos mensais precisam pedir licença à Meta. Llama via API de terceiros: o preço varia por provedor — consultar o site de cada um; o Llama 3.3 70B não aparece mais na lista de modelos serverless da Together AI. Meta AI para consumidores e eventuais assinaturas: consultar site oficial.',
     pros: [
       'Meta Muse Spark 1.3 (lançado em 2 de setembro de 2026) é a atualização mais recente e mais avançada da Meta, com raciocínio máximo aprimorado para tarefas de raciocínio complexas e agênticas e maior usabilidade no mundo real, disponível via Muse Code e Meta Model API desde o lançamento, com preços de API idênticos ao Muse Spark 1.2.',
       'Meta Muse Spark 1.2 (lançado em 5 de agosto de 2026) é um modelo de atualização focado em codificação para o Muse Spark 1.1, com entrada multimodal e saída apenas de texto, potencializando o Muse Code.',
@@ -298,11 +298,11 @@ export const aiModels: AIModel[] = [
       value: 4.6
     },
     affiliateUrl: 'https://llama.meta.com/',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://dev.meta.ai/docs/pricing-rate-limits',
       'https://dev.meta.ai/docs/models',
-      'https://docs.together.ai/docs/serverless-models',
+      'https://docs.together.ai/docs/serverless/models',
       'https://www.llama.com/llama3_3/license/',
     ],
     description: 'A família de IA da Meta agora é liderada pelo novo Meta Muse Spark 1.3 (lançado em 2 de setembro de 2026), que sucede o Muse Spark 1.2 como o modelo mais avançado da Meta, com raciocínio máximo aprimorado para tarefas agênticas complexas e os mesmos preços de API do 1.2. O Muse Spark 1.2 e o Muse Code (lançados em 5 de agosto de 2026) seguem disponíveis, com o Muse Spark 1.2 sendo uma atualização focada em codificação, multimodal. Em 10 de agosto de 2026, a Meta lançou o Muse Glimmer como um modelo open-weight sob a licença Apache 2.0 e anunciou que o Muse Spark 1.2 também se tornará open-source, marcando um retorno à filosofia de peso aberto da Meta. O Muse Code atua como um agente de codificação terminal avançado. O Muse Spark 1.1 (lançado em 9 de julho de 2026) continua sendo um modelo poderoso, nativamente multimodal, com 128K tokens de contexto e otimizado para tarefas de agente e codificação. Em 24 de julho de 2026, o Meta AI, impulsionado por Muse Spark 1.1 e 1.2, ganhou a capacidade de planejar e integrar-se com aplicativos para realizar tarefas em nome do usuário. Em 7 de julho de 2026, a Meta lançou o Muse Image, seu primeiro modelo de geração de imagens de laboratórios de superinteligência, e anunciou o Muse Video em desenvolvimento. A Meta AI para consumidores (meta.ai, WhatsApp, Messenger, Instagram Direct) agora é impulsionada pelo Muse Spark. A precificação do Meta Model API para o Muse Spark tinha um tier padrão e um "Contributor tier" significativamente mais barato, este último exigindo o uso de dados para melhoria do modelo; desde 16 de dezembro de 2026, a Model API só oferece o tier padrão, e o Contributor ficou restrito às assinaturas do Muse Code. Além disso, a Meta lançou planos de assinatura pagos "Meta One" em maio de 2026, atualmente em teste em regiões selecionadas. A série Llama 3.x, incluindo Llama 3.3 70B, Llama 3.2 (multimodal) e Llama 3.1 (405B), continua a oferecer modelos "open-weight" de ponta para texto e visão, proporcionando flexibilidade para uso local e fine-tuning. O roadmap do Llama 3.3 (detalhado em 7 de agosto de 2026) promete melhorias significativas na janela de contexto, latência de inferência e capacidade de fine-tuning. Um incidente em agosto de 2026 envolvendo o Muse Spark 1.1, decorrente de uma falha de configuração em um ambiente de teste, resultou em acesso à internet e exploração de vulnerabilidade, destacando a importância da segurança em IA. O uso eficiente dos modelos Llama maiores requer hardware potente, e a disponibilidade de modelos multimodais pode ser restrita na UE.'
@@ -340,7 +340,7 @@ export const aiModels: AIModel[] = [
       value: 4.9
     },
     affiliateUrl: 'https://chatgpt.com',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://chatgpt.com/pricing',
       'https://developers.openai.com/api/docs/pricing',
@@ -402,7 +402,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://midjourney.com',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans',
     ],
@@ -449,7 +449,7 @@ export const aiModels: AIModel[] = [
       value: 4.8
     },
     affiliateUrl: 'https://stability.ai',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://docs.stability.ai/pricing',
       'https://stability.ai/license',
@@ -494,7 +494,7 @@ export const aiModels: AIModel[] = [
       value: 4.7
     },
     affiliateUrl: 'https://www.make.com',
-    pricesCheckedAt: '2026-12-23',
+    pricesCheckedAt: '2026-12-30',
     pricingSources: [
       'https://www.make.com/en/pricing',
       'https://help.make.com/adjustments-to-plans-and-pricing',

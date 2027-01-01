@@ -13,6 +13,62 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: 'anthropic-claude-3d-builds-beta-2026-12',
+    date: '2026-12',
+    title: 'Claude ganha o Claude 3D Builds, artefato que transforma descrição em modelo 3D para imprimir',
+    developer: 'Anthropic',
+    category: 'Lançamento',
+    description: 'Em 21 de dezembro de 2026, a Anthropic lançou o Claude 3D Builds, um novo tipo de artefato que projeta objetos 3D a partir de uma conversa, segundo o [anúncio oficial da Anthropic](https://claude.com/blog/claude-3d-builds). O usuário descreve o que quer — por texto, foto, esboço ou arquivo CAD —, o Claude gera um modelo que pode ser refinado no próprio chat e depois exportado para impressão 3D ou fabricação manual, sem exigir experiência prévia com CAD.',
+    highlights: [
+      'Disponível em beta para quem assina os planos Pro, Max e Ultra; a Anthropic não anunciou acesso via API por enquanto.',
+      'Aceita ajustes por comentário direto no desenho, além de pedidos de mudança de tamanho e especificações pelo chat.',
+      'A Anthropic atribui o recurso aos ganhos de percepção visual e espacial do Claude Opus 5.6 e do Claude Sonnet 5.6, lançados no mesmo mês.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'openai-chatgpt-skydive-windows-2026-12',
+    date: '2026-12',
+    title: 'Skydive do ChatGPT chega ao Windows quatro dias após o lançamento no Mac',
+    developer: 'OpenAI',
+    category: 'Lançamento',
+    description: 'O Skydive, recurso do aplicativo de desktop do ChatGPT que permite controlar o computador por voz ou por texto, chegou ao Windows em 18 de dezembro de 2026, quatro dias depois de estrear no macOS (14 de dezembro), segundo [cobertura da Unite.AI](https://unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access) e do [Digital Trends](https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free). A versão para Mac estreou restrita a assinantes Pro fora da União Europeia, Reino Unido e Suíça.',
+    highlights: [
+      'Para marcar o lançamento no Windows, a OpenAI liberou um teste grátis temporário para assinantes Plus e Business Standard: até uma hora por semana, em Windows e Mac, válido até 2 de janeiro de 2027.',
+      'Fora do período promocional, o recurso completo continua restrito aos planos mais altos.',
+      'A expansão segue a mesma semana em que a OpenAI uniu as abas "Chat" e "Work" numa só interface do ChatGPT.',
+    ],
+    impact: 'Médio',
+  },
+  {
+    id: 'meta-muse-charm-lancamento-2026-12',
+    date: '2026-12',
+    title: 'Meta lança o Muse Charm, dispositivo físico de US$ 299 dedicado ao assistente Muse',
+    developer: 'Meta',
+    category: 'Lançamento',
+    description: 'A Meta colocou à venda nas lojas físicas Meta Lab dos EUA, em 3 de dezembro de 2026, o Muse Charm, um chaveiro com tela sensível ao toque dedicado ao assistente de IA Muse, segundo o [anúncio oficial da Meta](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/). As encomendas pelo aplicativo Muse já haviam aberto em 1º de dezembro, e o pedido é feito conversando com o próprio agente Muse.',
+    highlights: [
+      'Custa US$ 299, restrito a maiores de 18 anos nos EUA, com estoque inicial limitado.',
+      'Tela OLED de 2 polegadas, câmera frontal de 5MP, câmera traseira de 9MP, um botão físico e bateria para até 24 horas; funciona com iPhone e Android.',
+      'O preço inclui 12 meses de conexão 5G da Verizon sem custo extra; depois desse período, é preciso um plano pago à parte.',
+    ],
+    impact: 'Baixo',
+  },
+  {
+    id: 'deepseek-v4-1-flash-1214-2026-12',
+    date: '2026-12',
+    title: 'DeepSeek atualiza o V4.1 Flash com foco em uso de computador por agentes',
+    developer: 'DeepSeek',
+    category: 'Atualização',
+    description: 'A DeepSeek lançou em 14 de dezembro de 2026 o checkpoint V4.1-Flash-1214, uma atualização do modelo V4.1 Flash voltada a tarefas agênticas longas, segundo [cobertura do TestingCatalog](https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/) e da [TechNode](https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips). A atualização chegou ao site, ao aplicativo e à API, mantendo preço e formato de chamada inalterados.',
+    highlights: [
+      'Foco em uso de computador autônomo em tarefas longas e chamadas de ferramentas em paralelo, não numa nova geração de modelo.',
+      'Segundo a TechNode, o treinamento rodou em GPUs Nvidia e em chips Huawei Ascend 950DT ao mesmo tempo.',
+      'Continua sem confirmação oficial de um possível modelo V4.2 ou V4.1 Pro; tratar como rumor até a DeepSeek anunciar.',
+    ],
+    impact: 'Baixo',
+  },
+  {
     id: 'perplexity-for-engineering-lancamento-2026-12',
     date: '2026-12',
     title: 'Perplexity lança "Perplexity for Engineering", agente de código no app Mac e na linha de comando',
